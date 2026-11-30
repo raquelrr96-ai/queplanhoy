@@ -1248,12 +1248,33 @@ def run_thursday_scheduled_articles() -> list:
 
 
 def run_monday_christmas_lead() -> list:
-  """Reposiciona el lunes en portada (y en cada hub de ciudad) las 5 guías de Mercadillos y Luces de Navidad."""
+  """Publica el lunes las guías pendientes de Ruta de Belenes (data/scheduled_monday_belenes_articles.json) o, si ya están publicadas, reposiciona Mercadillos en portada."""
+  existing_articles = load_json(ARTICLES_FILE)
+  existing_slugs = {a.get("slug") for a in existing_articles}
+  today_str = date.today().isoformat()
+
+  # 1. Si hay un lote nuevo programado para el lunes (p.ej. Ruta de Belenes gratis 2026), publicarlo sin duplicar
+  belenes_file = os.path.join(BASE_DIR, "data", "scheduled_monday_belenes_articles.json")
+  if os.path.exists(belenes_file):
+    belenes = load_json(belenes_file)
+    pending = [a for a in (belenes or []) if a.get("slug") not in existing_slugs]
+    if pending:
+      published = []
+      for art in reversed(pending):
+        art["publishedAt"] = today_str
+        existing_articles.insert(0, art)
+        existing_slugs.add(art.get("slug"))
+        published.append(art)
+      existing_articles, _ = _demote_expired_weekends(existing_articles)
+      save_json(ARTICLES_FILE, existing_articles)
+      build_site.build_all()
+      return list(reversed(published))
+
+  # 2. Si no hay lote nuevo pendiente, reposicionar Mercadillos de Navidad en portada
   sched_file = os.path.join(BASE_DIR, "data", "scheduled_tuesday_articles.json")
   scheduled = load_json(sched_file)
   if not scheduled:
     return []
-  existing_articles = load_json(ARTICLES_FILE)
   sched_slugs = {a.get("slug") for a in scheduled}
   sched_ids = {a.get("id") for a in scheduled}
   remaining = [
@@ -1261,7 +1282,6 @@ def run_monday_christmas_lead() -> list:
       for a in existing_articles
       if a.get("slug") not in sched_slugs and a.get("id") not in sched_ids
   ]
-  today_str = date.today().isoformat()
   promoted = []
   for art in reversed(scheduled):
     art["publishedAt"] = today_str

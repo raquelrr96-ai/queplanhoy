@@ -1,452 +1,337 @@
 [
   {
-    "id": "madrid-planes-fin-de-semana-agenda",
-    "slug": "planes-este-fin-de-semana-madrid-que-hacer-hoy",
-    "articleType": "roundup",
-    "title": "Madrid este finde (27 al 29 de noviembre): Naturaleza Encendida, Festival de Otoño y Circo Price",
-    "metaTitle": "Qué hacer en Madrid del 27 al 29 de noviembre: Naturaleza Encendida, Festival de Otoño y Conde Duque | Qué Plan Hoy",
-    "metaDescription": "Planes exclusivos en Madrid del 27 al 29 de noviembre de 2026: estreno de Naturaleza Encendida (Alicia) y Plaza Mayor, clausura del 44º Festival de Otoño + Circo Price de Navidad y último finde en Conde Duque.",
+    "id": "mad-puente-diciembre-2026-planes",
     "city": "Madrid",
     "category": "Este Fin de Semana",
-    "categoryIcon": "🔥",
-    "weekendDates": "27 al 29 de noviembre",
-    "readTime": "8 min",
-    "publishedAt": "2026-11-26",
-    "modifiedAt": "2026-11-26",
-    "targetKeyword": "que hacer en madrid este fin de semana 27 al 29 de noviembre",
-    "searchVolume": "14.800 búsquedas/mes",
-    "keywordDifficulty": "Media (35/100)",
-    "image": "images/venues/mad-finde27-hero.jpg",
-    "imageAlt": "Instalación lumínica nocturna real de Naturaleza Encendida en Madrid",
-    "imageCredit": "Foto oficial: Naturaleza Encendida (naturalezaencendida.com)",
-    "excerpt": "El fin de semana del 27 al 29 de noviembre concentra en Madrid grandes citas culturales y navideñas con fecha marcada: el primer fin de semana de Naturaleza Encendida (Alicia en el País de las Maravillas) y las casetas de la Plaza Mayor, la traca final del 44º Festival de Otoño en Teatros del Canal junto al nuevo Circo Price en Navidad (Raluy Legacy), y los últimos días gratis de «Fronteras del Clima» en Conde Duque hasta el domingo 29.",
-    "priceRange": "Planes Gratis y Entradas 12 €–25 €",
-    "neighborhoods": [
-      "Moncloa / Botánico UCM",
-      "Chamberí (Canal) / Ronda de Atocha",
-      "Conde Duque / Plaza Mayor"
-    ],
-    "affiliate": {
-      "partner": "Tiqets",
-      "badge": "Completa la escapada en Madrid",
-      "title": "Entrada al Mirador del Faro de Moncloa o Palacio de Liria",
-      "description": "Combina Naturaleza Encendida junto a Ciudad Universitaria con las vistas desde el vecino Faro de Moncloa o una visita al Palacio de Liria.",
-      "price": "Desde 4 € (Faro) / 16 € (Palacio de Liria)",
-      "url": "https://tp.media/r?campaign_id=89&marker=785377&p=2074&trs=581302&u=https%3A%2F%2Fwww.tiqets.com%2Fes%2Fatracciones-madrid-c66254%2F",
-      "ctaText": "Ver entradas y horarios →"
-    },
-    "generatedByAgent": true,
-    "faqs": [
-      {
-        "question": "¿Dónde se celebra Naturaleza Encendida en Madrid en 2026?",
-        "answer": "En el Real Jardín Botánico Alfonso XIII (dentro del campus de la Universidad Complutense, Metro Ciudad Universitaria L6), estrenando la edición temática de Alicia en el País de las Maravillas."
-      },
-      {
-        "question": "¿Qué funciones coinciden justo este fin de semana en el 44º Festival de Otoño y Circo Price?",
-        "answer": "Del 27 al 29 de noviembre el Festival de Otoño despide su edición en Teatros del Canal con NÔT, The Forest y Collons! (y Contra Antígona en Conde Duque), mientras el Teatro Circo Price estrena campaña navideña con Circo Raluy Legacy."
-      },
-      {
-        "question": "¿Hace falta entrada para ver «Fronteras del Clima» en Conde Duque?",
-        "answer": "No: la muestra fotográfica de Santi Palacios con ACNUR en el Patio Central de Conde Duque tiene entrada libre gratuita con audioguía, y termina justo este domingo 29 de noviembre."
-      }
-    ],
+    "weekendDates": "4 al 8 de diciembre",
+    "slug": "planes-este-fin-de-semana-madrid-que-hacer-hoy",
+    "title": "Madrid en el Puente de Diciembre (4 al 8 de diciembre): luces, belenes y planes",
+    "metaTitle": "Qué hacer en Madrid el Puente de Diciembre 2026 (4 al 8 dic)",
+    "metaDescription": "Guía de planes en Madrid para el Puente de Diciembre 2026 (4 al 8 de diciembre, puente de 4 días): luces del centro, Plaza Mayor, Naturaleza Encendida, musicales y museos.",
+    "keyword": "planes puente de diciembre madrid 2026 que hacer",
+    "publishedAt": "2026-12-03",
+    "readTime": "5 min",
+    "priceRange": "Planes gratis + entradas desde 14 €",
+    "excerpt": "Madrid disfruta del Puente de Diciembre del 4 al 8 de diciembre con cuatro días festivos: luces en Gran Vía y Alcalá, Mercadillo de la Plaza Mayor, Cortylandia, Naturaleza Encendida y refugios culturales sin colas.",
+    "image": "images/venues/mad-puente-dic-hero.jpg",
+    "imageAlt": "Gran Vía y centro de Madrid iluminados de noche durante el Puente de Diciembre",
+    "imageCredit": "Foto: Wikimedia Commons (CC0)",
+    "intro": "Al trasladarse el festivo del Día de la Constitución al **lunes 7 de diciembre**, Madrid vive un **puente oficial de cuatro días (del sábado 5 al martes 8 de diciembre, arrancando desde el viernes 4 por la tarde)** con la Navidad funcionando ya al cien por cien. Es el momento de combinar el paseo nocturno bajo las luces con grandes espectáculos y escapadas urbanas bien planificadas para esquivar las horas punta.",
     "sections": [
       {
-        "heading": "1. Primer finde de Naturaleza Encendida (Alicia) y estreno de la Plaza Mayor",
-        "venue": "Real Jardín Botánico Alfonso XIII (UCM) y Plaza Mayor (104 casetas)",
-        "location": "Av. Complutense s/n · Metro Ciudad Universitaria (L6) · Centro Metro Sol",
-        "price": "Naturaleza Encendida desde ~14 € · Plaza Mayor y La Navideña acceso libre",
-        "lat": 40.4449,
-        "lng": -3.7279,
-        "image": "images/venues/mad-finde27-botanico-sec1.jpg",
-        "imageAlt": "Puestos reales del mercadillo navideño de la Plaza Mayor de Madrid iluminados de noche",
-        "imageCredit": "Foto: Wikimedia Commons (CC BY-SA 4.0)",
-        "content": "Recién inaugurada esta misma semana (el 24–25 de noviembre), **Naturaleza Encendida** estrena edición en el **Real Jardín Botánico Alfonso XIII (UCM)** transformando el recinto en un bosque nocturno inspirado en *Alicia en el País de las Maravillas* con esculturas lumínicas gigantes y música inmersiva.\n\nAl mismo tiempo, el centro vive la apertura de las **104 casetas de la Plaza Mayor** junto con la primera semana de hielo en **La Navideña de Plaza de España**. Si quieres patinar este finde, compara tarifas y horarios en nuestra guía de [pistas de hielo en Madrid en Navidad 2026](/madrid/pistas-hielo-navidad-madrid-patinar-horarios-precios/)."
+        "heading": "El eje navideño del centro: Plaza Mayor, Cortylandia y luces al anochecer",
+        "venue": "Puerta del Sol, Plaza Mayor, Calle Preciados y Gran Vía",
+        "location": "Centro de Madrid · Metro Sol (L1, L2, L3) y Ópera (L2, L5)",
+        "price": "Acceso gratuito al mercadillo, Cortylandia y paseo de luces",
+        "lat": 40.4169,
+        "lng": -3.7035,
+        "image": "images/venues/mad-puente-dic-sol.jpg",
+        "imageAlt": "Puerta del Sol iluminada de noche con ambiente navideño en el centro de Madrid",
+        "imageCredit": "Foto: Wikimedia Commons (CC BY-SA 2.0)",
+        "content": "El gran clásico del Puente de Diciembre en Madrid arranca al caer la tarde entre la **Puerta del Sol**, la **Calle Preciados** —con los pases gratuitos de **Cortylandia** para los más pequeños— y las casetas del **Mercadillo de la Plaza Mayor**, donde ya puedes encontrar figuras de belén, musgo y artículos festivos. Como el centro se llena entre las 18:30 y las 21:00 h, el mejor truco estos cuatro días es recorrer el mercadillo por la mañana (11:00–13:00 h) y reservar la tarde-noche para caminar por **Alcalá, Cibeles y Gran Vía**.\n\nSi buscas un plan nocturno diferente fuera del bullicio de Sol, recuerda que ya está abierto el recorrido inmersivo de [Naturaleza Encendida Madrid 2026 (Alicia) en Ciudad Universitaria](/madrid/naturaleza-encendida-madrid-alicia-entradas-horarios-como-llegar/) y todas las [pistas de hielo en Madrid en Navidad 2026](/madrid/pistas-hielo-navidad-madrid-patinar-horarios-precios/)."
       },
       {
-        "heading": "2. Clausura del 44º Festival de Otoño (27–29 nov) y Circo Price en Navidad",
-        "venue": "Teatros del Canal (C/ de Cea Bermúdez, 1) y Teatro Circo Price (Ronda de Atocha, 35)",
-        "location": "Metro Canal (L2, L7) para Teatros del Canal · Metro Embajadores / Lavapiés para Circo Price",
-        "price": "Entradas de festival desde ~15 €–22 € · Circo Price (Circo Raluy Legacy) desde ~18 €",
-        "lat": 40.4059,
-        "lng": -3.6987,
-        "image": "images/venues/mad-finde27-teatrocirco-sec2.jpg",
-        "imageAlt": "Fachada real del Teatro Circo Price en Ronda de Atocha, Madrid",
+        "heading": "Belenes institucionales, musicales y cultura a cubierto",
+        "venue": "Palacio de Cibeles, Real Casa de Correos y Paseo del Arte",
+        "location": "Metro Banco de España (L2), Sol y Estación del Arte (L1)",
+        "price": "Belenes gratuitos (reserva online recomendada en Cibeles) · Museos según tarifa",
+        "lat": 40.4189,
+        "lng": -3.6921,
+        "image": "images/venues/mad-puente-dic-palacio.jpg",
+        "imageAlt": "Palacio Real y arquitectura monumental iluminada de noche en Madrid",
         "imageCredit": "Foto: Wikimedia Commons (CC BY-SA 3.0)",
-        "content": "Si te apetece un plan cultural potente justo estos tres días, el **44º Festival de Otoño de Madrid** celebra su fin de semana de clausura (del **27 al 29 de noviembre**) en **Teatros del Canal** con estrenos de danza y escena internacional como *NÔT* (viernes 27 y sábado 28), *The Forest* y *Collons!* (sábado 28 y domingo 29), además de *Contra Antígona* en Condeduque.\n\nPara quienes prefieran un espectáculo clásico con aire vintage de carpa, en Ronda de Atocha ya ha arrancado **Circo Price en Navidad** con **Circo Raluy Legacy**, perfecto para tarde de sábado o domingo en pareja o con amigos."
+        "content": "El puente es también la primera gran oportunidad para entrar sin prisas en los dos nacimientos institucionales más buscados de la capital: el **Belén del Ayuntamiento en CentroCentro (Palacio de Cibeles)** —de entrada gratuita con reserva previa— y el **Belén de la Real Casa de Correos en la Puerta del Sol**.\n\nPara completar el fin de semana largo si refresca, la cartelera de musicales de la Gran Vía y las exposiciones del **Paseo del Arte** (Prado, Thyssen y Reina Sofía) están en su punto álgido; conviene reservar tanto entradas como restaurantes del centro con al menos 48 horas de antelación. Tienes también la ruta completa de luces y churrerías en nuestra guía de [mercadillos y luces de Navidad en Madrid 2026](/madrid/mercadillos-navidad-madrid-plaza-mayor-encendido-luces-ruta/)."
+      }
+    ],
+    "tips": [
+      "En Madrid el lunes 7 de diciembre es festivo autonómico: aprovecha las mañanas del domingo 6 o lunes 7 (10:30–12:30 h) para visitar el centro con mucha menos gente.",
+      "Muévete en Metro evitando bajar directamente en Sol en hora punta (usa Ópera, Sevilla, Tirso de Molina o Banco de España y camina cinco minutos).",
+      "Reserva mesa para comer o cenar en el centro cuanto antes: el puente de diciembre es uno de los fines de semana con mayor ocupación hotelera del año."
+    ],
+    "faq": [
+      {
+        "q": "¿Es festivo el lunes 7 de diciembre de 2026 en Madrid?",
+        "a": "Sí, la Comunidad de Madrid traslada el festivo del domingo 6 al lunes 7 de diciembre, formando un puente oficial de 4 días hasta el martes 8."
       },
       {
-        "heading": "3. Despedida de «Fronteras del Clima» en Conde Duque (hasta el 29 nov) y conciertos",
-        "venue": "Centro Cultural Conde Duque + Salas (Las Ventas, La Riviera, Vistalegre)",
-        "location": "C/ del Conde Duque, 11 · Metro Ventura Rodríguez / Noviciado / San Bernardo",
-        "price": "Conde Duque entrada gratuita con audioguía · Conciertos desde 20 €–35 €",
-        "lat": 40.4275,
-        "lng": -3.7106,
-        "image": "images/venues/mad-finde27-luces-sec3.jpg",
-        "imageAlt": "Iluminación real de Navidad entre Gran Vía y Calle de Alcalá con esfera luminosa en Madrid",
-        "imageCredit": "Foto: Wikimedia Commons (CC BY 3.0)",
-        "content": "Últimos tres días para ver **«Fronteras del Clima»** de Santi Palacios (con ACNUR) en el Patio Central de **Conde Duque**, que **clausura definitivamente este domingo 29 de noviembre** tras su gira por España (entrada gratuita con audioguía del propio autor).\n\nAdemás, el finde viene cargadísimo de directos en la ciudad: **Padre Guilherme** en Vistalegre y **Abhir** en Live Las Ventas el viernes 27; **Barón Rojo**, **Luck Ra** (La Riviera) y **Los Fabulosos Cadillacs** (Sala Mon) el sábado 28. Para enlazar luego por el centro iluminado, guarda nuestra [ruta de luces y mercadillos de Navidad en Madrid](/madrid/mercadillos-navidad-madrid-plaza-mayor-encendido-luces-ruta/)."
+        "q": "¿Qué planes gratis hay en Madrid este Puente de Diciembre?",
+        "a": "El recorrido de luces por Gran Vía y Alcalá, el Mercadillo de la Plaza Mayor, Cortylandia y los belenes de Cibeles y la Puerta del Sol."
       }
-    ]
+    ],
+    "cta": {
+      "partner": "Navidad Madrid",
+      "badge": "Programa oficial",
+      "title": "Consultar horarios oficiales de Navidad en Madrid 2026",
+      "description": "Revisa horarios de belenes municipales, pistas de hielo, iluminación y actividades familiares para el Puente de Diciembre.",
+      "url": "https://www.navidadmadrid.com/"
+    }
   },
   {
-    "id": "barcelona-planes-fin-de-semana-agenda",
-    "slug": "planes-este-fin-de-semana-barcelona-que-hacer-hoy",
-    "articleType": "roundup",
-    "title": "Barcelona este finde (27 al 29 de noviembre): estreno de Santa Llúcia, Gràcia y Natalis",
-    "metaTitle": "Qué hacer en Barcelona del 27 al 29 de noviembre: Fira Santa Llúcia, Gràcia y Natalis | Qué Plan Hoy",
-    "metaDescription": "Agenda exacta para el 27 al 29 de noviembre de 2026 en Barcelona: apertura oficial de Fira de Santa Llúcia y Nadal al Port (27 nov), Feria de Artesanos de Gràcia (27–29 nov), estreno de Natalis y Fira de l'Avet (28 nov).",
+    "id": "bcn-puente-diciembre-2026-planes",
     "city": "Barcelona",
     "category": "Este Fin de Semana",
-    "categoryIcon": "🔥",
-    "weekendDates": "27 al 29 de noviembre",
-    "readTime": "8 min",
-    "publishedAt": "2026-11-26",
-    "modifiedAt": "2026-11-26",
-    "targetKeyword": "que hacer en barcelona este fin de semana 27 al 29 de noviembre",
-    "searchVolume": "12.400 búsquedas/mes",
-    "keywordDifficulty": "Media (33/100)",
-    "image": "images/venues/bcn-finde27-hero.jpg",
-    "imageAlt": "Puestos reales de figuras de belén y artesanía en la Fira de Santa Llúcia de Barcelona",
+    "weekendDates": "4 al 8 de diciembre",
+    "slug": "planes-este-fin-de-semana-barcelona-que-hacer-hoy",
+    "title": "Barcelona en el Puente de Diciembre (4 al 8 de diciembre): Santa Llúcia, Sant Pau y ruta modernista",
+    "metaTitle": "Qué hacer en Barcelona el Puente de Diciembre 2026 (4 al 8 dic)",
+    "metaDescription": "Planes en Barcelona del 4 al 8 de diciembre de 2026: Fira de Santa Llúcia, Sagrada Família, Els Llums de Sant Pau (El Principito), pistas de hielo y arquitectura modernista.",
+    "keyword": "planes puente de diciembre barcelona 2026 que hacer",
+    "publishedAt": "2026-12-03",
+    "readTime": "5 min",
+    "priceRange": "Ferias gratis + espectáculos desde 14,90 €",
+    "excerpt": "Del 4 al 8 de diciembre Barcelona despliega sus ferias navideñas centenarias (Santa Llúcia y Sagrada Família), Els Llums de Sant Pau y paseos modernistas sin las colas del verano.",
+    "image": "images/venues/bcn-puente-dic-hero.jpg",
+    "imageAlt": "Sagrada Família iluminada al anochecer en Barcelona durante diciembre",
     "imageCredit": "Foto: Wikimedia Commons (CC BY-SA 4.0)",
-    "excerpt": "Este fin de semana (del 27 al 29 de noviembre de 2026) marca la gran avalancha de inauguraciones en Barcelona: el viernes 27 arrancan la Fira de Santa Llúcia, Nadal al Port Vell y el mercadillo de Westfield La Maquinista; del 27 al 29 coincide la Feria de Artesanos en Plaça del Diamant (Gràcia); y el sábado 28 abren tanto Natalis en el Poble Espanyol como la Fira de l'Avet d'Espinelves.",
-    "priceRange": "Ferias Gratis · Natalis / Sant Pau 12 €–18 €",
-    "neighborhoods": [
-      "Barri Gòtic / Port Vell",
-      "Vila de Gràcia (Plaça del Diamant)",
-      "Montjuïc / Poble Espanyol"
-    ],
-    "affiliate": {
-      "partner": "Tiqets",
-      "badge": "Reserva pases para este finde",
-      "title": "Els Llums de Sant Pau o Poble Espanyol (Natalis)",
-      "description": "Combina las ferias de estreno en el centro con las entradas horarias de Natalis en el Poble Espanyol (abre justo el 28 nov) o el circuito de luz de Sant Pau.",
-      "price": "Desde 12 € (Sant Pau) / Poble Espanyol",
-      "url": "https://tp.media/r?campaign_id=89&marker=785377&p=2074&trs=581302&u=https%3A%2F%2Fwww.tiqets.com%2Fes%2Fatracciones-barcelona-c66342%2F",
-      "ctaText": "Ver entradas y horarios →"
-    },
-    "generatedByAgent": true,
-    "faqs": [
-      {
-        "question": "¿Qué día abre exactamente la Fira de Santa Llúcia y Nadal al Port en 2026?",
-        "answer": "Ambos arrancan precisamente el viernes 27 de noviembre de 2026 (Santa Llúcia frente a la Catedral de 10:00 a 21:00 h, y Nadal al Port junto al Moll de la Fusta), coincidiendo con la inauguración del mercado de Westfield La Maquinista."
-      },
-      {
-        "question": "¿Cuál es el horario de la Feria de Artesanos de Gràcia del 27 al 29 de noviembre?",
-        "answer": "Se instala en la Plaça del Diamant exclusivamente durante los tres días del fin de semana (27, 28 y 29 de noviembre) de 12:00 a 21:00 h."
-      },
-      {
-        "question": "¿Cuándo empieza Natalis en el Poble Espanyol y la Fira de l'Avet d'Espinelves?",
-        "answer": "Los dos abren sus puertas este sábado 28 de noviembre de 2026, siendo la gran novedad del sábado y domingo tanto en Montjuïc como para escapada de mañana a Osona."
-      }
-    ],
+    "intro": "Aunque en Cataluña el **lunes 7 de diciembre es laborable** y el gran festivo es el **martes 8 (la Inmaculada)**, Barcelona vive el primer gran fin de semana de diciembre con toda la maquinaria navideña en marcha. Es un momento excelente para disfrutar de la ciudad con menos presión turística que en verano, entre ferias centenarias, iluminación nocturna y paseos modernistas.",
     "sections": [
       {
-        "heading": "1. Viernes 27 nov: estreno de Fira de Santa Llúcia y Nadal al Port Vell",
-        "venue": "Plaça de la Seu (Catedral) y Moll de la Fusta (Port Vell)",
-        "location": "Metro Jaume I (L4) para Catedral · Barceloneta / Drassanes para Port Vell",
-        "price": "Acceso libre y gratuito (10:00–21:00 h en Santa Llúcia)",
+        "heading": "Ferias navideñas frente a la Catedral y la Sagrada Família",
+        "venue": "Fira de Santa Llúcia y Fira de Nadal de la Sagrada Família",
+        "location": "Pla de la Seu (Metro L4 Jaume I) y Plaça de la Sagrada Família (Metro L2/L5)",
+        "price": "Entrada libre · Abiertas todos los días de 10:00 a 21:00 h",
         "lat": 41.384,
         "lng": 2.1762,
-        "image": "images/venues/bcn-finde27-portvell-sec2.jpg",
-        "imageAlt": "Noria iluminada real de Nadal al Port Vell en el Moll de la Fusta de Barcelona",
+        "image": "images/venues/bcn-puente-dic-gracia.jpg",
+        "imageAlt": "Iluminación navideña y arquitectura modernista en el Eixample de Barcelona",
         "imageCredit": "Foto: Wikimedia Commons (CC BY-SA 4.0)",
-        "content": "Doble inauguración oficial el **viernes 27 de noviembre**: al pie de la Catedral abre la histórica **Fira de Santa Llúcia** (pesebres, *tiones*, muérdago y zambombas), mientras que junto al mar arranca **Nadal al Port** en el Moll de la Fusta con barcos históricos iluminados y la gran noria.\n\nEse mismo fin de semana también se estrena el **Mercado de Westfield La Maquinista** (viernes 27, justo junto a su pista de hielo de >800 m² abierta el 26). Repasa todos los patinaderos en nuestra guía de [pistas de hielo en Barcelona](/barcelona/pistas-hielo-navidad-barcelona-patinar-horarios-precios/)."
+        "content": "El corazón tradicional del puente late en dos plazas imprescindibles: frente a la Catedral, la histórica **Fira de Santa Llúcia** (con más de dos siglos de historia) concentra puestos de figuras de pesebre, *caganers*, *tiós de Nadal* y zambombas artesanales; y a pocos minutos en metro, la **Fira de Nadal de la Sagrada Família** ofrece un ambiente más recogido con dulces artesanos y regalos a los pies de las torres de Gaudí.\n\nAl caer la tarde, el plan estrella a diez minutos andando por la Avenida Gaudí es entrar en [Els Llums de Sant Pau 2026 (edición El Principito)](/barcelona/els-llums-de-sant-pau-barcelona-2026-entradas-horarios-como-llegar/), donde los pabellones modernistas se iluminan con proyecciones y música."
       },
       {
-        "heading": "2. Feria de Artesanos en Gràcia (solo 27–29 nov) y tarde en Sant Pau",
-        "venue": "Plaça del Diamant (Vila de Gràcia) + Recinte Modernista de Sant Pau",
-        "location": "Metro Fontana (L3) para Gràcia · Sant Pau | Dos de Maig (L5)",
-        "price": "Feria de Gràcia gratuita (12:00–21:00 h) · Els Llums de Sant Pau ~12 €–16 €",
-        "lat": 41.4036,
-        "lng": 2.1558,
-        "image": "images/venues/bcn-finde27-santpau-sec1.jpg",
-        "imageAlt": "Fachada iluminada real del Recinte Modernista de Sant Pau durante Els Llums de Sant Pau",
-        "imageCredit": "Foto: Wikimedia Commons (CC BY-SA 4.0)",
-        "content": "Si prefieres artesanía de autor lejos del gentío del Gòtic, **exclusivamente del 27 al 29 de noviembre** se instala en la **Plaça del Diamant** la **Feria de Artesanos de Gràcia** (12:00–21:00 h), ideal para buscar joyería, ilustración y cerámica local antes de merendar por la calle Verdi.\n\nAl caer la tarde, puedes subir en línea 5 hasta el circuito nocturno de **Els Llums de Sant Pau** o comparar todas las paradas de la ciudad en nuestra guía de [mercadillos de Navidad en Barcelona](/barcelona/mercadillos-navidad-barcelona-fira-santa-llucia-sant-pau-luces/)."
-      },
-      {
-        "heading": "3. Sábado 28 nov: arranque de Natalis (Poble Espanyol) o escapada a Espinelves",
-        "venue": "Natalis Poble Espanyol (Montjuïc) / Fira de l'Avet (Espinelves)",
-        "location": "Av. Francesc Ferrer i Guàrdia, 13 (Montjuïc) · C-25 salida Espinelves (~1 h 10 min)",
-        "price": "Natalis según entrada al recinto · Espinelves y Fira de Canyelles acceso libre",
-        "lat": 41.3688,
-        "lng": 2.1483,
-        "image": "images/venues/bcn-finde27-sagrada-sec3.jpg",
-        "imageAlt": "Plaça Major del Poble Espanyol en Montjuïc, Barcelona, sede familiar de Natalis",
-        "imageCredit": "Foto: Wikimedia Commons (CC BY-SA 4.0)",
-        "content": "Para el **sábado 28 y domingo 29 de noviembre**, la gran novedad familiar es el estreno de **Natalis en el Poble Espanyol** (desde el 28 nov), que transforma sus calles y plazas en mundos navideños con pasacalles y juegos.\n\nSi prefieres carretera el sábado por la mañana, ese mismo día **28 de noviembre** arrancan dos clásicos de provincia muy queridos: la **45ª Fira de l'Avet d'Espinelves** (en pleno bosque de Osona) y la **Fira de Santa Llúcia de Canyelles** (Garraf/Penedès, 28 y 29 nov)."
+        "heading": "Paseo modernista iluminado, pistas de hielo y sabores de invierno",
+        "venue": "Passeig de Gràcia, Casa Batlló y pistas de patinaje de Barcelona",
+        "location": "Metro Passeig de Gràcia (L2, L3, L4) y conexiones de ciudad",
+        "price": "Paseo y luces gratis · Pistas de hielo desde ~7 €–12 €",
+        "lat": 41.3917,
+        "lng": 2.1649,
+        "image": "images/venues/bcn-puente-dic-batllo.jpg",
+        "imageAlt": "Fachada iluminada de la Casa Batlló en Passeig de Gràcia, Barcelona",
+        "imageCredit": "Foto: Wikimedia Commons (CC BY-SA 3.0 es)",
+        "content": "Recorrer el **Passeig de Gràcia** entre las luces navideñas y las fachadas encendidas de **Casa Batlló** y **La Pedrera** es uno de los paseos urbanos más agradecidos de diciembre. Si viajas en familia o buscas actividad al aire libre, puedes combinarlo con el Tibidabo o La Maquinista consultando nuestra guía de [pistas de hielo en Barcelona en Navidad 2026](/barcelona/pistas-hielo-navidad-barcelona-patinar-horarios-precios/).\n\nPara completar el fin de semana, aprovecha el martes 8 por la mañana para subir a alguno de los [6 miradores gratis en Barcelona sin colas](/barcelona/miradores-alternativos-barcelona-planes-gratis/) o descubrir los [mercadillos de Navidad en Barcelona 2026](/barcelona/mercadillos-navidad-barcelona-fira-santa-llucia-luces/)."
       }
-    ]
+    ],
+    "tips": [
+      "En Barcelona el lunes 7 de diciembre es día laborable (el comercio y el transporte funcionan con horario normal), mientras que el domingo 6 y el martes 8 son festivos.",
+      "Para ver la Fira de Santa Llúcia sin empujones, ve entre las 10:30 y las 12:30 h y deja el paseo por Passeig de Gràcia para el encendido de las 17:30 h.",
+      "Si quieres entrar a Els Llums de Sant Pau el sábado 5 o el lunes 7 por la tarde, reserva tu franja online con antelación."
+    ],
+    "faq": [
+      {
+        "q": "¿Es festivo el lunes 7 de diciembre en Barcelona?",
+        "a": "No; en Cataluña el lunes 7 de diciembre de 2026 es laborable. El festivo nacional es el martes 8 de diciembre (Inmaculada Concepción)."
+      },
+      {
+        "q": "¿Abren las ferias de Navidad el 6 y el 8 de diciembre en Barcelona?",
+        "a": "Sí, tanto la Fira de Santa Llúcia como la Fira de la Sagrada Família abren todos los días, incluidos domingos y festivos, en horario habitual."
+      }
+    ],
+    "cta": {
+      "partner": "Nadal Barcelona",
+      "badge": "Agenda municipal",
+      "title": "Consultar la agenda de Navidad en Barcelona 2026",
+      "description": "Revisa horarios de ferias navideñas, iluminación de calles, conciertos gratuitos y actividades familiares en el centro.",
+      "url": "https://www.barcelona.cat/nadal/es"
+    }
   },
   {
-    "id": "valencia-planes-fin-de-semana-agenda",
-    "slug": "planes-este-fin-de-semana-valencia-que-hacer-hoy",
-    "articleType": "roundup",
-    "title": "Valencia este finde (27 al 29 de noviembre): Fira de Casinos, Salón 2Ruedas y Alberic",
-    "metaTitle": "Qué hacer en Valencia del 27 al 29 de noviembre: Casinos, Salón 2Ruedas, Alberic y MuVIM | Qué Plan Hoy",
-    "metaDescription": "Planes confirmados del 27 al 29 de noviembre de 2026 en Valencia: Fira del Dolç Artesà en Casinos, Salón 2Ruedas en Feria Valencia, Mercado Medieval de Alberic, aviso de tráfico sin luces aún (se encienden el 4 dic) y MuVIM gratis.",
+    "id": "vlc-puente-diciembre-2026-planes",
     "city": "Valencia",
     "category": "Este Fin de Semana",
-    "categoryIcon": "🔥",
-    "weekendDates": "27 al 29 de noviembre",
-    "readTime": "8 min",
-    "publishedAt": "2026-11-26",
-    "modifiedAt": "2026-11-26",
-    "targetKeyword": "que hacer en valencia este fin de semana 27 al 29 de noviembre",
-    "searchVolume": "8.100 búsquedas/mes",
-    "keywordDifficulty": "Baja (26/100)",
-    "image": "images/venues/vlc-finde27-hero.jpg",
-    "imageAlt": "Fuente del Turia en la Plaza de la Virgen en pleno centro histórico de Valencia",
+    "weekendDates": "4 al 8 de diciembre",
+    "slug": "planes-este-fin-de-semana-valencia-que-hacer-hoy",
+    "title": "Valencia en el Puente de Diciembre (4 al 8 de diciembre): Plaza de la Reina, Feria de Atracciones y mar",
+    "metaTitle": "Qué hacer en Valencia el Puente de Diciembre 2026 (4 al 8 dic)",
+    "metaDescription": "Planes en Valencia del 4 al 8 de diciembre de 2026: Feria de Artesanía en Plaza de la Reina, luces del Ayuntamiento, Feria de Atracciones de La Marina, Oceanogràfic y playa.",
+    "keyword": "planes puente de diciembre valencia 2026 que hacer",
+    "publishedAt": "2026-12-03",
+    "readTime": "5 min",
+    "priceRange": "Planes gratis + ocio familiar según actividad",
+    "excerpt": "Con temperaturas mediterráneas suaves, Valencia ofrece del 4 al 8 de diciembre su Feria de Artesanía en Plaza de la Reina, las luces del Ayuntamiento, la Feria de Atracciones de Navidad y paseos junto al mar.",
+    "image": "images/venues/vlc-puente-dic-hero.jpg",
+    "imageAlt": "Lonja de la Seda y casco histórico de Valencia en diciembre",
     "imageCredit": "Foto: Wikimedia Commons (CC BY-SA 4.0)",
-    "excerpt": "Ojo si planeas este fin de semana en Valencia (del 27 al 29 de noviembre de 2026): el encendido oficial de las luces de Navidad se retrasa al 4 de diciembre, pero los días 27 y 28 habrá cortes y restricciones de tráfico en el centro por afluencia comercial. A cambio, la agenda trae tres citas exactas solo de estos días: la Fira del Dolç Artesà y Turrones de Casinos, el Salón 2Ruedas en Feria Valencia y el Mercado Medieval de Alberic.",
-    "priceRange": "Ferias Gratis · MuVIM 0 €–2 € · Salón 2Ruedas ~10 €",
-    "neighborhoods": [
-      "Feria Valencia / Benimàmet",
-      "Casinos (~30 min por CV-35)",
-      "Alberic (A-7) y Ciutat Vella"
-    ],
-    "affiliate": {
-      "partner": "Tiqets",
-      "badge": "Plan complementario en la ciudad",
-      "title": "Entradas para el Oceanogràfic o Hemisfèric de Valencia",
-      "description": "Combina las ferias gastronómicas del fin de semana con una mañana en la Ciudad de las Artes y las Ciencias evitando colas en taquilla.",
-      "price": "Desde 9 € (Hemisfèric) / 36 € (Oceanogràfic)",
-      "url": "https://tp.media/r?campaign_id=89&marker=785377&p=2074&trs=581302&u=https%3A%2F%2Fwww.tiqets.com%2Fes%2Fatracciones-valencia-c66424%2F",
-      "ctaText": "Ver entradas y horarios →"
-    },
-    "generatedByAgent": true,
-    "faqs": [
-      {
-        "question": "¿Hay encendido de luces de Navidad en Valencia del 27 al 29 de noviembre?",
-        "answer": "No en 2026: el Ayuntamiento de València ha fijado el encendido navideño oficial para el viernes 4 de diciembre. Sin embargo, el viernes 27 y sábado 28 se activan restricciones de tráfico en el centro por las compras de fin de noviembre."
-      },
-      {
-        "question": "¿Qué fechas exactas se celebra la Fira del Dolç Artesà de Casinos?",
-        "answer": "Del viernes 27 al domingo 29 de noviembre de 2026, a unos 30 minutos de Valencia por la autovía CV-35, con degustaciones de turrones artesanos, peladillas, chocolate y puestos tradicionales."
-      },
-      {
-        "question": "¿Se puede ir en transporte público al Salón 2Ruedas en Feria Valencia?",
-        "answer": "Sí, la línea 4 del tranvía (parada Fira València) y la línea 2 de Metrovalencia (Les Carolines/Fira) dejan justo en el recinto ferial del Pabellón 7."
-      }
-    ],
+    "intro": "Mientras media España busca abrigo, Valencia regala en el **Puente de Diciembre (4 al 8 de diciembre)** mañanas luminosas junto al Mediterráneo y tardes ya vestidas de Navidad. Aunque en la Comunidad Valenciana el lunes 7 es laborable (con el martes 8 como festivo nacional), el fin de semana largo concentra algunos de los mejores planes al aire libre de todo el invierno.",
     "sections": [
       {
-        "heading": "1. Fira del Dolç Artesà, Peladilles i Torrons de Casinos (del 27 al 29 de noviembre)",
-        "venue": "Feria de Turismo y Dulces Artesanos de Casinos (La Serranía)",
-        "location": "Plaza Gallipoli / Parque de los Maestros Turroneros, Casinos · Autovía CV-35 (~30 min desde Valencia)",
-        "price": "Entrada gratuita · Degustaciones y compra directa en obradores locales",
-        "lat": 39.7011,
-        "lng": -0.7088,
-        "image": "images/venues/vlc-finde27-casinos-sec2.jpg",
-        "imageAlt": "Turrón artesano blando y duro de almendra recién cortado sobre madera, dulce estrella de la Fira de Casinos",
-        "imageCredit": "Foto: Wikimedia Commons (CC BY 2.0)",
-        "content": "El plan estrella y cien por cien exclusivo de este fin de semana está a media hora de la capital: del **27 al 29 de noviembre de 2026**, **Casinos** celebra su célebre **Fira del Dolç Artesà, Peladilles i Torrons**, donde maestros turroneros abren sus obradores con barras de almendra marcona recién hechas, peladillas, chocolates y feria artesanal callejera.\n\nTen en cuenta además un dato clave de agenda en la ciudad: en Valencia el **encendido navideño no será hasta el 4 de diciembre**, y **los días 27 y 28 de noviembre habrá restricciones de tráfico en el centro** por la gran afluencia comercial, así que salir hacia La Serranía o moverte en metro resulta todavía más cómodo. Y si quieres ver cuándo arranca la pista de hielo del centro, mira nuestra guía de [pistas de hielo en Valencia 2026](/valencia/pistas-hielo-navidad-valencia-patinar-horarios-precios/)."
-      },
-      {
-        "heading": "2. Salón 2Ruedas en Feria Valencia (27–29 nov) y domingo gratis en el MuVIM",
-        "venue": "Salón 2Ruedas (Pabellón 7, Feria Valencia) + MuVIM (C/ de Quevedo, 10)",
-        "location": "Tram L4 Fira València / Metro L2 · MuVIM en Metro Àngel Guimerà o Xàtiva",
-        "price": "Salón 2Ruedas desde ~10 € · MuVIM gratis el domingo (~2 € sábado)",
-        "lat": 39.5008,
-        "lng": -0.4272,
-        "image": "images/venues/vlc-finde27-muvim-sec1.jpg",
-        "imageAlt": "Interior real del museo MuVIM en Valencia con la histórica maqueta de la ciudad",
-        "imageCredit": "Foto: Wikimedia Commons (CC BY 4.0)",
-        "content": "Si te quedas en la ciudad y te gustan las motos o el ciclismo urbano, el **Pabellón 7 de Feria Valencia** acoge únicamente del **27 al 29 de noviembre** el **Salón 2Ruedas**, con circuitos de pruebas, exhibiciones stunt y novedades del sector.\n\nPara completar el domingo sin gastar un euro y sin coche en el centro, entra gratis al **MuVIM** para ver la exposición **«Jaume I, regnar el futur»**, y aprovecha para revisar qué se prepara para la semana siguiente en nuestra [ruta de mercadillos y encendido del 4 de diciembre en Valencia](/valencia/mercadillos-navidad-valencia-plaza-reina-luces-ayuntamiento-colon/)."
-      },
-      {
-        "heading": "3. Fira de l'Alliberament Senyorial y Mercado Medieval de Alberic (27–29 nov)",
-        "venue": "Casco Histórico de Alberic (Ribera Alta)",
-        "location": "Metro L1 directo hasta Alberic (~50 min desde el centro) o A-7 (~35 min)",
-        "price": "Acceso libre y gratuito durante todo el fin de semana",
-        "lat": 39.1173,
-        "lng": -0.5205,
-        "image": "images/venues/vlc-finde27-alberic-sec3.jpg",
-        "imageAlt": "Calle engalanada con banderines y puestos de artesanía en un mercado medieval tradicional",
+        "heading": "Artesanía en la Plaza de la Reina, luces del Ayuntamiento y Belén del Salón de Cristal",
+        "venue": "Plaza de la Reina, Plaza del Ayuntamiento y entorno de la Lonja de la Seda",
+        "location": "Ciutat Vella · Metro Xàtiva (L3, L5, L9) y Colón",
+        "price": "Entrada libre al mercado, luces y Belén del Salón de Cristal",
+        "lat": 39.4742,
+        "lng": -0.3756,
+        "image": "images/venues/vlc-puente-dic-ocean.jpg",
+        "imageAlt": "Arquitectura del Oceanogràfic y entorno de la Ciudad de las Artes en Valencia",
         "imageCredit": "Foto: Wikimedia Commons (CC BY-SA 4.0)",
-        "content": "Otra cita que solo ocurre estos tres días exactos (**27 al 29 de noviembre**): **Alberic** conmemora su histórica liberación señorial con un gran **Mercado Medieval**, recreaciones históricas, cetrería, tabernas al aire libre y oficios artesanos que ocupan las calles del casco antiguo.\n\nLo mejor es ir sin complicaciones de aparcamiento en la **Línea 1 de Metrovalencia** directamente hasta la estación de Alberic."
+        "content": "El casco histórico concentra la ruta navideña más fácil de hacer a pie: comienza en la **Feria de Artesanía de Navidad de la Plaza de la Reina** —ideal para comprar cerámica valenciana, cuero y regalos hechos a mano frente al Miguelete—, acércate al **Belén monumental del Salón de Cristal** (ya abierto desde el 2 de diciembre) y termina al anochecer viendo el árbol gigante y la pista de patinaje en la **Plaza del Ayuntamiento**.\n\nSi viajas con niños, el puente es además el momento perfecto para visitar el **Oceanogràfic** sin el calor del verano o disfrutar ya de la gran **Feria de Atracciones de Navidad** en La Marina, cuyos detalles tienes en nuestra guía de [Navidad en la Ciudad de las Artes y las Ciencias y Feria de Atracciones 2026](/valencia/navidad-ciudad-artes-ciencias-feria-atracciones-valencia-2026-horarios/)."
+      },
+      {
+        "heading": "Arroz frente al Mediterráneo en la Malvarrosa o escapada a la Albufera",
+        "venue": "Playa de la Malvarrosa, La Marina y Parque Natural de la Albufera",
+        "location": "Tranvía L4/L6 a la Malvarrosa o Bus EMT 24/25 hacia El Palmar",
+        "price": "Paseo gratuito · Bus EMT 24/25 tarifa urbana habitual",
+        "lat": 39.4773,
+        "lng": -0.3236,
+        "image": "images/venues/vlc-puente-dic-playa.jpg",
+        "imageAlt": "Paseo marítimo y playa de la Malvarrosa en Valencia con luz invernal",
+        "imageCredit": "Foto: Wikimedia Commons (CC BY-SA 3.0 es)",
+        "content": "El gran lujo del Puente de Diciembre en Valencia es poder comer un arroz al sol junto a la **Playa de la Malvarrosa** o escaparse en autobús hasta **El Palmar** para ver el atardecer en barca sobre la Albufera sin aglomeraciones. Tienes las paradas y frecuencias exactas en nuestra guía de [cómo ir a la Albufera y El Palmar en bus (Línea 24/25)](/valencia/como-ir-a-la-albufera-valencia-autobus-el-palmar-atardecer/).\n\nY para cerrar el día con ambiente festivo, tienes todas las ubicaciones y horarios en [mercadillos y luces de Navidad en Valencia 2026](/valencia/mercadillos-navidad-valencia-plaza-reina-luces-ayuntamiento-colon/) y en [pistas de hielo en Valencia](/valencia/pistas-hielo-navidad-valencia-patinar-horarios-precios/)."
       }
-    ]
+    ],
+    "tips": [
+      "En la Comunidad Valenciana el lunes 7 de diciembre es laborable; aprovecha ese día si tienes puente para visitar el Oceanogràfic o el centro con menos colas.",
+      "Reserva restaurante en la Malvarrosa o El Palmar antes del viernes si quieres comer arroz el domingo 6 o el martes 8.",
+      "Ten en cuenta que el Mercado de Navidad de la Ciudad de las Artes abre el 12 de diciembre, pero la Feria de Atracciones de La Marina ya funciona todo el puente."
+    ],
+    "faq": [
+      {
+        "q": "¿Es festivo el lunes 7 de diciembre de 2026 en Valencia?",
+        "a": "No; en la Comunidad Valenciana el lunes 7 es laborable y el festivo nacional es el martes 8 de diciembre."
+      },
+      {
+        "q": "¿Qué está abierto en el Puente de Diciembre en Valencia?",
+        "a": "La Feria de Artesanía de la Plaza de la Reina, las luces y pista del Ayuntamiento, el Belén del Salón de Cristal y la Feria de Atracciones de Navidad."
+      }
+    ],
+    "cta": {
+      "partner": "Visit València",
+      "badge": "Agenda oficial",
+      "title": "Consultar planes oficiales de Navidad en Valencia 2026",
+      "description": "Revisa horarios de museos, belenes, ferias navideñas y transporte público para el Puente de Diciembre.",
+      "url": "https://www.visitvalencia.com/"
+    }
   },
   {
-    "id": "sevilla-planes-fin-de-semana-agenda",
-    "slug": "planes-este-fin-de-semana-sevilla-que-hacer-hoy",
-    "articleType": "roundup",
-    "title": "Sevilla este finde (27 al 29 de noviembre): Noche de la Luz, Feria ECO en Diputación y Magia",
-    "metaTitle": "Qué hacer en Sevilla del 27 al 29 de noviembre: Encendido Luces, Diputación ECO y Magia | Qué Plan Hoy",
-    "metaDescription": "Agenda confirmada en Sevilla del 27 al 29 de noviembre de 2026: encendido de las luces con Niña Pastori el viernes 27 (17:30 h) y mapping en San Francisco, Ferias del Pan, Aceite y ECO en Diputación (28–29 nov) y Festival Mundial de Magia.",
+    "id": "sev-puente-diciembre-2026-planes",
     "city": "Sevilla",
     "category": "Este Fin de Semana",
-    "categoryIcon": "🔥",
-    "weekendDates": "27 al 29 de noviembre",
-    "readTime": "8 min",
-    "publishedAt": "2026-11-26",
-    "modifiedAt": "2026-11-26",
-    "targetKeyword": "que hacer en sevilla este fin de semana 27 al 29 de noviembre",
-    "searchVolume": "9.900 búsquedas/mes",
-    "keywordDifficulty": "Baja (27/100)",
-    "image": "images/venues/sev-finde27-luces-hero.jpg",
-    "imageAlt": "Alumbrado navideño real sobre la Avenida de la Constitución y tranvía en Sevilla",
-    "imageCredit": "Foto: Wikimedia Commons (CC BY-SA 4.0)",
-    "excerpt": "Sevilla da su gran pistoletazo de salida navideño justo este fin de semana (del 27 al 29 de noviembre de 2026): el viernes 27 a las 17:30 h llega la «Noche de la Luz» con Niña Pastori en Avenida de la Constitución y arranca el mapping de Plaza de San Francisco; el sábado y domingo el Patio de la Diputación acoge las ferias gastronómicas del Pan, Aceite y ECO (gratis), y en Cartuja se celebra el Festival Mundial de Magia.",
-    "priceRange": "Encendido y Ferias Gratis · Magia y Alcázar 14 €–22 €",
-    "neighborhoods": [
-      "Av. de la Constitución / Plaza San Francisco",
-      "Menéndez Pelayo / Patio Diputación",
-      "Cartuja / Triana y Bormujos"
-    ],
-    "affiliate": {
-      "partner": "Tiqets",
-      "badge": "Completa el puente previo de fin de semana",
-      "title": "Real Alcázar de Sevilla o Crucero por el Guadalquivir",
-      "description": "Aprovecha el encendido del centro este fin de semana para visitar el Real Alcázar de día o ver las luces desde un paseo panorámico por el Guadalquivir.",
-      "price": "Desde 18 € (Crucero) / 20 € (Alcázar)",
-      "url": "https://tp.media/r?campaign_id=89&marker=785377&p=2074&trs=581302&u=https%3A%2F%2Fwww.tiqets.com%2Fes%2Fatracciones-sevilla-c66418%2F",
-      "ctaText": "Ver entradas y horarios →"
-    },
-    "generatedByAgent": true,
-    "faqs": [
-      {
-        "question": "¿A qué hora es el encendido de luces de Navidad en Sevilla este viernes 27 de noviembre?",
-        "answer": "La fiesta «Noche de la Luz» empieza a las 17:30 h en Avenida de la Constitución con concierto gratuito de Niña Pastori, y desde las 18:30 h arrancan los pases del videomapping en Plaza de San Francisco (hasta las 22:15 h)."
-      },
-      {
-        "question": "¿Qué horario tienen las Ferias del Pan, Aceite y ECO en la Diputación?",
-        "answer": "Se celebran únicamente el sábado 28 y domingo 29 de noviembre en el Patio de la Diputación de Sevilla (Avda. Menéndez Pelayo, 32) con entrada gratuita y degustaciones de productores de la provincia."
-      },
-      {
-        "question": "¿Hay algún plan gratuito para ir con niños en la provincia este finde?",
-        "answer": "Sí: además del encendido y el mapping del centro, del 27 al 29 de noviembre se celebra con entrada gratuita la IX Feria Playmobil de Bormujos con dioramas gigantes en la Caseta Municipal."
-      }
-    ],
+    "weekendDates": "4 al 8 de diciembre",
+    "slug": "planes-este-fin-de-semana-sevilla-que-hacer-hoy",
+    "title": "Sevilla en el Puente de Diciembre (4 al 8 de diciembre): Feria del Belén, Cajasol y luces sin agobios",
+    "metaTitle": "Qué hacer en Sevilla el Puente de Diciembre 2026 (4 al 8 dic)",
+    "metaDescription": "Planes en Sevilla para el Puente de Diciembre 2026 (del 4 al 8 de diciembre, 4 días festivos en Andalucía): Feria del Belén, Belén de Cajasol, Naturaleza Encendida y Sevilla On Ice.",
+    "keyword": "planes puente de diciembre sevilla 2026 que hacer",
+    "publishedAt": "2026-12-03",
+    "readTime": "5 min",
+    "priceRange": "Planes gratis + entradas desde ~14 €",
+    "excerpt": "Andalucía disfruta del Puente de Diciembre del 4 al 8 de diciembre con cuatro días festivos: Feria del Belén, apertura del gran Belén de Cajasol, luces en Sierpes y Avenida de la Constitución, y Naturaleza Encendida en el Real Alcázar.",
+    "image": "images/venues/sev-puente-dic-hero.jpg",
+    "imageAlt": "Plaza Nueva y Ayuntamiento de Sevilla iluminados de noche en diciembre",
+    "imageCredit": "Foto: Wikimedia Commons (CC BY-SA 3.0)",
+    "intro": "Al trasladar Andalucía el festivo del 6 de diciembre al **lunes 7**, Sevilla disfruta de un **puente oficial de cuatro días (del sábado 5 al martes 8 de diciembre)** con temperaturas suaves y todo el centro encendido. Es una fecha privilegiada para vivir la tradición belenista sevillana y el alumbrado antes de la avalancha de la semana de Nochebuena.",
     "sections": [
       {
-        "heading": "1. Viernes 27 nov: «Noche de la Luz» con Niña Pastori y mapping en San Francisco",
-        "venue": "Avenida de la Constitución y Plaza de San Francisco + Real Alcázar",
-        "location": "Centro Histórico · Metro Puerta de Jerez (L1) y Tranvía T1 Archivo de Indias / Plaza Nueva",
-        "price": "Acto de encendido y mapping gratuitos · Naturaleza Encendida Alcázar ~14 €–16 €",
-        "lat": 37.3886,
-        "lng": -5.9953,
-        "image": "images/venues/sev-finde27-alcazar-sec1.jpg",
-        "imageAlt": "Jardines y muralla del Real Alcázar de Sevilla iluminados de noche durante Naturaleza Encendida",
-        "imageCredit": "Foto oficial: Naturaleza Encendida (naturalezaencendida.com)",
-        "content": "El evento más señalado del fin de semana arranca el **viernes 27 de noviembre a las 17:30 h** en la **Avenida de la Constitución**: la **«Noche de la Luz»** enciende más de 9 millones de LEDs con música gratuita de **Niña Pastori** y da paso desde las **18:30 a 22:15 h** a los primeros pases diarios del **vídeo-mapping sobre la fachada del Ayuntamiento** en Plaza de San Francisco.\n\nEl sábado o domingo puedes redondear la noche en el **Real Alcázar** con *Naturaleza Encendida* o acercarte a la [Feria del Belén y dulces de convento en Sevilla](/sevilla/navidad-en-sevilla-feria-del-belen-luces-y-dulces-de-convento/)."
+        "heading": "Feria del Belén, apertura del Belén de Cajasol y paseo bajo las luces",
+        "venue": "Avenida de la Constitución, Plaza de San Francisco y Calle Sierpes",
+        "location": "Centro Histórico · Metro Puerta de Jerez (L1) y Tranvía Metrocentro",
+        "price": "Entrada libre a la Feria del Belén, Belén de Cajasol y alumbrado",
+        "lat": 37.3869,
+        "lng": -5.9943,
+        "image": "images/venues/sev-puente-dic-sierpes.jpg",
+        "imageAlt": "Ambiente peatonal en la céntrica Calle Sierpes de Sevilla",
+        "imageCredit": "Foto: Wikimedia Commons (CC BY-SA 4.0)",
+        "content": "El **sábado 5 de diciembre** marca uno de los estrenos más esperados del puente: la apertura del monumental **Belén de la Fundación Cajasol** en la Plaza de San Francisco (gratuito, de 11:00 a 21:00 h). A pocos pasos, junto a la Catedral y el Archivo de Indias, la **Feria del Belén** despliega decenas de casetas artesanas que se disfrutan de maravilla a media mañana antes de comer por el centro.\n\nAl caer la tarde, el paseo por **Avenida de la Constitución, Plaza Nueva, Tetuán y Sierpes** concentra el ambiente navideño y el olor a dulces recién salidos de los conventos (puedes seguir nuestra ruta en [Navidad en Sevilla 2026: Feria del Belén, luces y dulces de convento](/sevilla/navidad-en-sevilla-feria-del-belen-luces-y-dulces-de-convento/)). Un apunte útil: el espectáculo *Navigalia* sobre el Guadalquivir suele arrancar a partir del 18 de diciembre, así que durante este puente el protagonismo nocturno es del centro y del Alcázar."
       },
       {
-        "heading": "2. Sábado 28 y domingo 29: Ferias del Pan, Aceite, Aceitunas y ECO en Diputación",
-        "venue": "Patio de la Diputación de Sevilla (Avda. Menéndez Pelayo, 32)",
-        "location": "Junto a Jardines de Murillo · Metro Prado de San Sebastián (L1)",
-        "price": "Entrada libre y gratuita (sábado 28 y domingo 29 nov) · Constantina si haces escapada",
-        "lat": 37.3837,
-        "lng": -5.986,
-        "image": "images/venues/sev-finde27-diputacion-sec2.jpg",
-        "imageAlt": "Cata real de aceite de oliva virgen extra verde recién prensado y aceitunas frescas andaluzas",
-        "imageCredit": "Foto: Wikimedia Commons (CC BY-SA 4.0)",
-        "content": "Para la mañana del **sábado 28 o domingo 29 de noviembre**, el **Patio de la Diputación de Sevilla** se llena con dos ferias simultáneas con sello sevillano: la **XI Feria del Pan, Aceite y Aceitunas** junto a la **XI Feria de Productos ECO de la Provincia**.\n\nEs un plan gratuito de ambiente local estupendo para catar aceites nuevos de campaña, panes de pueblo y productos ecológicos. Si prefieres carretera hacia la Sierra Morena ese mismo sábado o domingo, **Constantina** celebra además su **XIII Feria del Mosto, Vino e Ibéricos** (28–29 nov)."
-      },
-      {
-        "heading": "3. Festival Mundial de Magia en Cartuja y Feria Playmobil en Bormujos (27–29 nov)",
-        "venue": "Ibercaja Auditorio Cartuja + Iglesia San Jacinto (Luminiscence) + Bormujos",
-        "location": "Isla de la Cartuja · Triana (C/ Pagés del Corro) · Recinto Ferial de Bormujos",
-        "price": "Feria Playmobil entrada gratuita · Magia y Luminiscence desde ~18 €",
-        "lat": 37.3991,
-        "lng": -6.0085,
-        "image": "images/venues/sev-finde27-triana-sec2.jpg",
-        "imageAlt": "Puente de Triana sobre el Guadalquivir mirando hacia la Isla de la Cartuja en Sevilla",
-        "imageCredit": "Foto: Wikimedia Commons (CC BY-SA 4.0)",
-        "content": "Dos citas con fecha exacta del **27 al 29 de noviembre**: en la Cartuja, el **Festival Mundial de Magia «¡Vive lo imposible!»** reúne a grandes ilusionistas internacionales en pases de viernes a domingo; y si vas en familia sin gastar entrada, la **IX Feria Playmobil de Bormujos** despliega dioramas gigantes y talleres todo el finde.\n\nSi por la noche prefieres cruzar al barrio vecino, tienes además **Luminiscence** proyectado sobre las bóvedas de San Jacinto en Triana, o consultar qué días abre el hielo en nuestra guía de [pistas de hielo en Sevilla](/sevilla/pistas-hielo-navidad-sevilla-patinar-horarios-precios/)."
+        "heading": "Noche mágica en el Real Alcázar y patinaje junto al Guadalquivir",
+        "venue": "Real Alcázar (Naturaleza Encendida) y Muelle de las Delicias (Sevilla On Ice)",
+        "location": "Patio de Banderas y Muelle de las Delicias · Paseo junto a la Torre del Oro",
+        "price": "Naturaleza Encendida (pase bonificado 19:00 h para sevillanos) · Sevilla On Ice según actividad",
+        "lat": 37.3824,
+        "lng": -5.9964,
+        "image": "images/venues/sev-puente-dic-torre.jpg",
+        "imageAlt": "Torre del Oro y ribera del Guadalquivir iluminadas al anochecer en Sevilla",
+        "imageCredit": "Foto: Wikimedia Commons (CC BY-SA 3.0 es)",
+        "content": "Para una noche memorable durante el puente, reserva pase en [Naturaleza Encendida Sevilla 2026 (Carmen de Bizet) en los Jardines del Real Alcázar](/sevilla/naturaleza-encendida-sevilla-carmen-alcazar-entradas-horarios/), donde proyecciones y música convierten el monumento en un escenario irrepetible.\n\nY si vienes en familia o buscas un plan activo al sol junto al río, camina por la ribera de la **Torre del Oro** hacia el Muelle de las Delicias para disfrutar de [Sevilla On Ice 2026 y las pistas de hielo de Sevilla](/sevilla/pistas-hielo-navidad-sevilla-patinar-horarios-precios/)."
       }
-    ]
+    ],
+    "tips": [
+      "En Andalucía el lunes 7 de diciembre es festivo: organiza los planes con más cola (como el Belén de Cajasol) para primera hora de la mañana (11:00 h).",
+      "Navigalia sobre el Guadalquivir empieza a mediados de diciembre; en el puente del 4 al 8 la gran alternativa nocturna es Naturaleza Encendida en el Real Alcázar.",
+      "Llega al centro en Metro (Puerta de Jerez) o tranvía Metrocentro para evitar el tráfico en el entorno de la Catedral."
+    ],
+    "faq": [
+      {
+        "q": "¿Es festivo el lunes 7 de diciembre de 2026 en Sevilla?",
+        "a": "Sí, Andalucía traslada el festivo del 6 de diciembre al lunes 7, formando un puente oficial de 4 días hasta el martes 8."
+      },
+      {
+        "q": "¿Está abierto el Belén de Cajasol durante el Puente de Diciembre?",
+        "a": "Sí, abre habitualmente desde el 5 de diciembre con entrada gratuita de 11:00 a 21:00 h."
+      }
+    ],
+    "cta": {
+      "partner": "Turismo de Sevilla",
+      "badge": "Agenda oficial",
+      "title": "Ver agenda oficial del Puente de Diciembre en Sevilla",
+      "description": "Consulta horarios de la Feria del Belén, alumbrado, conciertos y actividades culturales gratuitas en Sevilla.",
+      "url": "https://www.visitasevilla.es/"
+    }
   },
   {
-    "id": "toledo-planes-fin-de-semana-agenda",
-    "slug": "planes-este-fin-de-semana-toledo-que-hacer-hoy",
-    "articleType": "roundup",
-    "title": "Toledo este finde (27 al 29 de noviembre): Luces de Zocodover, Puy du Fou Navidad y San Marcos",
-    "metaTitle": "Qué hacer en Toledo del 27 al 29 de noviembre: Encendido Zocodover, Puy du Fou Navidad y San Marcos | Qué Plan Hoy",
-    "metaDescription": "Planes reales en Toledo del 27 al 29 de noviembre de 2026: encendido de las luces el sábado 28 en Zocodover, estreno de la Temporada de Navidad en Puy du Fou (28–29 nov), últimos días de Beato en San Marcos (cierra el 29) y concierto dominical en San Sebastián.",
+    "id": "tol-puente-diciembre-2026-planes",
     "city": "Toledo",
     "category": "Este Fin de Semana",
-    "categoryIcon": "🔥",
-    "weekendDates": "27 al 29 de noviembre",
-    "readTime": "8 min",
-    "publishedAt": "2026-11-26",
-    "modifiedAt": "2026-11-26",
-    "targetKeyword": "que hacer en toledo este fin de semana 27 al 29 de noviembre",
-    "searchVolume": "4.900 búsquedas/mes",
-    "keywordDifficulty": "Muy baja (18/100)",
-    "image": "images/venues/tol-finde27-hero.jpg",
-    "imageAlt": "Plaza de Zocodover en Toledo iluminada en Navidad con la gran bola de luz, casetas navideñas y el Arco de la Sangre",
-    "imageCredit": "Foto oficial: Ayuntamiento de Toledo (toledo.es)",
-    "excerpt": "Este fin de semana del 27 al 29 de noviembre de 2026 acumula tres fechas únicas en el calendario toledano: el encendido oficial de las luces de Navidad adelantado al sábado 28 en la Plaza de Zocodover, el único fin de semana de noviembre en que Puy du Fou España abre su Temporada de Navidad (sábado 28 y domingo 29), y la clausura definitiva el domingo 29 de la expo gratuita «Beato. La Catedral Transfigurada» en San Marcos.",
-    "priceRange": "Luces y San Marcos Gratis · Puy du Fou desde ~32 €",
-    "neighborhoods": [
-      "Plaza de Zocodover / Calle Comercio",
-      "Puy du Fou España (CM-40)",
-      "Centro Cultural San Marcos / San Sebastián"
-    ],
-    "affiliate": {
-      "partner": "Tiqets",
-      "badge": "Aprovecha la visita al Casco",
-      "title": "Pulsera Turística de Toledo (7 Monumentos)",
-      "description": "Combina el encendido navideño de Zocodover y la clausura de San Marcos con Santo Tomé, Santa María la Blanca y San Juan de los Reyes en una sola pulsera.",
-      "price": "Desde 12 € (7 monumentos)",
-      "url": "https://tp.media/r?campaign_id=89&marker=785377&p=2074&trs=581302&u=https%3A%2F%2Fwww.tiqets.com%2Fes%2Fatracciones-toledo-c66423%2F",
-      "ctaText": "Ver entradas y horarios →"
-    },
-    "generatedByAgent": true,
-    "faqs": [
-      {
-        "question": "¿Qué día se encienden finalmente las luces de Navidad en Toledo en 2026?",
-        "answer": "Se han fijado oficialmente para el sábado 28 de noviembre por la tarde en la Plaza de Zocodover (adelantadas respecto al domingo 29 por motivos de agenda), iluminando los toldos de Calle Comercio y Sixto Ramón Parro."
-      },
-      {
-        "question": "¿Abre Puy du Fou España este fin de semana y qué espectáculos tiene?",
-        "answer": "Sí, pero solo sábado 28 y domingo 29 de noviembre (únicos días abiertos del mes), inaugurando su Temporada de Navidad (10:00 a 22:00 h) con La Alegría de la Navidad, mercadillo y poblados; ten en cuenta que en invierno no hay El Sueño de Toledo ni Cetrería."
-      },
-      {
-        "question": "¿Hasta cuándo se puede visitar la exposición «Beato» en San Marcos?",
-        "answer": "Cierra precisamente este domingo 29 de noviembre de 2026, por lo que es el último fin de semana para ver gratuitamente las 49 obras sobre la Catedral de Toledo."
-      }
-    ],
+    "weekendDates": "4 al 8 de diciembre",
+    "slug": "planes-este-fin-de-semana-toledo-que-hacer-hoy",
+    "title": "Toledo en el Puente de Diciembre (4 al 8 de diciembre): videomapping en Bisagra, Puy du Fou y luces",
+    "metaTitle": "Qué hacer en Toledo el Puente de Diciembre 2026 (4 al 8 dic)",
+    "metaDescription": "Planes en Toledo del 4 al 8 de diciembre de 2026: videomapping Sigue la estrella en Puerta de Bisagra (4 y 5 dic), Puy du Fou Navidad abierto los 4 días, Zocodover y mazapán.",
+    "keyword": "planes puente de diciembre toledo 2026 que hacer",
+    "publishedAt": "2026-12-03",
+    "readTime": "5 min",
+    "priceRange": "Videomapping y luces gratis + Puy du Fou según entrada",
+    "excerpt": "El Puente de Diciembre del 4 al 8 de diciembre llega a Toledo con un estreno estrella exclusivo: el videomapping «Sigue la estrella de Toledo» sobre la Puerta de Bisagra (4 y 5 dic), Puy du Fou abierto todo el puente y el casco medieval encendido.",
+    "image": "images/venues/tol-puente-dic-hero.jpg",
+    "imageAlt": "Puerta de Bisagra en Toledo, escenario del videomapping navideño del Puente de Diciembre",
+    "imageCredit": "Foto: Wikimedia Commons (CC BY-SA 3.0)",
+    "intro": "Toledo es una de las escapadas más mágicas de España en el **Puente de Diciembre (4 al 8 de diciembre)**, y este año arranca con un plato fuerte exclusivo de estos días: el gran **videomapping «Sigue la estrella de Toledo»** proyectado sobre la histórica **Puerta de Bisagra** los días **4 y 5 de diciembre**, acompañado por el parque Puy du Fou abierto toda la festividad y el casco antiguo iluminado.",
     "sections": [
       {
-        "heading": "1. Sábado 28 nov: Encendido oficial de las luces en Zocodover y Calle Comercio",
-        "venue": "Plaza de Zocodover, Calle Comercio y Sixto Ramón Parro",
-        "location": "Centro peatonal de Toledo · Escaleras mecánicas del Miradero desde parking Safont",
-        "price": "Acceso gratuito · Chocolate con mazapán desde 5 €",
-        "lat": 39.8593,
-        "lng": -4.0211,
-        "image": "images/venues/tol-finde27-zocodover-sec1.jpg",
-        "imageAlt": "Luces reales de Navidad iluminando de noche el casco histórico de Toledo junto a la Catedral Primada",
-        "imageCredit": "Foto: Wikimedia Commons (CC BY-SA 3.0)",
-        "content": "Marca en rojo el **sábado 28 de noviembre por la tarde**: Toledo adelanta oficialmente a ese día su **encendido navideño en la Plaza de Zocodover**, estrenando los toldos luminosos de **Calle Comercio** y **Sixto Ramón Parro** junto con el ambiente prenavideño por el Casco.\n\nDespués del encendido, el plan perfecto es cruzar hacia los obradores centenarios siguiendo nuestra guía de [luces de Navidad, mercadillo y ruta del mazapán en Toledo](/toledo/navidad-en-toledo-luces-zocodover-y-ruta-mazapan-artesano/)."
+        "heading": "Viernes 4 y sábado 5: videomapping sobre la Puerta de Bisagra y luces en Zocodover",
+        "venue": "Puerta de Bisagra, Plaza de Zocodover y Calle Comercio",
+        "location": "Acceso al Casco Histórico · Escaleras mecánicas de Safont y Recaredo",
+        "price": "Videomapping y espectáculo de luz y sonido en Zocodover gratuitos",
+        "lat": 39.8625,
+        "lng": -4.0252,
+        "image": "images/venues/tol-puente-dic-sanmartin.jpg",
+        "imageAlt": "Puente medieval de San Martín sobre el río Tajo en Toledo",
+        "imageCredit": "Foto: Wikimedia Commons (CC BY-SA 3.0 es)",
+        "content": "Si llegas a Toledo el **viernes 4 o el sábado 5 de diciembre**, reserva la primera hora de la noche para acercarte a la **Puerta de Bisagra**: su fachada renacentista se convierte en una pantalla monumental con el espectáculo gratuito de luz y sonido **«Sigue la estrella de Toledo»**. Justo al lado, en el Paseo de Sisebuto, también tienes el ambiente navideño familiar y la [pista de hielo en Toledo](/toledo/pistas-hielo-navidad-toledo-patinar-horarios-precios/).\n\nDesde allí, sube hacia la **Plaza de Zocodover** y la **Calle Comercio** para disfrutar de la gran bola luminosa, las casetas de artesanía y los obradores tradicionales de mazapán recién horneado, que detallamos en nuestra guía de [encendido de luces y Navidad en Toledo 2026](/toledo/navidad-en-toledo-luces-zocodover-y-ruta-mazapan-artesano/)."
       },
       {
-        "heading": "2. Sábado 28 y domingo 29: estreno de Navidad en Puy du Fou España (único finde del mes)",
-        "venue": "Puy du Fou España — Temporada de Navidad",
-        "location": "CM-40 salida 13 (a 10 min en coche del centro de Toledo) · Horario 10:00–22:00 h",
-        "price": "Entrada de día de Navidad (no incluye El Sueño de Toledo, pausado en invierno)",
-        "lat": 39.8394,
-        "lng": -4.0938,
-        "image": "images/venues/tol-finde27-puydufou-sec3.jpg",
-        "imageAlt": "Escenario nocturno iluminado de Puy du Fou España en Toledo con desfile histórico frente a las murallas",
+        "heading": "Puente completo en Puy du Fou España y primeros belenes del casco histórico",
+        "venue": "Puy du Fou España y Casas Consistoriales (Plaza del Ayuntamiento)",
+        "location": "CM-40 salida 13 (a 10 min en coche) y Casco Histórico de Toledo",
+        "price": "Belenes municipales gratis · Puy du Fou abierto del 5 al 8 de diciembre",
+        "lat": 39.857,
+        "lng": -4.0243,
+        "image": "images/venues/tol-puente-dic-casco.jpg",
+        "imageAlt": "Panorámica nocturna iluminada del casco histórico de Toledo",
         "imageCredit": "Foto: Wikimedia Commons (CC BY-SA 4.0)",
-        "content": "Dato clave si vas a escaparte al parque: después de semanas cerrado, **Puy du Fou España abre únicamente el sábado 28 y domingo 29 de noviembre** para estrenar su **Temporada de Navidad 2026** (de 10:00 a 22:00 h).\n\nAdemás de sus grandes montajes de día (*El Último Cantar*, *A Pluma y Espada*, *Allende la Mar Océana* o *El Tambor de la Libertad*), estrena el espectáculo **«La Alegría de la Navidad»**, el poblado artesanal y el cortejo real; ten en cuenta antes de sacar entrada que en campaña navideña **no se representan *El Sueño de Toledo* ni *Cetrería de Reyes***."
+        "content": "Del **5 al 8 de diciembre**, **Puy du Fou España** abre las cuatro jornadas consecutivas del puente con su programación de Navidad y el gran estreno *La Alegría de la Navidad* (recuerda asignar tu asiento al comprar la entrada; tienes todos los detalles en nuestra guía de [Navidad en Puy du Fou España 2026](/toledo/navidad-en-puy-du-fou-espana-toledo-2026-entradas-horarios-espectaculos/)).\n\nY si prefieres quedarte paseando a pie por el casco antiguo, aprovecha para asomarte a los primeros belenes de la ciudad —como el de las Casas Consistoriales frente a la Catedral— y terminar el día cruzando el **Puente de San Martín** al atardecer."
+      }
+    ],
+    "tips": [
+      "Aparca en el parking gratuito de Safont (junto a la estación de autobuses) y sube en las escaleras mecánicas hasta Zocodover: te ahorras todo el atasco del casco antiguo en puente.",
+      "El videomapping de la Puerta de Bisagra se concentra los días 4 y 5 de diciembre; llega 20 minutos antes del pase para coger buen sitio frente a la puerta.",
+      "Lleva calzado con suela antideslizante (los adoquines toledanos resbalan si hay rocío nocturno) y buen abrigo."
+    ],
+    "faq": [
+      {
+        "q": "¿Cuándo es el videomapping de Navidad en la Puerta de Bisagra de Toledo?",
+        "a": "El videomapping «Sigue la estrella de Toledo» está programado los días 4 y 5 de diciembre sobre la Puerta de Bisagra, con acceso gratuito."
       },
       {
-        "heading": "3. Últimos días de «Beato» en San Marcos (cierra el 29 nov) y concierto en San Sebastián",
-        "venue": "Centro Cultural San Marcos (C/ Trinidad, 7) e Iglesia de San Sebastián",
-        "location": "Casco Histórico de Toledo · Entre Catedral y Tenerías",
-        "price": "Entrada gratuita en San Marcos y recital dominical libre (domingo 29, 12:00 h)",
-        "lat": 39.8569,
-        "lng": -4.0258,
-        "image": "images/venues/tol-finde27-sansebastian-sec2.jpg",
-        "imageAlt": "Iglesia histórica de San Marcos y tejados del casco antiguo de Toledo",
-        "imageCredit": "Foto: Wikimedia Commons (CC BY-SA 3.0)",
-        "content": "Dos citas culturales gratuitas con reloj en contra este finde: por un lado, el **domingo 29 de noviembre cierra definitivamente** la antológica **«Beato. La Catedral Transfigurada»** en **San Marcos** (49 obras del fundador del Grupo Tolmo dentro del VIII Centenario de la Catedral); por otro, el mismo **domingo 29 a las 12:00 h**, la **Iglesia de San Sebastián** celebra una nueva cita matinal de las **XVIII Jornadas de Música y Patrimonio**.\n\nSi buscas completar el mapa de actividades de diciembre, consulta ya nuestra guía de [pistas de hielo en Toledo Navidad 2026](/toledo/pistas-hielo-navidad-toledo-patinar-horarios-precios/)."
+        "q": "¿Abre Puy du Fou España durante el Puente de Diciembre 2026?",
+        "a": "Sí, abre los cuatro días del puente: sábado 5, domingo 6, lunes 7 y martes 8 de diciembre, de 10:00 a 22:00 h."
       }
-    ]
+    ],
+    "cta": {
+      "partner": "Ayuntamiento de Toledo",
+      "badge": "Programa oficial",
+      "title": "Consultar el programa de Navidad «Sigue la estrella de Toledo»",
+      "description": "Revisa horarios del videomapping en Bisagra, espectáculos en Zocodover, belenes y transporte público en Toledo.",
+      "url": "https://www.toledo.es/"
+    }
   }
 ]
