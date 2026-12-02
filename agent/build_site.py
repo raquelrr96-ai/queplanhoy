@@ -632,7 +632,7 @@ def render_article_card(
   is_freeish = "gratis" in price_text.lower() or "libre" in price_text.lower()
   price_cls = "card-price-tag free-tone" if is_freeish else "card-price-tag"
   return f"""
-  <article class="article-card{lead_cls}"{style_attr} data-city="{html.escape(art['city'])}" data-category="{html.escape(art['category'])}" data-search="{html.escape((art['title'] + ' ' + art['excerpt'] + ' ' + ' '.join(art['neighborhoods'])).lower())}">
+  <article class="article-card{lead_cls}"{style_attr} data-city="{html.escape(art['city'])}" data-category="{html.escape(art['category'])}" data-search="{html.escape((art['title'] + ' ' + art['excerpt'] + ' ' + ' '.join(art.get('neighborhoods', []))).lower())}">
     <a href="{article_href}" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; height: 100%;">
       <div class="card-image-wrap">
         <img src="{img_src}" alt="{html.escape(img_alt)}" class="card-image" loading="lazy" width="640" height="360" />
@@ -648,7 +648,7 @@ def render_article_card(
         <h2 class="card-title">{html.escape(strip_markdown(art['title']))}</h2>
         <p class="card-excerpt">{format_inline_html(art['excerpt'])}</p>
         <div class="card-footer">
-          <span class="card-neighborhoods">📍 {html.escape(' · '.join(art['neighborhoods']))}</span>
+          <span class="card-neighborhoods">📍 {html.escape(' · '.join(art.get('neighborhoods', [])))}</span>
           <span class="card-read-link">{read_cta}</span>
         </div>
       </div>

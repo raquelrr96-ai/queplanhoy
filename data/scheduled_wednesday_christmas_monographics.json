@@ -67,7 +67,14 @@
       "title": "Consultar fechas y entradas oficiales de Els Llums de Sant Pau",
       "description": "Revisa franjas horarias disponibles, tarifas general y reducida y acceso a la pista de hielo en el Recinte Modernista de Sant Pau.",
       "url": "https://elsllumsdesantpau.com/es/"
-    }
+    },
+    "neighborhoods": [
+      "Guinardó",
+      "Eixample",
+      "Barri Gòtic",
+      "Born",
+      "Sagrada Família"
+    ]
   },
   {
     "id": "tol-navidad-puy-du-fou-espana-2026",
@@ -137,7 +144,14 @@
       "title": "Consultar calendario y entradas de Navidad en Puy du Fou España",
       "description": "Comprueba disponibilidad de fechas, asigna tus asientos para La Alegría de la Navidad y reserva la recepción de los Reyes Magos.",
       "url": "https://www.puydufouespana.com/"
-    }
+    },
+    "neighborhoods": [
+      "Casco Histórico",
+      "Zocodover",
+      "Catedral",
+      "Bisagra",
+      "San Martín"
+    ]
   },
   {
     "id": "vlc-navidad-ciudad-artes-ciencias-feria-2026",
@@ -207,6 +221,13 @@
       "title": "Consultar programación oficial de Navidad en la Ciudad de las Artes y las Ciencias",
       "description": "Revisa horarios de talleres infantiles, visitas al Museu de les Ciències, sesiones del Hemisfèric y actividades navideñas gratuitas.",
       "url": "https://www.cac.es/"
-    }
+    },
+    "neighborhoods": [
+      "Ciutat Vella",
+      "Quatre Carreres",
+      "La Marina",
+      "El Carmen",
+      "Camins al Grau"
+    ]
   }
 ]

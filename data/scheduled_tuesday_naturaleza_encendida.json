@@ -79,7 +79,14 @@
       "title": "Consultar calendario y entradas oficiales de Naturaleza Encendida Madrid",
       "description": "Revisa pases disponibles cada 15 minutos, entradas General/Premium y pases para la pista de hielo en el Real Jardín Botánico Alfonso XIII.",
       "url": "https://www.naturalezaencendida.com/madrid/"
-    }
+    },
+    "neighborhoods": [
+      "Ciudad Universitaria",
+      "Centro",
+      "Sol",
+      "Cibeles",
+      "Gran Vía"
+    ]
   },
   {
     "id": "sev-naturaleza-encendida-carmen-2026",
@@ -161,6 +168,13 @@
       "title": "Ver calendario y entradas oficiales de Naturaleza Encendida Sevilla",
       "description": "Consulta disponibilidad de pases cada 15 minutos, tarifa bonificada de las 19:00 h y entradas General o Premium para Carmen en el Real Alcázar.",
       "url": "https://www.naturalezaencendida.com/sevilla/"
-    }
+    },
+    "neighborhoods": [
+      "Santa Cruz",
+      "Centro",
+      "Arenal",
+      "Plaza Nueva",
+      "San Francisco"
+    ]
   }
 ]

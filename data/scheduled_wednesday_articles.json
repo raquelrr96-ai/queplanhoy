@@ -64,7 +64,14 @@
       "title": "Consultar horarios oficiales de Navidad en Madrid 2026",
       "description": "Revisa horarios de belenes municipales, pistas de hielo, iluminación y actividades familiares para el Puente de Diciembre.",
       "url": "https://www.navidadmadrid.com/"
-    }
+    },
+    "neighborhoods": [
+      "Ciudad Universitaria",
+      "Centro",
+      "Sol",
+      "Cibeles",
+      "Gran Vía"
+    ]
   },
   {
     "id": "bcn-puente-diciembre-2026-planes",
@@ -131,7 +138,14 @@
       "title": "Consultar la agenda de Navidad en Barcelona 2026",
       "description": "Revisa horarios de ferias navideñas, iluminación de calles, conciertos gratuitos y actividades familiares en el centro.",
       "url": "https://www.barcelona.cat/nadal/es"
-    }
+    },
+    "neighborhoods": [
+      "Guinardó",
+      "Eixample",
+      "Barri Gòtic",
+      "Born",
+      "Sagrada Família"
+    ]
   },
   {
     "id": "vlc-puente-diciembre-2026-planes",
@@ -198,7 +212,14 @@
       "title": "Consultar planes oficiales de Navidad en Valencia 2026",
       "description": "Revisa horarios de museos, belenes, ferias navideñas y transporte público para el Puente de Diciembre.",
       "url": "https://www.visitvalencia.com/"
-    }
+    },
+    "neighborhoods": [
+      "Ciutat Vella",
+      "Quatre Carreres",
+      "La Marina",
+      "El Carmen",
+      "Camins al Grau"
+    ]
   },
   {
     "id": "sev-puente-diciembre-2026-planes",
@@ -265,7 +286,14 @@
       "title": "Ver agenda oficial del Puente de Diciembre en Sevilla",
       "description": "Consulta horarios de la Feria del Belén, alumbrado, conciertos y actividades culturales gratuitas en Sevilla.",
       "url": "https://www.visitasevilla.es/"
-    }
+    },
+    "neighborhoods": [
+      "Santa Cruz",
+      "Centro",
+      "Arenal",
+      "Plaza Nueva",
+      "San Francisco"
+    ]
   },
   {
     "id": "tol-puente-diciembre-2026-planes",
@@ -332,6 +360,13 @@
       "title": "Consultar el programa de Navidad «Sigue la estrella de Toledo»",
       "description": "Revisa horarios del videomapping en Bisagra, espectáculos en Zocodover, belenes y transporte público en Toledo.",
       "url": "https://www.toledo.es/"
-    }
+    },
+    "neighborhoods": [
+      "Casco Histórico",
+      "Zocodover",
+      "Catedral",
+      "Bisagra",
+      "San Martín"
+    ]
   }
 ]

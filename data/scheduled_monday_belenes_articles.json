@@ -63,7 +63,14 @@
       "title": "Consultar pases gratuitos del Belén del Palacio de Cibeles",
       "description": "Revisa disponibilidad de franjas horarias para el Belén municipal y el resto de actividades navideñas de Madrid.",
       "url": "https://www.navidadmadrid.com/"
-    }
+    },
+    "neighborhoods": [
+      "Ciudad Universitaria",
+      "Centro",
+      "Sol",
+      "Cibeles",
+      "Gran Vía"
+    ]
   },
   {
     "id": "bcn-ruta-belenes-gratis-2026",
@@ -129,7 +136,14 @@
       "title": "Consultar horarios de los pesebres municipales de Barcelona",
       "description": "Revisa fechas, ubicaciones exactas y actividades navideñas gratuitas en Plaça Sant Jaume y el Barri Gòtic.",
       "url": "https://www.barcelona.cat/nadal/es"
-    }
+    },
+    "neighborhoods": [
+      "Guinardó",
+      "Eixample",
+      "Barri Gòtic",
+      "Born",
+      "Sagrada Família"
+    ]
   },
   {
     "id": "vlc-ruta-belenes-gratis-2026",
@@ -195,7 +209,14 @@
       "title": "Consultar la ruta oficial de belenes en Valencia 2026",
       "description": "Revisa horarios especiales de festivos en el Salón de Cristal y otros nacimientos históricos de la ciudad.",
       "url": "https://www.visitvalencia.com/"
-    }
+    },
+    "neighborhoods": [
+      "Ciutat Vella",
+      "Quatre Carreres",
+      "La Marina",
+      "El Carmen",
+      "Camins al Grau"
+    ]
   },
   {
     "id": "sev-ruta-belenes-gratis-2026",
@@ -261,7 +282,14 @@
       "title": "Consultar horarios de Navidad y Belén de la Fundación Cajasol",
       "description": "Revisa horarios especiales de días festivos y programación gratuita de los Gozos de Diciembre en Sevilla.",
       "url": "https://fundacioncajasol.com/"
-    }
+    },
+    "neighborhoods": [
+      "Santa Cruz",
+      "Centro",
+      "Arenal",
+      "Plaza Nueva",
+      "San Francisco"
+    ]
   },
   {
     "id": "tol-ruta-belenes-gratis-2026",
@@ -327,6 +355,13 @@
       "title": "Consultar el mapa oficial de la Ruta de Belenes de Toledo",
       "description": "Revisa horarios exactos de apertura de cada belén municipal, conventos y actividades navideñas en el casco antiguo.",
       "url": "https://www.toledo.es/"
-    }
+    },
+    "neighborhoods": [
+      "Casco Histórico",
+      "Zocodover",
+      "Catedral",
+      "Bisagra",
+      "San Martín"
+    ]
   }
 ]

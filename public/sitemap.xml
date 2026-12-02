@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://queplanhoy.es/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://queplanhoy.es/mapa/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -20,61 +20,61 @@
   </url>
   <url>
     <loc>https://queplanhoy.es/madrid/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://queplanhoy.es/barcelona/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://queplanhoy.es/valencia/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://queplanhoy.es/sevilla/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://queplanhoy.es/toledo/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://queplanhoy.es/madrid/planes-este-fin-de-semana-madrid-que-hacer-hoy/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://queplanhoy.es/barcelona/els-llums-de-sant-pau-barcelona-2026-entradas-horarios-como-llegar/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://queplanhoy.es/barcelona/planes-este-fin-de-semana-barcelona-que-hacer-hoy/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://queplanhoy.es/toledo/navidad-en-puy-du-fou-espana-toledo-2026-entradas-horarios-espectaculos/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://queplanhoy.es/valencia/planes-este-fin-de-semana-valencia-que-hacer-hoy/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://queplanhoy.es/valencia/navidad-ciudad-artes-ciencias-feria-atracciones-valencia-2026-horarios/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://queplanhoy.es/sevilla/planes-este-fin-de-semana-sevilla-que-hacer-hoy/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://queplanhoy.es/madrid/naturaleza-encendida-madrid-alicia-entradas-horarios-como-llegar/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://queplanhoy.es/toledo/planes-este-fin-de-semana-toledo-que-hacer-hoy/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://queplanhoy.es/sevilla/naturaleza-encendida-sevilla-carmen-alcazar-entradas-horarios/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -135,6 +135,36 @@
   <url>
     <loc>https://queplanhoy.es/toledo/navidad-en-toledo-luces-zocodover-y-ruta-mazapan-artesano/</loc>
     <lastmod>2026-11-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://queplanhoy.es/madrid/planes-este-fin-de-semana-madrid-que-hacer-hoy/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://queplanhoy.es/barcelona/planes-este-fin-de-semana-barcelona-que-hacer-hoy/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://queplanhoy.es/valencia/planes-este-fin-de-semana-valencia-que-hacer-hoy/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://queplanhoy.es/sevilla/planes-este-fin-de-semana-sevilla-que-hacer-hoy/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://queplanhoy.es/toledo/planes-este-fin-de-semana-toledo-que-hacer-hoy/</loc>
+    <lastmod>2026-11-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
