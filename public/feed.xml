@@ -7,12 +7,62 @@
     <language>es-ES</language>
     <atom:link href="https://queplanhoy.es/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Madrid en el Puente de Diciembre (4 al 8 de diciembre): luces, belenes y planes</title>
+      <link>https://queplanhoy.es/madrid/planes-este-fin-de-semana-madrid-que-hacer-hoy/</link>
+      <guid isPermaLink="true">https://queplanhoy.es/madrid/planes-este-fin-de-semana-madrid-que-hacer-hoy/</guid>
+      <description>Guía de planes en Madrid para el Puente de Diciembre 2026 (4 al 8 de diciembre, puente de 4 días): luces del centro, Plaza Mayor, Naturaleza Encendida, musicales y museos.</description>
+      <category>Madrid</category>
+      <pubDate>Thu, 03 Dec 2026 20:00:00 +0000</pubDate>
+      <enclosure url="https://queplanhoy.es/images/venues/mad-puente-dic-hero.jpg" type="image/jpeg" length="224544" />
+      <media:content url="https://queplanhoy.es/images/venues/mad-puente-dic-hero.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Barcelona en el Puente de Diciembre (4 al 8 de diciembre): Santa Llúcia, Sant Pau y ruta modernista</title>
+      <link>https://queplanhoy.es/barcelona/planes-este-fin-de-semana-barcelona-que-hacer-hoy/</link>
+      <guid isPermaLink="true">https://queplanhoy.es/barcelona/planes-este-fin-de-semana-barcelona-que-hacer-hoy/</guid>
+      <description>Planes en Barcelona del 4 al 8 de diciembre de 2026: Fira de Santa Llúcia, Sagrada Família, Els Llums de Sant Pau (El Principito), pistas de hielo y arquitectura modernista.</description>
+      <category>Barcelona</category>
+      <pubDate>Thu, 03 Dec 2026 19:00:00 +0000</pubDate>
+      <enclosure url="https://queplanhoy.es/images/venues/bcn-puente-dic-hero.jpg" type="image/jpeg" length="208351" />
+      <media:content url="https://queplanhoy.es/images/venues/bcn-puente-dic-hero.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Valencia en el Puente de Diciembre (4 al 8 de diciembre): Plaza de la Reina, Feria de Atracciones y mar</title>
+      <link>https://queplanhoy.es/valencia/planes-este-fin-de-semana-valencia-que-hacer-hoy/</link>
+      <guid isPermaLink="true">https://queplanhoy.es/valencia/planes-este-fin-de-semana-valencia-que-hacer-hoy/</guid>
+      <description>Planes en Valencia del 4 al 8 de diciembre de 2026: Feria de Artesanía en Plaza de la Reina, luces del Ayuntamiento, Feria de Atracciones de La Marina, Oceanogràfic y playa.</description>
+      <category>Valencia</category>
+      <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
+      <enclosure url="https://queplanhoy.es/images/venues/vlc-puente-dic-hero.jpg" type="image/jpeg" length="371329" />
+      <media:content url="https://queplanhoy.es/images/venues/vlc-puente-dic-hero.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Sevilla en el Puente de Diciembre (4 al 8 de diciembre): Feria del Belén, Cajasol y luces sin agobios</title>
+      <link>https://queplanhoy.es/sevilla/planes-este-fin-de-semana-sevilla-que-hacer-hoy/</link>
+      <guid isPermaLink="true">https://queplanhoy.es/sevilla/planes-este-fin-de-semana-sevilla-que-hacer-hoy/</guid>
+      <description>Planes en Sevilla para el Puente de Diciembre 2026 (del 4 al 8 de diciembre, 4 días festivos en Andalucía): Feria del Belén, Belén de Cajasol, Naturaleza Encendida y Sevilla On Ice.</description>
+      <category>Sevilla</category>
+      <pubDate>Thu, 03 Dec 2026 17:00:00 +0000</pubDate>
+      <enclosure url="https://queplanhoy.es/images/venues/sev-puente-dic-hero.jpg" type="image/jpeg" length="570584" />
+      <media:content url="https://queplanhoy.es/images/venues/sev-puente-dic-hero.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Toledo en el Puente de Diciembre (4 al 8 de diciembre): videomapping en Bisagra, Puy du Fou y luces</title>
+      <link>https://queplanhoy.es/toledo/planes-este-fin-de-semana-toledo-que-hacer-hoy/</link>
+      <guid isPermaLink="true">https://queplanhoy.es/toledo/planes-este-fin-de-semana-toledo-que-hacer-hoy/</guid>
+      <description>Planes en Toledo del 4 al 8 de diciembre de 2026: videomapping Sigue la estrella en Puerta de Bisagra (4 y 5 dic), Puy du Fou Navidad abierto los 4 días, Zocodover y mazapán.</description>
+      <category>Toledo</category>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 +0000</pubDate>
+      <enclosure url="https://queplanhoy.es/images/venues/tol-puente-dic-hero.jpg" type="image/jpeg" length="401509" />
+      <media:content url="https://queplanhoy.es/images/venues/tol-puente-dic-hero.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
       <title>Els Llums de Sant Pau 2026 (El Principito): recorrido, entradas, horarios y consejos</title>
       <link>https://queplanhoy.es/barcelona/els-llums-de-sant-pau-barcelona-2026-entradas-horarios-como-llegar/</link>
       <guid isPermaLink="true">https://queplanhoy.es/barcelona/els-llums-de-sant-pau-barcelona-2026-entradas-horarios-como-llegar/</guid>
       <description>Guía práctica de Els Llums de Sant Pau 2026-2027 en Barcelona: edición El Principito, fechas del 19 nov al 10 ene, precios desde 14,90 €, metro y consejos.</description>
       <category>Barcelona</category>
-      <pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 15:00:00 +0000</pubDate>
       <enclosure url="https://queplanhoy.es/images/venues/bcn-santpau-llums-hero.jpg" type="image/jpeg" length="191352" />
       <media:content url="https://queplanhoy.es/images/venues/bcn-santpau-llums-hero.jpg" medium="image" type="image/jpeg" />
     </item>
@@ -22,7 +72,7 @@
       <guid isPermaLink="true">https://queplanhoy.es/toledo/navidad-en-puy-du-fou-espana-toledo-2026-entradas-horarios-espectaculos/</guid>
       <description>Guía completa de Navidad en Puy du Fou España 2026 en Toledo: estreno de La Alegría de la Navidad, calendario de 22 días, horarios 10:00-22:00, Reyes Magos y consejos.</description>
       <category>Toledo</category>
-      <pubDate>Wed, 02 Dec 2026 19:00:00 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
       <enclosure url="https://queplanhoy.es/images/venues/tol-puydufou-navidad-hero.jpg" type="image/jpeg" length="300393" />
       <media:content url="https://queplanhoy.es/images/venues/tol-puydufou-navidad-hero.jpg" medium="image" type="image/jpeg" />
     </item>
@@ -32,7 +82,7 @@
       <guid isPermaLink="true">https://queplanhoy.es/valencia/navidad-ciudad-artes-ciencias-feria-atracciones-valencia-2026-horarios/</guid>
       <description>Guía completa de Navidad 2026 en la Ciudad de las Artes y las Ciencias de Valencia (del 12 dic al 6 ene, entrada libre) y la Feria de Atracciones de La Marina (hasta 24 ene).</description>
       <category>Valencia</category>
-      <pubDate>Wed, 02 Dec 2026 18:00:00 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 13:00:00 +0000</pubDate>
       <enclosure url="https://queplanhoy.es/images/venues/vlc-cac-navidad-hero.jpg" type="image/jpeg" length="196325" />
       <media:content url="https://queplanhoy.es/images/venues/vlc-cac-navidad-hero.jpg" medium="image" type="image/jpeg" />
     </item>
@@ -42,8 +92,8 @@
       <guid isPermaLink="true">https://queplanhoy.es/madrid/naturaleza-encendida-madrid-alicia-entradas-horarios-como-llegar/</guid>
       <description>Guía completa de Naturaleza Encendida Madrid 2026 en el Real Jardín Botánico Alfonso XIII: temática Alicia, pista de hielo, fechas, horarios, entradas y cómo llegar.</description>
       <category>Madrid</category>
-      <pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate>
-      <enclosure url="https://queplanhoy.es/images/venues/mad-ne-alicia-hero.jpg" type="image/jpeg" length="281631" />
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://queplanhoy.es/images/venues/mad-ne-alicia-hero.jpg" type="image/jpeg" length="281545" />
       <media:content url="https://queplanhoy.es/images/venues/mad-ne-alicia-hero.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
@@ -52,7 +102,7 @@
       <guid isPermaLink="true">https://queplanhoy.es/sevilla/naturaleza-encendida-sevilla-carmen-alcazar-entradas-horarios/</guid>
       <description>Guía práctica de Naturaleza Encendida Sevilla 2026 en los jardines del Real Alcázar: la ópera Carmen en luz y sonido, horarios de 19:00 a 22:45, pase bonificado y consejos.</description>
       <category>Sevilla</category>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 11:00:00 +0000</pubDate>
       <enclosure url="https://queplanhoy.es/images/venues/sev-ne-carmen-hero.jpg" type="image/jpeg" length="103146" />
       <media:content url="https://queplanhoy.es/images/venues/sev-ne-carmen-hero.jpg" medium="image" type="image/jpeg" />
     </item>
@@ -62,8 +112,8 @@
       <guid isPermaLink="true">https://queplanhoy.es/madrid/pistas-hielo-navidad-madrid-patinar-horarios-precios/</guid>
       <description>Guía completa para patinar sobre hielo en Madrid esta Navidad 2026: fechas reales de Plaza de España (La Navideña), Palacio de Cibeles, Matadero y el Palacio de Hielo olímpico, precios, alquiler de patines y consejos para evitar colas.</description>
       <category>Madrid</category>
-      <pubDate>Wed, 25 Nov 2026 15:00:00 +0000</pubDate>
-      <enclosure url="https://queplanhoy.es/images/venues/mad-hielo-hero.jpg" type="image/jpeg" length="249858" />
+      <pubDate>Wed, 25 Nov 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://queplanhoy.es/images/venues/mad-hielo-hero.jpg" type="image/jpeg" length="249802" />
       <media:content url="https://queplanhoy.es/images/venues/mad-hielo-hero.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
@@ -72,7 +122,7 @@
       <guid isPermaLink="true">https://queplanhoy.es/barcelona/pistas-hielo-navidad-barcelona-patinar-horarios-precios/</guid>
       <description>Dónde patinar sobre hielo en Barcelona esta Navidad 2026: la mayor pista de hielo natural en Westfield La Maquinista, el mirador de hielo del Tibidabo, la pista olímpica del Barça y L&#x27;illa Diagonal.</description>
       <category>Barcelona</category>
-      <pubDate>Wed, 25 Nov 2026 14:00:00 +0000</pubDate>
+      <pubDate>Wed, 25 Nov 2026 09:00:00 +0000</pubDate>
       <enclosure url="https://queplanhoy.es/images/venues/bcn-hielo-hero.jpg" type="image/jpeg" length="232819" />
       <media:content url="https://queplanhoy.es/images/venues/bcn-hielo-hero.jpg" medium="image" type="image/jpeg" />
     </item>
@@ -82,7 +132,7 @@
       <guid isPermaLink="true">https://queplanhoy.es/valencia/pistas-hielo-navidad-valencia-patinar-horarios-precios/</guid>
       <description>Dónde patinar en Valencia esta Navidad 2026: la pista de hielo de la Plaza del Ayuntamiento con carrusel y árbol, Fun On Ice en Bonaire y rutas sobre ruedas en el Jardín del Turia.</description>
       <category>Valencia</category>
-      <pubDate>Wed, 25 Nov 2026 13:00:00 +0000</pubDate>
+      <pubDate>Wed, 25 Nov 2026 20:00:00 +0000</pubDate>
       <enclosure url="https://queplanhoy.es/images/venues/vlc-hielo-hero.jpg" type="image/jpeg" length="244171" />
       <media:content url="https://queplanhoy.es/images/venues/vlc-hielo-hero.jpg" medium="image" type="image/jpeg" />
     </item>
@@ -92,7 +142,7 @@
       <guid isPermaLink="true">https://queplanhoy.es/sevilla/pistas-hielo-navidad-sevilla-patinar-horarios-precios/</guid>
       <description>Guía práctica de Sevilla On Ice 2026 en el Muelle de las Delicias y pistas de hielo en Sevilla: horarios, precios aproximados, cómo llegar y alternativa en el Alamillo.</description>
       <category>Sevilla</category>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 +0000</pubDate>
+      <pubDate>Wed, 25 Nov 2026 19:00:00 +0000</pubDate>
       <enclosure url="https://queplanhoy.es/images/venues/sev-hielo-hero.jpg" type="image/jpeg" length="244491" />
       <media:content url="https://queplanhoy.es/images/venues/sev-hielo-hero.jpg" medium="image" type="image/jpeg" />
     </item>
@@ -102,7 +152,7 @@
       <guid isPermaLink="true">https://queplanhoy.es/toledo/pistas-hielo-navidad-toledo-patinar-horarios-precios/</guid>
       <description>Dónde patinar sobre hielo en Toledo esta Navidad 2026: pista del Paseo de Sisebuto, horarios, precios aproximados, carrusel del Ayuntamiento y pistas olímpicas cercanas.</description>
       <category>Toledo</category>
-      <pubDate>Wed, 25 Nov 2026 11:00:00 +0000</pubDate>
+      <pubDate>Wed, 25 Nov 2026 18:00:00 +0000</pubDate>
       <enclosure url="https://queplanhoy.es/images/venues/tol-hielo-hero.jpg" type="image/jpeg" length="228336" />
       <media:content url="https://queplanhoy.es/images/venues/tol-hielo-hero.jpg" medium="image" type="image/jpeg" />
     </item>
@@ -112,7 +162,7 @@
       <guid isPermaLink="true">https://queplanhoy.es/madrid/mercadillos-navidad-madrid-plaza-mayor-encendido-luces-ruta/</guid>
       <description>Horarios 2026 del Mercadillo de la Plaza Mayor, encendido de luces de Madrid, ruta navideña por el centro y chocolate con churros sin colas.</description>
       <category>Madrid</category>
-      <pubDate>Mon, 23 Nov 2026 10:00:00 +0000</pubDate>
+      <pubDate>Mon, 23 Nov 2026 17:00:00 +0000</pubDate>
       <enclosure url="https://queplanhoy.es/images/venues/madrid-mercadillo-navidad-plaza-mayor-hero.jpg" type="image/jpeg" length="371230" />
       <media:content url="https://queplanhoy.es/images/venues/madrid-mercadillo-navidad-plaza-mayor-hero.jpg" medium="image" type="image/jpeg" />
     </item>
@@ -122,7 +172,7 @@
       <guid isPermaLink="true">https://queplanhoy.es/barcelona/mercadillos-navidad-barcelona-fira-santa-llucia-sant-pau-luces/</guid>
       <description>Guía de los mercadillos y luces de Navidad en Barcelona 2026: fechas de la 240ª Fira de Santa Llúcia frente a la Catedral, Fira de la Sagrada Família, Els Llums de Sant Pau y ruta por el Gòtic.</description>
       <category>Barcelona</category>
-      <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
+      <pubDate>Mon, 23 Nov 2026 16:00:00 +0000</pubDate>
       <enclosure url="https://queplanhoy.es/images/venues/bcn-fira-santa-llucia-catedral-hero.jpg" type="image/jpeg" length="355594" />
       <media:content url="https://queplanhoy.es/images/venues/bcn-fira-santa-llucia-catedral-hero.jpg" medium="image" type="image/jpeg" />
     </item>
@@ -132,7 +182,7 @@
       <guid isPermaLink="true">https://queplanhoy.es/valencia/mercadillos-navidad-valencia-plaza-reina-luces-ayuntamiento-colon/</guid>
       <description>Guía 2026 de Navidad en Valencia: horarios de la Feria de Artesanía de la Plaza de la Reina, luces y pista de hielo en el Ayuntamiento y Mostra de Nadal en Colón.</description>
       <category>Valencia</category>
-      <pubDate>Mon, 23 Nov 2026 20:00:00 +0000</pubDate>
+      <pubDate>Mon, 23 Nov 2026 15:00:00 +0000</pubDate>
       <enclosure url="https://queplanhoy.es/images/venues/vlc-mercado-navidad-plaza-reina-hero.jpg" type="image/jpeg" length="225275" />
       <media:content url="https://queplanhoy.es/images/venues/vlc-mercado-navidad-plaza-reina-hero.jpg" medium="image" type="image/jpeg" />
     </item>
@@ -142,7 +192,7 @@
       <guid isPermaLink="true">https://queplanhoy.es/sevilla/navidad-en-sevilla-feria-del-belen-luces-y-dulces-de-convento/</guid>
       <description>Guía para adelantarse a la Navidad en Sevilla 2026: la Feria del Belén junto a la Catedral (abierta ya en noviembre), fechas del encendido de luces en Avenida de la Constitución y ruta de dulces de convento.</description>
       <category>Sevilla</category>
-      <pubDate>Mon, 23 Nov 2026 19:00:00 +0000</pubDate>
+      <pubDate>Mon, 23 Nov 2026 14:00:00 +0000</pubDate>
       <enclosure url="https://queplanhoy.es/images/venues/sev-feria-del-belen-catedral-hero.jpg" type="image/jpeg" length="243613" />
       <media:content url="https://queplanhoy.es/images/venues/sev-feria-del-belen-catedral-hero.jpg" medium="image" type="image/jpeg" />
     </item>
@@ -152,59 +202,9 @@
       <guid isPermaLink="true">https://queplanhoy.es/toledo/navidad-en-toledo-luces-zocodover-y-ruta-mazapan-artesano/</guid>
       <description>Cuándo es el encendido de luces de Navidad en Toledo 2026: espectáculo en Zocodover, mercadillo del Ayuntamiento, horarios y ruta por obradores históricos de mazapán.</description>
       <category>Toledo</category>
-      <pubDate>Mon, 23 Nov 2026 18:00:00 +0000</pubDate>
+      <pubDate>Mon, 23 Nov 2026 13:00:00 +0000</pubDate>
       <enclosure url="https://queplanhoy.es/images/venues/tol-catedral-noche-navidad-hero.jpg" type="image/jpeg" length="254048" />
       <media:content url="https://queplanhoy.es/images/venues/tol-catedral-noche-navidad-hero.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Madrid este finde (27 al 29 de noviembre): Naturaleza Encendida, Festival de Otoño y Circo Price</title>
-      <link>https://queplanhoy.es/madrid/planes-este-fin-de-semana-madrid-que-hacer-hoy/</link>
-      <guid isPermaLink="true">https://queplanhoy.es/madrid/planes-este-fin-de-semana-madrid-que-hacer-hoy/</guid>
-      <description>Planes exclusivos en Madrid del 27 al 29 de noviembre de 2026: estreno de Naturaleza Encendida (Alicia) y Plaza Mayor, clausura del 44º Festival de Otoño + Circo Price de Navidad y último finde en Conde Duque.</description>
-      <category>Madrid</category>
-      <pubDate>Fri, 27 Nov 2026 17:00:00 +0000</pubDate>
-      <enclosure url="https://queplanhoy.es/images/venues/mad-finde27-hero.jpg" type="image/jpeg" length="248746" />
-      <media:content url="https://queplanhoy.es/images/venues/mad-finde27-hero.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Barcelona este finde (27 al 29 de noviembre): estreno de Santa Llúcia, Gràcia y Natalis</title>
-      <link>https://queplanhoy.es/barcelona/planes-este-fin-de-semana-barcelona-que-hacer-hoy/</link>
-      <guid isPermaLink="true">https://queplanhoy.es/barcelona/planes-este-fin-de-semana-barcelona-que-hacer-hoy/</guid>
-      <description>Agenda exacta para el 27 al 29 de noviembre de 2026 en Barcelona: apertura oficial de Fira de Santa Llúcia y Nadal al Port (27 nov), Feria de Artesanos de Gràcia (27–29 nov), estreno de Natalis y Fira de l&#x27;Avet (28 nov).</description>
-      <category>Barcelona</category>
-      <pubDate>Fri, 27 Nov 2026 16:00:00 +0000</pubDate>
-      <enclosure url="https://queplanhoy.es/images/venues/bcn-finde27-hero.jpg" type="image/jpeg" length="312230" />
-      <media:content url="https://queplanhoy.es/images/venues/bcn-finde27-hero.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Valencia este finde (27 al 29 de noviembre): Fira de Casinos, Salón 2Ruedas y Alberic</title>
-      <link>https://queplanhoy.es/valencia/planes-este-fin-de-semana-valencia-que-hacer-hoy/</link>
-      <guid isPermaLink="true">https://queplanhoy.es/valencia/planes-este-fin-de-semana-valencia-que-hacer-hoy/</guid>
-      <description>Planes confirmados del 27 al 29 de noviembre de 2026 en Valencia: Fira del Dolç Artesà en Casinos, Salón 2Ruedas en Feria Valencia, Mercado Medieval de Alberic, aviso de tráfico sin luces aún (se encienden el 4 dic) y MuVIM gratis.</description>
-      <category>Valencia</category>
-      <pubDate>Fri, 27 Nov 2026 15:00:00 +0000</pubDate>
-      <enclosure url="https://queplanhoy.es/images/venues/vlc-finde27-hero.jpg" type="image/jpeg" length="310603" />
-      <media:content url="https://queplanhoy.es/images/venues/vlc-finde27-hero.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Sevilla este finde (27 al 29 de noviembre): Noche de la Luz, Feria ECO en Diputación y Magia</title>
-      <link>https://queplanhoy.es/sevilla/planes-este-fin-de-semana-sevilla-que-hacer-hoy/</link>
-      <guid isPermaLink="true">https://queplanhoy.es/sevilla/planes-este-fin-de-semana-sevilla-que-hacer-hoy/</guid>
-      <description>Agenda confirmada en Sevilla del 27 al 29 de noviembre de 2026: encendido de las luces con Niña Pastori el viernes 27 (17:30 h) y mapping en San Francisco, Ferias del Pan, Aceite y ECO en Diputación (28–29 nov) y Festival Mundial de Magia.</description>
-      <category>Sevilla</category>
-      <pubDate>Fri, 27 Nov 2026 14:00:00 +0000</pubDate>
-      <enclosure url="https://queplanhoy.es/images/venues/sev-finde27-luces-hero.jpg" type="image/jpeg" length="174232" />
-      <media:content url="https://queplanhoy.es/images/venues/sev-finde27-luces-hero.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Toledo este finde (27 al 29 de noviembre): Luces de Zocodover, Puy du Fou Navidad y San Marcos</title>
-      <link>https://queplanhoy.es/toledo/planes-este-fin-de-semana-toledo-que-hacer-hoy/</link>
-      <guid isPermaLink="true">https://queplanhoy.es/toledo/planes-este-fin-de-semana-toledo-que-hacer-hoy/</guid>
-      <description>Planes reales en Toledo del 27 al 29 de noviembre de 2026: encendido de las luces el sábado 28 en Zocodover, estreno de la Temporada de Navidad en Puy du Fou (28–29 nov), últimos días de Beato en San Marcos (cierra el 29) y concierto dominical en San Sebastián.</description>
-      <category>Toledo</category>
-      <pubDate>Fri, 27 Nov 2026 13:00:00 +0000</pubDate>
-      <enclosure url="https://queplanhoy.es/images/venues/tol-finde27-hero.jpg" type="image/jpeg" length="176316" />
-      <media:content url="https://queplanhoy.es/images/venues/tol-finde27-hero.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Planes originales para hacer en Navidad en Madrid 2026: pintar bolas, cerámica y cafés especiales</title>
