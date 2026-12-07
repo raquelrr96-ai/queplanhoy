@@ -49,6 +49,36 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://queplanhoy.es/madrid/mercadillos-navidad-madrid-plaza-mayor-encendido-luces-ruta/</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://queplanhoy.es/barcelona/mercadillos-navidad-barcelona-fira-santa-llucia-sant-pau-luces/</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://queplanhoy.es/valencia/mercadillos-navidad-valencia-plaza-reina-luces-ayuntamiento-colon/</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://queplanhoy.es/sevilla/navidad-en-sevilla-feria-del-belen-luces-y-dulces-de-convento/</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://queplanhoy.es/toledo/navidad-en-toledo-luces-zocodover-y-ruta-mazapan-artesano/</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://queplanhoy.es/madrid/ruta-de-belenes-gratis-madrid-2026-cibeles-sol-horarios/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
@@ -165,36 +195,6 @@
   <url>
     <loc>https://queplanhoy.es/toledo/pistas-hielo-navidad-toledo-patinar-horarios-precios/</loc>
     <lastmod>2026-11-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://queplanhoy.es/madrid/mercadillos-navidad-madrid-plaza-mayor-encendido-luces-ruta/</loc>
-    <lastmod>2026-11-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://queplanhoy.es/barcelona/mercadillos-navidad-barcelona-fira-santa-llucia-sant-pau-luces/</loc>
-    <lastmod>2026-11-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://queplanhoy.es/valencia/mercadillos-navidad-valencia-plaza-reina-luces-ayuntamiento-colon/</loc>
-    <lastmod>2026-11-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://queplanhoy.es/sevilla/navidad-en-sevilla-feria-del-belen-luces-y-dulces-de-convento/</loc>
-    <lastmod>2026-11-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://queplanhoy.es/toledo/navidad-en-toledo-luces-zocodover-y-ruta-mazapan-artesano/</loc>
-    <lastmod>2026-11-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
