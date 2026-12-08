@@ -1270,27 +1270,8 @@ def run_monday_christmas_lead() -> list:
       build_site.build_all()
       return list(reversed(published))
 
-  # 2. Si no hay lote nuevo pendiente, reposicionar Mercadillos de Navidad en portada
-  sched_file = os.path.join(BASE_DIR, "data", "scheduled_tuesday_articles.json")
-  scheduled = load_json(sched_file)
-  if not scheduled:
-    return []
-  sched_slugs = {a.get("slug") for a in scheduled}
-  sched_ids = {a.get("id") for a in scheduled}
-  remaining = [
-      a
-      for a in existing_articles
-      if a.get("slug") not in sched_slugs and a.get("id") not in sched_ids
-  ]
-  promoted = []
-  for art in reversed(scheduled):
-    art["publishedAt"] = today_str
-    remaining.insert(0, art)
-    promoted.append(art)
-  remaining, _ = _demote_expired_weekends(remaining)
-  save_json(ARTICLES_FILE, remaining)
-  build_site.build_all()
-  return list(reversed(promoted))
+  # 2. Si no hay lote nuevo pendiente, no pisar los artículos más recientes en portada
+  return []
 
 
 def run_wednesday_christmas_originals() -> list:
