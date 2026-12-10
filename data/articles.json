@@ -1,5 +1,94 @@
 [
   {
+    "id": "mad-finde-actual",
+    "city": "Madrid",
+    "category": "Este Fin de Semana",
+    "weekendDates": "11 al 13 de diciembre",
+    "slug": "planes-este-fin-de-semana-madrid-que-hacer-hoy",
+    "title": "Planes en Madrid del 11 al 13 de diciembre: Mercado de las Flores, Motores, Retromóvil y Harry Potter",
+    "metaTitle": "Planes en Madrid del 11 al 13 de diciembre 2026: Mercado de las Flores, Motores y Retromóvil | Qué Plan Hoy",
+    "metaDescription": "Qué hacer en Madrid del 11 al 13 de diciembre 2026: Mercado de las Flores de Vogue en Jorge Juan (sábado 12), Mercado de Motores, Retromóvil IFEMA, Harry Potter en Caleido y La Zambombada.",
+    "keyword": "planes en madrid este fin de semana 11 al 13 de diciembre 2026",
+    "publishedAt": "2026-12-10",
+    "readTime": "7 min de lectura",
+    "priceRange": "Gratis – 15 €",
+    "neighborhoods": [
+      "Barrio de Salamanca (Jorge Juan y Ortega y Gasset)",
+      "Arganzuela (Delicias)",
+      "Cortes (The Palace)",
+      "IFEMA y Cuatro Torres (Caleido)"
+    ],
+    "excerpt": "Del 11 al 13 de diciembre Madrid concentra planes que solo suceden este fin de semana: el Mercado de las Flores de Navidad de Vogue en Jorge Juan (sábado 12), Xmas Market en Ortega y Gasset (domingo 13), Mercado de Motores, Retromóvil y el estreno gratis de Harry Potter en Caleido.",
+    "image": "images/venues/mad-finde11-hero.jpg",
+    "imageAlt": "Puestos repletos de ramos, hortensias y arreglos florales en el Mercado de las Flores de Madrid en la calle Jorge Juan",
+    "imageCredit": "Ayuntamiento de Madrid / Wikimedia Commons (CC BY 4.0) · Mercado de las Flores, Madrid",
+    "intro": "Si te quedas en la capital del **11 al 13 de diciembre de 2026**, este fin de semana viene cargado de citas efímeras que **solo ocurren estos tres días**: el esperado **Mercado de las Flores de Navidad de Vogue** en la calle Jorge Juan el sábado 12, el **Xmas Market de Ortega y Gasset** el domingo 13, una nueva edición del **Mercado de Motores** en Delicias, los últimos días del **Mercadillo del Gato** en The Palace, el estreno gratuito de **Harry Potter en Caleido**, **Retromóvil Madrid** en IFEMA y **La Zambombada** en el centro. Aquí tienes horarios, cómo moverte en Metro y la hoja de ruta día a día.",
+    "sections": [
+      {
+        "heading": "Sábado 12 dic: Mercado de las Flores de Vogue (Jorge Juan) y domingo 13: Xmas Market en Ortega y Gasset",
+        "venue": "Calle Jorge Juan (entre Serrano y Castelló) y Calle José Ortega y Gasset",
+        "location": "Barrio de Salamanca · Metro Serrano (L4), Velázquez (L4) o Núñez de Balboa (L5/L9)",
+        "price": "Entrada libre y gratuita · Sábado 12 y domingo 13 de 11:00 a 20:00 h",
+        "lat": 40.4241,
+        "lng": -3.6865,
+        "image": "images/venues/mad-finde11-jorgejuan.jpg",
+        "imageAlt": "Flor de Pascua roja navideña como protagonista de los arreglos florales de diciembre en el Barrio de Salamanca",
+        "imageCredit": "Wikimedia Commons (CC BY-SA 2.0) · Flor de Pascua navideña",
+        "content": "El plan más fotogénico y buscado de todo el fin de semana sucede exclusivamente el **sábado 12 de diciembre (de 11:00 a 20:00 h)**: vuelve el **Mercado de las Flores de Navidad de Vogue** a la **calle Jorge Juan** (en el tramo peatonalizado entre Serrano y Núñez de Balboa / Castelló). Algunas de las mejores floristerías de Madrid sacan sus talleres a la calle con coronas de abeto natural, centros de mesa navideños, flores de Pascua, muérdago, ramos preservados y decoración invernal al más puro estilo europeo. La entrada es completamente libre y el tramo suele estar animado todo el día; el mejor truco para verlo sin colas en los puestos —y hacerte con las coronas más bonitas antes de que vuelen— es acercarte entre las **11:00 y las 12:30 h**, y aprovechar después para tomar el aperitivo en el cercano **Callejón de Puigcerdà** o comer por la zona de **Recoletos**.\n\nAl día siguiente, el **domingo 13 de diciembre (también de 11:00 a 20:00 h y gratis)**, el testigo boutique pasa a cinco minutos andando, a la calle **José Ortega y Gasset**, que celebra su **Xmas Market** al aire libre con cerca de sesenta marcas de decoración, moda, arte y gastronomía navideña —con degustaciones de panettone y roscón artesano, además de cuentacuentos y talleres familiares—. Si enlazas cualquiera de las dos mañanas bajando hacia Cibeles, recuerda que tienes también los más de 130 puestos de la **Feria Mercado de Artesanía de la Comunidad de Madrid** en el Paseo de Recoletos (11:00–21:00 h, gratis)."
+      },
+      {
+        "heading": "Sábado 12 y domingo 13: Mercado de Motores en Delicias y últimos días del Mercadillo del Gato",
+        "venue": "Museo del Ferrocarril (Estación de Delicias) y The Palace (Plaza de las Cortes, 7)",
+        "location": "Paseo de las Delicias, 61 (Metro Delicias, L3) · Metro Banco de España / Sevilla (L2)",
+        "price": "Entrada gratuita en ambos (en Mercado de Motores conviene reserva previa online)",
+        "lat": 40.3999,
+        "lng": -3.6922,
+        "image": "images/venues/mad-finde11-motores.jpg",
+        "imageAlt": "Música en directo y ambiente festivo frente a la fachada histórica del Museo del Ferrocarril en Mercado de Motores",
+        "imageCredit": "Wikimedia Commons (CC BY-SA 4.0) · Mercado de Motores, Madrid",
+        "content": "El segundo fin de semana del mes trae de vuelta uno de los planes favoritos de los madrileños: el **Mercado de Motores** se celebra el **sábado 12 (11:00–21:00/22:00 h) y el domingo 13 de diciembre (11:00–20:00/21:00 h)** entre las locomotoras históricas del **Museo del Ferrocarril de Madrid** (Paseo de las Delicias, 61). Esta edición prenavideña reúne decenas de diseñadores independientes, joyería artesanal, moda vintage, objetos de decoración, vinilos y productos gourmet dentro de la nave central, mientras el patio exterior se llena de **food trucks, vermú y bandas en directo**. El acceso es gratuito, pero conviene sacar la invitación anticipada en la web oficial para no esperar cola en el turno del mediodía.\n\nSi prefieres un ambiente más elegante y a cubierto en pleno centro para adelantar regalos, este fin de semana es tu **última oportunidad** para visitar la edición de Navidad del **Mercadillo del Gato** (cierra definitivamente el **domingo 13 de diciembre**): instalado en los salones de **The Palace** (Plaza de las Cortes, 7, junto a Neptuno, de **11:00 a 21:00 h**, entrada libre), reúne más de sesenta expositores de moda, bisutería de autor, arte, coleccionismo y rincón gourmet a cinco minutos a pie del Paseo del Prado."
+      },
+      {
+        "heading": "Del 11 al 13 dic: Retromóvil IFEMA, estreno de Harry Potter en Caleido, La Zambombada y conciertos",
+        "venue": "IFEMA Madrid, Espacio Caleido (Cuatro Torres), Centro y Movistar Arena",
+        "location": "Metro Feria de Madrid (L8) · Metro Begoña (L10) · Centro · Metro Goya (L2/L4)",
+        "price": "Harry Potter Caleido y La Zambombada gratis · Retromóvil y conciertos según entrada",
+        "lat": 40.4659,
+        "lng": -3.6169,
+        "image": "images/venues/mad-finde11-retromovil.jpg",
+        "imageAlt": "Deportivo clásico español Pegaso Z-102 de 1952, protagonista del 75 aniversario en Retromóvil Madrid",
+        "imageCredit": "Wikimedia Commons (CC BY-SA 4.0) · Pegaso Z-102, clásico homenajeado en Retromóvil",
+        "content": "Más allá de los mercados, la agenda exclusiva del **11 al 13 de diciembre** tiene propuestas para todos los perfiles. Para los apasionados del motor clásico, **IFEMA Madrid** acoge únicamente estos tres días **Retromóvil Madrid 2026**, con un homenaje histórico al **75 aniversario del Pegaso Z-102** (el mítico deportivo español), joyas restauradas, charlas y zona de realidad virtual. Y en el norte de la ciudad, el **viernes 11 de diciembre** se estrena en **Espacio Caleido** (Paseo de la Castellana, 259E) la experiencia gratuita ***Harry Potter: El Evento*** —con el Expreso de Hogwarts, el Andén 9 ¾ y campo de Quidditch—, que además celebra su **concurso oficial de cosplay el sábado 12** junto al *Plaza Christmas Food Market*.\n\nEn clave musical y castiza, el **Movistar Arena** despide gira con doble fecha de **Hombres G** (viernes 11 y sábado 12) y **Jay Wheeler** el domingo 13; **IFEMA** da el pistoletazo de salida a **Starlite Occident Madrid** el viernes 11; y el **domingo 13** regresa a las calles del centro **La Zambombada de Madrid (La Marimorena)**, un pasacalles gratuito de música navideña tradicional que anima la tarde antes de encenderse las luces. Hoja de ruta exprés: **viernes 11 tarde**, estreno de Harry Potter en Caleido o concierto de Hombres G; **sábado 12**, mañana en el **Mercado de las Flores de Jorge Juan**, comida por Salamanca y tarde en **Mercadillo del Gato** o **Retromóvil**; **domingo 13**, mañana entre locomotoras en **Mercado de Motores** (o Xmas Market de Ortega y Gasset) y tarde castiza con **La Zambombada** y una visita a nuestra [ruta de belenes gratis en Madrid 2026](/madrid/ruta-de-belenes-gratis-madrid-2026-cibeles-sol-horarios/)."
+      }
+    ],
+    "tips": [
+      "Al Mercado de las Flores de Vogue (sábado 12 en Calle Jorge Juan) ve entre las 11:00 y las 12:30 h: a partir de las 13:30 h la calle se llena muchísimo y los arreglos de abeto más bonitos empiezan a agotarse.",
+      "Para entrar al Mercado de Motores (12 y 13 dic en el Museo del Ferrocarril) sin esperar cola en Delicias, descarga la entrada gratuita anticipada online y llega en Metro L3 o Cercanías Delicias.",
+      "El Mercadillo del Gato en The Palace (Plaza de las Cortes, 7) cierra definitivamente el domingo 13 de diciembre: es la última oportunidad de esta edición navideña.",
+      "Si vas con niños o fans de la saga al estreno gratuito de Harry Potter en Caleido (desde el viernes 11 dic), el sábado 12 se celebra el concurso de cosplay y conviene ir en Metro Begoña (L10) o Cercanías Chamartín.",
+      "Aprovecha el domingo 13 para combinar el Xmas Market de Ortega y Gasset (11:00–20:00 h) con la Feria de Artesanía del Paseo de Recoletos (a 15 min a pie) y La Zambombada en el centro."
+    ],
+    "faq": [
+      {
+        "q": "¿Cuándo y dónde es el Mercado de las Flores de Navidad de Vogue en Madrid 2026?",
+        "a": "Se celebra únicamente el sábado 12 de diciembre de 2026, de 11:00 a 20:00 h, en la calle Jorge Juan (entre Serrano y Núñez de Balboa / Castelló), en el Barrio de Salamanca, con entrada libre y gratuita."
+      },
+      {
+        "q": "¿Hay Mercado de Motores este fin de semana del 12 y 13 de diciembre?",
+        "a": "Sí. El Mercado de Motores abre el sábado 12 y domingo 13 de diciembre en el Museo del Ferrocarril (Paseo de las Delicias, 61) con acceso gratuito, diseño independiente, food trucks y música en directo."
+      },
+      {
+        "q": "¿Qué otros planes exclusivos solo pasan del 11 al 13 de diciembre en Madrid?",
+        "a": "El Xmas Market de Ortega y Gasset (solo domingo 13), Retromóvil Madrid en IFEMA (11 al 13 dic), los últimos días del Mercadillo del Gato en The Palace (hasta el 13 dic), La Zambombada de Madrid (domingo 13), el estreno de Harry Potter en Caleido (viernes 11) y los conciertos de Hombres G en Movistar Arena (11 y 12 dic)."
+      },
+      {
+        "q": "¿Cuál es la mejor forma de llegar al Mercado de las Flores de Jorge Juan?",
+        "a": "En Metro hasta Serrano (L4) o Velázquez (L4), ambas a menos de 3 minutos a pie del tramo peatonalizado de la calle Jorge Juan. Evita el coche particular por las restricciones y falta de aparcamiento en Salamanca."
+      }
+    ],
+    "cta": "Guarda esta guía y elige tu ruta del 11 al 13 de diciembre en Madrid antes de que se acaben las citas de este fin de semana."
+  },
+  {
     "id": "mad-navidad-gratis-ninos-2026",
     "city": "Madrid",
     "category": "Navidad en Familia",
@@ -1170,191 +1259,6 @@
     ]
   },
   {
-    "id": "sev-naturaleza-encendida-carmen-2026",
-    "city": "Sevilla",
-    "category": "Planes Diferentes",
-    "slug": "naturaleza-encendida-sevilla-carmen-alcazar-entradas-horarios",
-    "title": "Naturaleza Encendida Sevilla 2026 (Carmen): recorrido por el Real Alcázar, horarios y entradas",
-    "metaTitle": "Naturaleza Encendida Sevilla 2026: Carmen de Bizet en el Real Alcázar",
-    "metaDescription": "Guía práctica de Naturaleza Encendida Sevilla 2026 en los jardines del Real Alcázar: la ópera Carmen en luz y sonido, horarios de 19:00 a 22:45, pase bonificado y consejos.",
-    "keyword": "naturaleza encendida sevilla 2026 real alcazar entradas horarios",
-    "publishedAt": "2026-12-02",
-    "readTime": "5 min",
-    "priceRange": "Desde ~14 €–16 € (tarifas reducidas y Premium)",
-    "excerpt": "Descubre cómo es Naturaleza Encendida Sevilla 2026 (Carmen de Bizet) en los Jardines del Real Alcázar: el itinerario monumental iluminado, horarios de pases, acceso por Puerta del Apeadero y cómo conseguir el pase bonificado de las 19:00 h.",
-    "image": "images/venues/sev-ne-carmen-hero.jpg",
-    "imageAlt": "Puerta monumental y fuente de los Jardines del Real Alcázar iluminadas durante Naturaleza Encendida Sevilla",
-    "imageCredit": "Foto oficial: Naturaleza Encendida (naturalezaencendida.com)",
-    "intro": "Visitar los **Jardines del Real Alcázar de Sevilla** de noche ya es de por sí un privilegio poco habitual; recorrerlos envueltos en proyecciones monumentales, fuentes iluminadas y la partitura de **Carmen de Bizet** lo convierte en uno de los planes culturales más especiales del invierno sevillano. **Naturaleza Encendida Sevilla** transforma este enclave Patrimonio Mundial en un escenario al aire libre que complementa la visita diurna desde una mirada completamente distinta.",
-    "sections": [
-      {
-        "heading": "La ópera Carmen transformada en paseo de luz por el Real Alcázar",
-        "venue": "Jardines del Real Alcázar de Sevilla",
-        "location": "Acceso por Patio de Banderas, Puerta del Apeadero · Salida por Puerta de la Alcoba (Jardines de Murillo)",
-        "price": "Entrada General, Premium y pase bonificado de las 19:00 h para empadronados en Sevilla capital",
-        "lat": 37.3831,
-        "lng": -5.9902,
-        "image": "images/venues/sev-ne-carmen-fuentes.jpg",
-        "imageAlt": "Fuentes y estanques históricos del Real Alcázar iluminados con haces de luz durante Naturaleza Encendida Sevilla",
-        "imageCredit": "Foto oficial: Naturaleza Encendida (naturalezaencendida.com)",
-        "content": "La propuesta artística toma como hilo conductor una de las óperas más universales ambientadas en Sevilla para desplegar un relato sensorial a través del patrimonio verde del palacio. Lejos de ser una simple iluminación decorativa, el diseño combina **videoproyecciones sobre arquitectura histórica, juegos de agua en los estanques y sonido envolvente** concebidos con criterios de respeto y sostenibilidad hacia el jardín centenario.\n\nEl itinerario está pensado para disfrutarse sin prisas durante unos **45 minutos**, entrando siempre por la **Puerta del Apeadero** (en el Patio de Banderas) y finalizando en la **Puerta de la Alcoba**, junto al Paseo de Catalina de Ribera y los Jardines de Murillo, lo que permite enlazar fácilmente la salida con una cena por el Barrio de Santa Cruz."
-      },
-      {
-        "heading": "Los rincones del jardín que cobran vida durante el itinerario",
-        "venue": "Puerta de Marchena, Jardín Inglés, Jardín del Marqués y Jardín de los Poetas",
-        "location": "Recinto interior de los Jardines del Real Alcázar de Sevilla",
-        "price": "Incluido en el recorrido completo de 45 minutos",
-        "lat": 37.3826,
-        "lng": -5.9896,
-        "image": "images/venues/sev-ne-carmen-grutesco.jpg",
-        "imageAlt": "Proyecciones en rojo y dorado sobre los muros y palmeras del Real Alcázar en Naturaleza Encendida Sevilla",
-        "imageCredit": "Foto oficial: Naturaleza Encendida (naturalezaencendida.com)",
-        "content": "Cada espacio histórico del Alcázar representa un acto emocional de la historia de Carmen. El paseo atraviesa la **Puerta de Marchena** y la **Puerta del Privilegio**, donde la luz evoca la expectación ante la antigua Fábrica de Tabacos y el pulso entre libertad y destino que marca la relación de Carmen y Don José.\n\nA medida que te adentras en el **Jardín Inglés**, el **Jardín del Marqués** y el **Jardín de los Poetas**, la música gana intensidad entre palmeras, setos y muros proyectados en tonos carmesí y dorado, acompañando el brillo del desfile taurino y el desenlace final ante el **Edificio Puerta de la Alcoba**. Si aprovechas la tarde en el centro antes de tu pase, puedes combinarlo con la [Feria del Belén y la ruta de luces y dulces de convento en Sevilla](/sevilla/navidad-en-sevilla-feria-del-belen-luces-y-dulces-de-convento/)."
-      },
-      {
-        "heading": "Horarios, pase bonificado de las 19:00 h y consejos prácticos",
-        "venue": "Taquilla y acceso Puerta del Apeadero (Patio de Banderas)",
-        "location": "Metro Puerta de Jerez (L1), Metro Prado de San Sebastián y Tranvía Metrocentro (Archivo de Indias)",
-        "price": "Horarios de 19:00 a 22:45 h · Pases cada 15 minutos",
-        "lat": 37.384,
-        "lng": -5.9912,
-        "image": "images/venues/sev-ne-carmen-jardines.jpg",
-        "imageAlt": "Paseo entre setos iluminados en tonos violetas y azules en los jardines de Naturaleza Encendida Sevilla",
-        "imageCredit": "Foto oficial: Naturaleza Encendida (naturalezaencendida.com)",
-        "content": "Los pases de **Naturaleza Encendida Sevilla** se suceden cada **15 minutos entre las 19:00 y las 22:45 h**, con cierre de la puerta de acceso 15 minutos después del último pase y desalojo de los jardines una hora más tarde. El espectáculo permanece cerrado únicamente en fechas muy señaladas (**24, 25 y 31 de diciembre**, y **1, 5 y 6 de enero**), y continúa con normalidad incluso en noches de lluvia moderada.\n\nUn detalle muy útil si vives en la ciudad: existe un **pase bonificado exclusivo a las 19:00 h** para personas empadronadas en Sevilla capital (no válido para municipios de la provincia ni para modalidad Premium), que se puede reservar online o comprar en la taquilla física presentando el DNI o certificado de empadronamiento. También hay tarifas reducidas acreditables en puerta para niños de 4 a 14 años, menores de 3 años (siempre vinculados a un adulto), mayores de 65, estudiantes y personas con discapacidad igual o superior al 33 %, que además cuentan con acceso preferente sin cola. Como el Alcázar no dispone de aparcamiento propio, lo más práctico es llegar en **Metro (Puerta de Jerez o Prado de San Sebastián)** o en el tranvía **Metrocentro** y calzar zapato cómodo para caminar sobre el firme histórico."
-      }
-    ],
-    "tips": [
-      "La entrada es por Patio de Banderas (Puerta del Apeadero) y la salida por Puerta de la Alcoba (Jardines de Murillo): tenlo en cuenta si quedas después o dejas el coche en un parking cercano.",
-      "Si estás empadronado en Sevilla capital, busca el pase de las 19:00 h para acceder a la tarifa bonificada (lleva tu DNI o volante de empadronamiento).",
-      "Llega 15 minutos antes de tu hora: al tratarse de un monumento histórico con aforo controlado por tramos, no se garantiza la entrada una vez iniciado el pase."
-    ],
-    "faq": [
-      {
-        "q": "¿Por dónde se entra y por dónde se sale en Naturaleza Encendida Sevilla?",
-        "a": "El acceso se realiza por el Patio de Banderas (Puerta del Apeadero) y la salida por la Puerta de la Alcoba, en el Paseo de Catalina de Ribera (Jardines de Murillo)."
-      },
-      {
-        "q": "¿Cuál es el horario de Naturaleza Encendida en el Real Alcázar?",
-        "a": "Hay pases cada 15 minutos entre las 19:00 y las 22:45 h, con una duración estimada de 45 minutos. Cierra los días 24, 25 y 31 de diciembre y 1, 5 y 6 de enero."
-      },
-      {
-        "q": "¿Cómo funciona el pase bonificado para sevillanos?",
-        "a": "El pase de las 19:00 h está reservado para tarifa bonificada de residentes empadronados en Sevilla capital, acreditando DNI o certificado de empadronamiento en puerta o taquilla."
-      }
-    ],
-    "cta": {
-      "partner": "Naturaleza Encendida",
-      "badge": "Web oficial del evento",
-      "title": "Ver calendario y entradas oficiales de Naturaleza Encendida Sevilla",
-      "description": "Consulta disponibilidad de pases cada 15 minutos, tarifa bonificada de las 19:00 h y entradas General o Premium para Carmen en el Real Alcázar.",
-      "url": "https://www.naturalezaencendida.com/sevilla/"
-    },
-    "neighborhoods": [
-      "Santa Cruz",
-      "Centro",
-      "Arenal",
-      "Plaza Nueva",
-      "San Francisco"
-    ]
-  },
-  {
-    "id": "mad-puente-diciembre-2026-planes",
-    "city": "Madrid",
-    "category": "Este Fin de Semana",
-    "weekendDates": "4 al 8 de diciembre",
-    "slug": "planes-este-fin-de-semana-madrid-que-hacer-hoy",
-    "title": "Madrid en el Puente de Diciembre (4 al 8 de diciembre): El Prado de Noche, Matadero, Góspel e IFEMA",
-    "metaTitle": "Planes exclusivos en Madrid Puente de Diciembre (4 al 8 dic 2026)",
-    "metaDescription": "Eventos exclusivos del 4 al 8 de diciembre en Madrid: El Prado de Noche gratis (sáb 5), apertura de la pista de hielo de Matadero (vie 4), Grandes del Góspel y Expo Camper en IFEMA.",
-    "keyword": "planes puente de diciembre madrid 2026 que hacer",
-    "publishedAt": "2026-12-04",
-    "readTime": "7 min de lectura",
-    "priceRange": "Planes gratis + entradas desde 14 €",
-    "excerpt": "Lo que solo pasa este Puente de Diciembre del 4 al 8 de diciembre en Madrid: El Prado de Noche gratis el sábado 5, estreno de las pistas de hielo de Matadero y Colón, Grandes del Góspel y Madrid Expo Camper en IFEMA.",
-    "image": "images/venues/mad-puente-dic-hero.jpg",
-    "imageAlt": "Luces de Navidad en la Calle de Serrano de Madrid con el autobús navideño Naviluz de noche",
-    "imageCredit": "Foto: Wikimedia Commons (CC BY-SA 4.0)",
-    "intro": "Al trasladarse el festivo del 6 al **lunes 7 de diciembre**, Madrid encadena cuatro jornadas grandes con citas que solo coinciden en este **Puente de Diciembre (4 al 8 de diciembre)**: desde la apertura nocturna gratuita de **El Prado de Noche** el sábado 5 hasta el estreno de la pista de hielo de Matadero, los conciertos de **Grandes del Góspel** en Plaza de Colón, **Madrid Expo Camper** en IFEMA y la mejor ruta a pie por las luces sin quedarse atrapado en el embudo de Preciados. Aquí tienes el mapa completo con horarios, precios, paradas de Metro y cómo organizar cada día del puente.",
-    "sections": [
-      {
-        "heading": "Sábado 5 dic: El Prado de Noche gratis y Grandes del Góspel en Colón",
-        "venue": "Museo del Prado (Paseo del Prado) y Teatro Fernán Gómez (Plaza de Colón)",
-        "location": "Paseo del Prado, s/n · Metro Banco de España (L2) o Estación del Arte (L1)",
-        "price": "El Prado de Noche gratis (sábado 5 dic, 20:30–23:30 h) · Góspel desde ~25 €",
-        "lat": 40.4138,
-        "lng": -3.6921,
-        "image": "images/venues/mad-puente-dic-palacio.jpg",
-        "imageAlt": "Museo del Prado y Paseo del Prado de Madrid para la edición nocturna de El Prado de Noche",
-        "imageCredit": "Wikimedia Commons (CC BY-SA 4.0) · Museo del Prado, Madrid",
-        "content": "El plan cultural irrepetible de este puente llega la noche del **sábado 5 de diciembre** con **El Prado de Noche**: la pinacoteca abre sus salas de la planta baja de forma gratuita entre las **20:30 y las 23:30 h** (último acceso a las 23:00 h), acompañada de ambientación musical, propuestas multimedia y una atmósfera mucho más pausada que las mañanas de festivo. Para entrar sin comerte una hora de cola en la Puerta de Jerónimos, el truco local es acercarte sobre las **20:00 h** habiendo cenado pronto algo ligero por el **Barrio de las Letras** (calle Huertas, Moratín o Lope de Vega) o bien entrar pasadas las **21:45 h**, cuando el primer pico de visitantes ya ha despejado el acceso.\n\nA diez minutos en autobús (línea 27 o 14 por el Paseo de Recoletos) o un paseo de veinte minutos bajo las luces del eje Prado–Recoletos, el **Teatro Fernán Gómez** (Plaza de Colón) celebra durante todo el puente su ciclo **Los Grandes del Góspel**, con coros norteamericanos en directo y dos pases diarios en fin de semana. Es uno de los pocos planes musicales a cubierto donde el ambiente navideño se siente genuino y no masificado; conviene sacar la entrada con antelación porque las sesiones del sábado 5 y domingo 6 suelen colgar el cartel de completo. Si sales antes de las 22:30 h, aprovecha la propia **Plaza de Colón** para ver su pista de hielo Javier Fernández y el árbol gigante sin las colas del mediodía."
-      },
-      {
-        "heading": "Del 4 al 8 dic: Madrid Expo Camper en IFEMA, 48ª Cortylandia y Naturaleza Encendida",
-        "venue": "IFEMA Madrid, Calle Preciados (Cortylandia) y Real Jardín Botánico Alfonso XIII",
-        "location": "Av. del Partenón, 5 (Metro Feria de Madrid, L8) · Centro · Ciudad Universitaria (L6)",
-        "price": "Cortylandia gratis · Expo Camper entrada de feria · Naturaleza Encendida desde ~17 €",
-        "lat": 40.4659,
-        "lng": -3.6169,
-        "image": "images/venues/mad-puente-dic-sol.jpg",
-        "imageAlt": "Ambiente navideño en el centro de Madrid entre Sol y Preciados durante el Puente de Diciembre",
-        "imageCredit": "Wikimedia Commons (CC BY-SA 4.0) · Centro de Madrid",
-        "content": "Si buscas un plan distinto al circuito clásico del centro, **IFEMA Madrid** celebra exclusivamente **del viernes 4 al martes 8 de diciembre** una nueva edición de **Madrid Expo Camper & Caravan**, el salón de referencia para autocaravanas, furgonetas camperizadas, tiendas de techo y accesorios de viaje. Además de comparar vehículos en exposición, hay charlas de viajeros, zona gastronómica con food trucks y actividades infantiles, lo que lo convierte en una mañana redonda a cubierto si el puente sale frío o ventoso. Lo más cómodo es llegar en **Metro L8 (Feria de Madrid)** o entrar en coche antes de las 10:30 h para aparcar sin atascos en los accesos de la M-40.\n\nDe vuelta al centro con niños, la **48ª edición de Cortylandia** (fachada de Maestro Victoria, junto a Callao) ofrece pases gratuitos cada hora durante toda la tarde. Evita las franjas de 18:00 y 19:00 h del sábado y el domingo —cuando el tapón peatonal bloquea Preciados— y ve al pase de las **12:00 h** o al último de las **21:00 h**. Para cerrar una noche mágica al aire libre sin agobios, reserva pase en **Naturaleza Encendida** (Real Jardín Botánico Alfonso XIII, Metro Ciudad Universitaria, L6), cuya edición dedicada a *Alicia* ilumina un kilómetro de senderos entre instalaciones gigantes y esculturas de luz."
-      },
-      {
-        "heading": "Ruta de luces sin agobios, pista de hielo de Matadero e itinerario del 4 al 8 dic",
-        "venue": "Matadero Madrid, Calle de Serrano, Gran Vía y Plaza de España",
-        "location": "Plaza de Legazpi, 8 (Metro Legazpi, L3/L6) · Eje Serrano–Alcalá–Gran Vía",
-        "price": "Ruta de luces gratis · Pista de hielo Matadero ~6,50 € (30 min con patines)",
-        "lat": 40.3917,
-        "lng": -3.6976,
-        "image": "images/venues/mad-finde27-luces-sec3.jpg",
-        "imageAlt": "Bola gigante iluminada de Navidad y luces nocturnas en el cruce de Gran Vía y Alcalá en Madrid",
-        "imageCredit": "Wikimedia Commons (CC BY-SA 4.0) · Gran Vía y calle de Alcalá, Madrid",
-        "content": "El **sábado 5 de diciembre** arranca oficialmente la pista de hielo de **Matadero Madrid** (600 m² al aire libre junto a la nave cultural de Legazpi), acompañada de programación gratuita de artes escénicas y talleres infantiles. Es una alternativa mucho más respirable que la Plaza Mayor: puedes patinar a primera hora de la mañana, comer algo por el cercano **Mercado de Guillermo de Osma** o las terrazas cubiertas de Madrid Río y reservar la caída del sol para las luces.\n\nPara disfrutar de la **iluminación navideña sin quedarte atrapado en Sol**, haz el recorrido en sentido inverso al habitual: empieza a las **18:15 h en la calle de Serrano** (Metro Serrano o Velázquez), baja hacia la Puerta de Alcalá, cruza Cibeles hasta la **bola gigante de Alcalá con Gran Vía** y termina tomando un chocolate caliente en una chocolatería clásica fuera del eje Preciados (como la zona de **Conde Duque**, **Chamberí** o el entorno de **Ópera**). Como hoja de ruta rápida para repartir los cuatro días: **viernes 4 tarde**, paseo de luces por Serrano y Recoletos; **sábado 5**, mañana en Matadero y noche en **El Prado de Noche**; **domingo 6**, Expo Camper en IFEMA + tarde de Góspel en Colón; **lunes 7 (festivo)**, Mercadillo de Plaza Mayor a las 10:30 h y Naturaleza Encendida al anochecer; **martes 8**, mañana tranquila de churros, Retiro y comida larga en Chamberí."
-      }
-    ],
-    "tips": [
-      "Evita el Metro de Sol entre las 18:00 y las 21:00 h del sábado 5 y domingo 6: suele tener control de acceso o cierre puntual. Usa Ópera (L2/L5), Sevilla (L2) o Tirso de Molina (L1).",
-      "Para El Prado de Noche (sábado 5 dic, 20:30–23:30 h) el acceso es gratuito sin reserva previa por Puerta de Jerónimos: llega a las 20:00 h o pasadas las 21:45 h para reducir cola.",
-      "Lleva guantes propios si vas a patinar a Matadero o Plaza de Colón: son obligatorios sobre el hielo y comprarlos en taquilla encarece el plan.",
-      "El lunes 7 de diciembre es festivo en la Comunidad de Madrid: los comercios del centro abren, pero conviene reservar mesa para comer con 48 h de antelación.",
-      "Si viajas en coche desde fuera, aparca en los parkings disuasorios de la periferia (como Estación de Chamartín, Nuevos Ministerios o Legazpi) y muévete en Metro/Cercanías."
-    ],
-    "faq": [
-      {
-        "q": "¿Es festivo el lunes 7 de diciembre en Madrid?",
-        "a": "Sí. Al caer el Día de la Constitución (6 de diciembre) en domingo, la Comunidad de Madrid traslada el festivo al lunes 7 de diciembre, formando un puente de cuatro días hasta el martes 8 (Inmaculada Concepción)."
-      },
-      {
-        "q": "¿Cómo funciona exactamente El Prado de Noche el sábado 5 de diciembre?",
-        "a": "El Museo del Prado abre de manera gratuita en horario nocturno especial (20:30 a 23:30 h, último acceso a las 23:00 h) con acceso por la Puerta de Jerónimos hasta completar aforo, música y actividades culturales en la planta baja."
-      },
-      {
-        "q": "¿Cuál es la mejor hora para ver Cortylandia y las luces sin masificación?",
-        "a": "Para Cortylandia, el pase de las 12:00 h del mediodía o el último de las 21:00 h son los más despejados. Para las luces, empieza por Serrano hacia Cibeles y evita el tramo Preciados–Sol entre las 18:30 y las 20:30 h."
-      },
-      {
-        "q": "¿Qué plan a cubierto merece más la pena si hace mucho frío o llueve en el puente?",
-        "a": "Combina una mañana en Madrid Expo Camper & Caravan (IFEMA, del 4 al 8 dic) con una tarde de conciertos de Los Grandes del Góspel en el Teatro Fernán Gómez (Colón) o una visita a museos menos masificados como el Cerralbo o el Sorolla."
-      }
-    ],
-    "cta": {
-      "partner": "Navidad Madrid",
-      "badge": "Programa oficial",
-      "title": "Consultar horarios oficiales de Navidad en Madrid 2026",
-      "description": "Revisa horarios de belenes municipales, pistas de hielo, iluminación y actividades familiares para el Puente de Diciembre.",
-      "url": "https://www.navidadmadrid.com/"
-    },
-    "neighborhoods": [
-      "Ciudad Universitaria",
-      "Centro",
-      "Sol",
-      "Cibeles",
-      "Gran Vía"
-    ]
-  },
-  {
     "id": "bcn-puente-diciembre-2026-planes",
     "city": "Barcelona",
     "category": "Este Fin de Semana",
@@ -1736,6 +1640,95 @@
       "Catedral",
       "Bisagra",
       "San Martín"
+    ]
+  },
+  {
+    "id": "sev-naturaleza-encendida-carmen-2026",
+    "city": "Sevilla",
+    "category": "Planes Diferentes",
+    "slug": "naturaleza-encendida-sevilla-carmen-alcazar-entradas-horarios",
+    "title": "Naturaleza Encendida Sevilla 2026 (Carmen): recorrido por el Real Alcázar, horarios y entradas",
+    "metaTitle": "Naturaleza Encendida Sevilla 2026: Carmen de Bizet en el Real Alcázar",
+    "metaDescription": "Guía práctica de Naturaleza Encendida Sevilla 2026 en los jardines del Real Alcázar: la ópera Carmen en luz y sonido, horarios de 19:00 a 22:45, pase bonificado y consejos.",
+    "keyword": "naturaleza encendida sevilla 2026 real alcazar entradas horarios",
+    "publishedAt": "2026-12-02",
+    "readTime": "5 min",
+    "priceRange": "Desde ~14 €–16 € (tarifas reducidas y Premium)",
+    "excerpt": "Descubre cómo es Naturaleza Encendida Sevilla 2026 (Carmen de Bizet) en los Jardines del Real Alcázar: el itinerario monumental iluminado, horarios de pases, acceso por Puerta del Apeadero y cómo conseguir el pase bonificado de las 19:00 h.",
+    "image": "images/venues/sev-ne-carmen-hero.jpg",
+    "imageAlt": "Puerta monumental y fuente de los Jardines del Real Alcázar iluminadas durante Naturaleza Encendida Sevilla",
+    "imageCredit": "Foto oficial: Naturaleza Encendida (naturalezaencendida.com)",
+    "intro": "Visitar los **Jardines del Real Alcázar de Sevilla** de noche ya es de por sí un privilegio poco habitual; recorrerlos envueltos en proyecciones monumentales, fuentes iluminadas y la partitura de **Carmen de Bizet** lo convierte en uno de los planes culturales más especiales del invierno sevillano. **Naturaleza Encendida Sevilla** transforma este enclave Patrimonio Mundial en un escenario al aire libre que complementa la visita diurna desde una mirada completamente distinta.",
+    "sections": [
+      {
+        "heading": "La ópera Carmen transformada en paseo de luz por el Real Alcázar",
+        "venue": "Jardines del Real Alcázar de Sevilla",
+        "location": "Acceso por Patio de Banderas, Puerta del Apeadero · Salida por Puerta de la Alcoba (Jardines de Murillo)",
+        "price": "Entrada General, Premium y pase bonificado de las 19:00 h para empadronados en Sevilla capital",
+        "lat": 37.3831,
+        "lng": -5.9902,
+        "image": "images/venues/sev-ne-carmen-fuentes.jpg",
+        "imageAlt": "Fuentes y estanques históricos del Real Alcázar iluminados con haces de luz durante Naturaleza Encendida Sevilla",
+        "imageCredit": "Foto oficial: Naturaleza Encendida (naturalezaencendida.com)",
+        "content": "La propuesta artística toma como hilo conductor una de las óperas más universales ambientadas en Sevilla para desplegar un relato sensorial a través del patrimonio verde del palacio. Lejos de ser una simple iluminación decorativa, el diseño combina **videoproyecciones sobre arquitectura histórica, juegos de agua en los estanques y sonido envolvente** concebidos con criterios de respeto y sostenibilidad hacia el jardín centenario.\n\nEl itinerario está pensado para disfrutarse sin prisas durante unos **45 minutos**, entrando siempre por la **Puerta del Apeadero** (en el Patio de Banderas) y finalizando en la **Puerta de la Alcoba**, junto al Paseo de Catalina de Ribera y los Jardines de Murillo, lo que permite enlazar fácilmente la salida con una cena por el Barrio de Santa Cruz."
+      },
+      {
+        "heading": "Los rincones del jardín que cobran vida durante el itinerario",
+        "venue": "Puerta de Marchena, Jardín Inglés, Jardín del Marqués y Jardín de los Poetas",
+        "location": "Recinto interior de los Jardines del Real Alcázar de Sevilla",
+        "price": "Incluido en el recorrido completo de 45 minutos",
+        "lat": 37.3826,
+        "lng": -5.9896,
+        "image": "images/venues/sev-ne-carmen-grutesco.jpg",
+        "imageAlt": "Proyecciones en rojo y dorado sobre los muros y palmeras del Real Alcázar en Naturaleza Encendida Sevilla",
+        "imageCredit": "Foto oficial: Naturaleza Encendida (naturalezaencendida.com)",
+        "content": "Cada espacio histórico del Alcázar representa un acto emocional de la historia de Carmen. El paseo atraviesa la **Puerta de Marchena** y la **Puerta del Privilegio**, donde la luz evoca la expectación ante la antigua Fábrica de Tabacos y el pulso entre libertad y destino que marca la relación de Carmen y Don José.\n\nA medida que te adentras en el **Jardín Inglés**, el **Jardín del Marqués** y el **Jardín de los Poetas**, la música gana intensidad entre palmeras, setos y muros proyectados en tonos carmesí y dorado, acompañando el brillo del desfile taurino y el desenlace final ante el **Edificio Puerta de la Alcoba**. Si aprovechas la tarde en el centro antes de tu pase, puedes combinarlo con la [Feria del Belén y la ruta de luces y dulces de convento en Sevilla](/sevilla/navidad-en-sevilla-feria-del-belen-luces-y-dulces-de-convento/)."
+      },
+      {
+        "heading": "Horarios, pase bonificado de las 19:00 h y consejos prácticos",
+        "venue": "Taquilla y acceso Puerta del Apeadero (Patio de Banderas)",
+        "location": "Metro Puerta de Jerez (L1), Metro Prado de San Sebastián y Tranvía Metrocentro (Archivo de Indias)",
+        "price": "Horarios de 19:00 a 22:45 h · Pases cada 15 minutos",
+        "lat": 37.384,
+        "lng": -5.9912,
+        "image": "images/venues/sev-ne-carmen-jardines.jpg",
+        "imageAlt": "Paseo entre setos iluminados en tonos violetas y azules en los jardines de Naturaleza Encendida Sevilla",
+        "imageCredit": "Foto oficial: Naturaleza Encendida (naturalezaencendida.com)",
+        "content": "Los pases de **Naturaleza Encendida Sevilla** se suceden cada **15 minutos entre las 19:00 y las 22:45 h**, con cierre de la puerta de acceso 15 minutos después del último pase y desalojo de los jardines una hora más tarde. El espectáculo permanece cerrado únicamente en fechas muy señaladas (**24, 25 y 31 de diciembre**, y **1, 5 y 6 de enero**), y continúa con normalidad incluso en noches de lluvia moderada.\n\nUn detalle muy útil si vives en la ciudad: existe un **pase bonificado exclusivo a las 19:00 h** para personas empadronadas en Sevilla capital (no válido para municipios de la provincia ni para modalidad Premium), que se puede reservar online o comprar en la taquilla física presentando el DNI o certificado de empadronamiento. También hay tarifas reducidas acreditables en puerta para niños de 4 a 14 años, menores de 3 años (siempre vinculados a un adulto), mayores de 65, estudiantes y personas con discapacidad igual o superior al 33 %, que además cuentan con acceso preferente sin cola. Como el Alcázar no dispone de aparcamiento propio, lo más práctico es llegar en **Metro (Puerta de Jerez o Prado de San Sebastián)** o en el tranvía **Metrocentro** y calzar zapato cómodo para caminar sobre el firme histórico."
+      }
+    ],
+    "tips": [
+      "La entrada es por Patio de Banderas (Puerta del Apeadero) y la salida por Puerta de la Alcoba (Jardines de Murillo): tenlo en cuenta si quedas después o dejas el coche en un parking cercano.",
+      "Si estás empadronado en Sevilla capital, busca el pase de las 19:00 h para acceder a la tarifa bonificada (lleva tu DNI o volante de empadronamiento).",
+      "Llega 15 minutos antes de tu hora: al tratarse de un monumento histórico con aforo controlado por tramos, no se garantiza la entrada una vez iniciado el pase."
+    ],
+    "faq": [
+      {
+        "q": "¿Por dónde se entra y por dónde se sale en Naturaleza Encendida Sevilla?",
+        "a": "El acceso se realiza por el Patio de Banderas (Puerta del Apeadero) y la salida por la Puerta de la Alcoba, en el Paseo de Catalina de Ribera (Jardines de Murillo)."
+      },
+      {
+        "q": "¿Cuál es el horario de Naturaleza Encendida en el Real Alcázar?",
+        "a": "Hay pases cada 15 minutos entre las 19:00 y las 22:45 h, con una duración estimada de 45 minutos. Cierra los días 24, 25 y 31 de diciembre y 1, 5 y 6 de enero."
+      },
+      {
+        "q": "¿Cómo funciona el pase bonificado para sevillanos?",
+        "a": "El pase de las 19:00 h está reservado para tarifa bonificada de residentes empadronados en Sevilla capital, acreditando DNI o certificado de empadronamiento en puerta o taquilla."
+      }
+    ],
+    "cta": {
+      "partner": "Naturaleza Encendida",
+      "badge": "Web oficial del evento",
+      "title": "Ver calendario y entradas oficiales de Naturaleza Encendida Sevilla",
+      "description": "Consulta disponibilidad de pases cada 15 minutos, tarifa bonificada de las 19:00 h y entradas General o Premium para Carmen en el Real Alcázar.",
+      "url": "https://www.naturalezaencendida.com/sevilla/"
+    },
+    "neighborhoods": [
+      "Santa Cruz",
+      "Centro",
+      "Arenal",
+      "Plaza Nueva",
+      "San Francisco"
     ]
   },
   {
