@@ -8,12 +8,10 @@ on:
     - cron: '0 8 * * 0'
     # Lunes a las 09:00 AM (Hora España / 08:00 UTC): vuelve a posicionar en portada las 5 guías de Mercadillos y Luces de Navidad 2026
     - cron: '0 8 * * 1'
-    # Martes a las 09:00 AM (Hora España / 08:00 UTC): verifica/publica las 5 guías de Mercadillos y Luces de Navidad 2026
-    - cron: '0 8 * * 2'
-    # Miércoles a las 09:00 AM (Hora España / 08:00 UTC): publica las 5 guías de Planes Originales de Navidad 2026
+    # Martes a las 17:00 (Hora España / 16:00 UTC): publica las 5 guías de planes de Este Fin de Semana con margen SEO antes del sábado
+    - cron: '0 16 * * 2'
+    # Miércoles a las 09:00 AM (Hora España / 08:00 UTC): publica las 5 guías temáticas de Navidad
     - cron: '0 8 * * 3'
-    # Jueves a las 09:00 AM (Hora España / 08:00 UTC): publica las 5 guías de planes de Este Fin de Semana por ciudad
-    - cron: '0 8 * * 4'
   workflow_dispatch:
     inputs:
       lote:
@@ -62,8 +60,8 @@ jobs:
               python3 agent/seo_agent.py --sunday-batch
             elif [ "${{ github.event.schedule }}" = "0 8 * * 1" ]; then
               python3 agent/seo_agent.py --monday-christmas-lead
-            elif [ "${{ github.event.schedule }}" = "0 8 * * 2" ]; then
-              python3 agent/seo_agent.py --tuesday-batch
+            elif [ "${{ github.event.schedule }}" = "0 16 * * 2" ]; then
+              python3 agent/seo_agent.py --thursday-weekend-all-cities
             elif [ "${{ github.event.schedule }}" = "0 8 * * 3" ]; then
               python3 agent/seo_agent.py --wednesday-christmas-originals
             else
