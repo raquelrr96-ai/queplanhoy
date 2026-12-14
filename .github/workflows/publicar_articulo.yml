@@ -12,6 +12,8 @@ on:
     - cron: '0 16 * * 2'
     # Miércoles a las 09:00 AM (Hora España / 08:00 UTC): publica las 5 guías temáticas de Navidad
     - cron: '0 8 * * 3'
+    # Jueves a las 09:00 AM (Hora España / 08:00 UTC): publica el lote temático del jueves (p.ej. Nochevieja 2026)
+    - cron: '0 8 * * 4'
   workflow_dispatch:
     inputs:
       lote:
@@ -45,6 +47,8 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             if [ "${{ github.event.inputs.lote }}" = "jueves" ]; then
+              python3 agent/seo_agent.py --thursday-batch
+            elif [ "${{ github.event.inputs.lote }}" = "finde" ]; then
               python3 agent/seo_agent.py --thursday-weekend-all-cities
             elif [ "${{ github.event.inputs.lote }}" = "miercoles" ]; then
               python3 agent/seo_agent.py --wednesday-christmas-originals
@@ -64,6 +68,8 @@ jobs:
               python3 agent/seo_agent.py --thursday-weekend-all-cities
             elif [ "${{ github.event.schedule }}" = "0 8 * * 3" ]; then
               python3 agent/seo_agent.py --wednesday-christmas-originals
+            elif [ "${{ github.event.schedule }}" = "0 8 * * 4" ]; then
+              python3 agent/seo_agent.py --thursday-batch
             else
               python3 agent/seo_agent.py --thursday-weekend-all-cities
             fi
