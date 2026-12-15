@@ -3,446 +3,481 @@
     "id": "mad-finde-actual",
     "city": "Madrid",
     "category": "Este Fin de Semana",
-    "weekendDates": "11 al 13 de diciembre",
+    "weekendDates": "18 al 20 de diciembre",
     "slug": "planes-este-fin-de-semana-madrid-que-hacer-hoy",
-    "title": "Planes en Madrid del 11 al 13 de diciembre: Mercado de las Flores, Motores, Retromóvil y Harry Potter",
-    "metaTitle": "Planes en Madrid del 11 al 13 de diciembre 2026: Mercado de las Flores, Motores y Retromóvil | Qué Plan Hoy",
-    "metaDescription": "Qué hacer en Madrid del 11 al 13 de diciembre 2026: Mercado de las Flores de Vogue en Jorge Juan (sábado 12), Mercado de Motores, Retromóvil IFEMA, Harry Potter en Caleido y La Zambombada.",
-    "keyword": "planes en madrid este fin de semana 11 al 13 de diciembre 2026",
-    "publishedAt": "2026-12-10",
+    "title": "Qué hacer este fin de semana en Madrid (18 al 20 de diciembre)",
+    "metaTitle": "Planes este fin de semana en Madrid (18 al 20 dic 2026)",
+    "metaDescription": "Lo mejor del 18 al 20 de diciembre en Madrid: estreno del show de drones en la Zarzuela, Gamergy en IFEMA, Solo en Casa en concierto y Navidad en Matadero.",
+    "keyword": "planes este fin de semana madrid 18 19 20 diciembre 2026",
+    "publishedAt": "2026-12-15",
     "readTime": "7 min de lectura",
-    "priceRange": "Gratis – 15 €",
+    "priceRange": "Planes gratis + entradas desde 15 €",
     "neighborhoods": [
-      "Barrio de Salamanca (Jorge Juan y Ortega y Gasset)",
-      "Arganzuela (Delicias)",
-      "Cortes (The Palace)",
-      "IFEMA y Cuatro Torres (Caleido)"
+      "Hipódromo de la Zarzuela",
+      "IFEMA (Campo de las Naciones)",
+      "Arganzuela (Matadero)",
+      "Chamberí y Recoletos",
+      "Carabanchel (Vistalegre)"
     ],
-    "excerpt": "Del 11 al 13 de diciembre Madrid concentra planes que solo suceden este fin de semana: el Mercado de las Flores de Navidad de Vogue en Jorge Juan (sábado 12), Xmas Market en Ortega y Gasset (domingo 13), Mercado de Motores, Retromóvil y el estreno gratis de Harry Potter en Caleido.",
-    "image": "images/venues/mad-finde11-hero.jpg",
-    "imageAlt": "Puesto navideño con coronas de abeto, lazos rojos, acebo y arreglos florales en el Mercado de las Flores de la calle Jorge Juan en Madrid",
-    "imageCredit": "Edición navideña · Mercado de las Flores, calle Jorge Juan (Madrid)",
-    "intro": "Si te quedas en la capital del **11 al 13 de diciembre de 2026**, este fin de semana viene cargado de citas efímeras que **solo ocurren estos tres días**: el esperado **Mercado de las Flores de Navidad de Vogue** en la calle Jorge Juan el sábado 12, el **Xmas Market de Ortega y Gasset** el domingo 13, una nueva edición del **Mercado de Motores** en Delicias, los últimos días del **Mercadillo del Gato** en The Palace, el estreno gratuito de **Harry Potter en Caleido**, **Retromóvil Madrid** en IFEMA y **La Zambombada** en el centro. Aquí tienes horarios, cómo moverte en Metro y la hoja de ruta día a día.",
+    "excerpt": "Del 18 al 20 de diciembre Madrid estrena el espectáculo nocturno de 2.000 drones en el Hipódromo de la Zarzuela, celebra Gamergy en IFEMA, proyecta Solo en Casa con orquesta y abre Navidad de Encuentro en Matadero.",
+    "image": "images/venues/mad-finde18-hero.jpg",
+    "imageAlt": "Público viendo de espaldas un espectáculo nocturno de drones luminosos en el cielo de Madrid",
+    "imageCredit": "Time Out Madrid · Espectáculo de drones en el Hipódromo de la Zarzuela",
+    "intro": "El último fin de semana antes de Nochebuena llega cargado de estrenos y citas únicas que **solo coinciden del viernes 18 al domingo 20 de diciembre de 2026** en Madrid. Si buscas salir del clásico embudo de Preciados, estos días se estrena el gran **espectáculo nocturno con más de 2.000 drones** en el Hipódromo de la Zarzuela, **IFEMA Madrid** se transforma en la capital del gaming con **Gamergy 2026**, el Palacio Vistalegre proyecta ***Solo en Casa* con orquesta sinfónica en directo** y **Matadero Madrid** inaugura su programa gratuito *Navidad de Encuentro* el sábado 19. Aquí tienes todos los horarios, precios, paradas de Metro, dónde comer cerca y un itinerario listo para exprimir cada jornada sin perder horas en colas.",
     "sections": [
       {
-        "heading": "Sábado 12 dic: Mercado de las Flores de Vogue (Jorge Juan) y domingo 13: Xmas Market en Ortega y Gasset",
-        "venue": "Calle Jorge Juan (entre Serrano y Castelló) y Calle José Ortega y Gasset",
-        "location": "Barrio de Salamanca · Metro Serrano (L4), Velázquez (L4) o Núñez de Balboa (L5/L9)",
-        "price": "Entrada libre y gratuita · Sábado 12 y domingo 13 de 11:00 a 20:00 h",
-        "lat": 40.4241,
-        "lng": -3.6865,
-        "image": "images/venues/mad-finde11-jorgejuan.jpg",
-        "imageAlt": "Puesto oficial del Mercado de las Flores de Navidad de Vogue en la calle Jorge Juan de Madrid lleno de flores de invierno, acebo y coronas",
-        "imageCredit": "El Confidencial · Mercado de las Flores de Navidad de Vogue (Jorge Juan)",
-        "content": "El plan más fotogénico y buscado de todo el fin de semana sucede exclusivamente el **sábado 12 de diciembre (de 11:00 a 20:00 h)**: vuelve el **Mercado de las Flores de Navidad de Vogue** a la **calle Jorge Juan** (en el tramo peatonalizado entre Serrano y Núñez de Balboa / Castelló). Algunas de las mejores floristerías de Madrid sacan sus talleres a la calle con coronas de abeto natural, centros de mesa navideños, flores de Pascua, muérdago, ramos preservados y decoración invernal al más puro estilo europeo. La entrada es completamente libre y el tramo suele estar animado todo el día; el mejor truco para verlo sin colas en los puestos —y hacerte con las coronas más bonitas antes de que vuelen— es acercarte entre las **11:00 y las 12:30 h**, y aprovechar después para tomar el aperitivo en el cercano **Callejón de Puigcerdà** o comer por la zona de **Recoletos**.\n\nAl día siguiente, el **domingo 13 de diciembre (también de 11:00 a 20:00 h y gratis)**, el testigo boutique pasa a cinco minutos andando, a la calle **José Ortega y Gasset**, que celebra su **Xmas Market** al aire libre con cerca de sesenta marcas de decoración, moda, arte y gastronomía navideña —con degustaciones de panettone y roscón artesano, además de cuentacuentos y talleres familiares—. Si enlazas cualquiera de las dos mañanas bajando hacia Cibeles, recuerda que tienes también los más de 130 puestos de la **Feria Mercado de Artesanía de la Comunidad de Madrid** en el Paseo de Recoletos (11:00–21:00 h, gratis)."
+        "heading": "Sábado 19 y domingo 20: estreno del show de drones en el Hipódromo y Navidad en Matadero",
+        "venue": "Hipódromo de la Zarzuela y Matadero Madrid",
+        "location": "Av. Padre Huidobro, s/n (A-6 km 8 · lanzaderas desde Moncloa) · Matadero: Metro Legazpi (L3/L6)",
+        "price": "Drones desde ~18 € con reserva · Matadero Navidad de Encuentro: entrada gratuita",
+        "lat": 40.4648,
+        "lng": -3.7604,
+        "image": "images/venues/mad-finde18-drones.jpg",
+        "imageAlt": "Espectáculo nocturno de drones iluminados en el cielo con música en directo y velas en Madrid",
+        "imageCredit": "DroneArt Show · Espectáculo nocturno de drones en Madrid",
+        "content": "La gran novedad visual del fin de semana arranca el **sábado 19 de diciembre** en el **Hipódromo de la Zarzuela**, que despliega un espectáculo nocturno con **más de 2.000 drones sincronizados** dibujando escenas de *El Cascanueces*, árboles gigantes y figuras navideñas sobre el cielo de El Pardo. El recinto abre puertas antes de cada pase con música ambiente, zona de *food trucks* calientes y vistas despejadas desde las gradas históricas. Al situarse en el kilómetro 8 de la A-6, lo más cómodo si no llevas coche es coger el autobús lanzadera desde el intercambiador de **Moncloa** (L3 y L6) o compartir taxi desde Aravaca; si vas en coche, conviene llegar **45 minutos antes** para aparcar sin atascos en el acceso principal y llevar gorro y guantes, porque junto al monte de El Pardo la sensación térmica cae varios grados respecto al centro.\n\nSi prefieres un plan 100 % gratuito y sin salir del anillo de la M-30, ese mismo **sábado 19 de diciembre** inaugura programación fuerte **Navidad de Encuentro en Matadero Madrid** (Plaza de Legazpi, 8). Además de su pista de hielo al aire libre, el recinto estrena instalaciones artísticas de gran formato, colecciones de juegos participativos para familias (como las creaciones de *Guixot de 8*), espectáculos de teatro de calle y talleres creativos a cubierto. El truco local es acudir por la mañana entre las **11:00 y las 13:30 h**, cuando los peques pueden jugar sin esperas, y quedarte después a comer en los puestos gastronómicos del cercano **Mercado de Guillermo de Osma** o en las terrazas cubiertas de Madrid Río."
       },
       {
-        "heading": "Sábado 12 y domingo 13: Mercado de Motores en Delicias y últimos días del Mercadillo del Gato",
-        "venue": "Museo del Ferrocarril (Estación de Delicias) y The Palace (Plaza de las Cortes, 7)",
-        "location": "Paseo de las Delicias, 61 (Metro Delicias, L3) · Metro Banco de España / Sevilla (L2)",
-        "price": "Entrada gratuita en ambos (en Mercado de Motores conviene reserva previa online)",
-        "lat": 40.3999,
-        "lng": -3.6922,
-        "image": "images/venues/mad-finde11-motores.jpg",
-        "imageAlt": "Música en directo y ambiente festivo frente a la fachada histórica del Museo del Ferrocarril en Mercado de Motores",
-        "imageCredit": "Wikimedia Commons (CC BY-SA 4.0) · Mercado de Motores, Madrid",
-        "content": "El segundo fin de semana del mes trae de vuelta uno de los planes favoritos de los madrileños: el **Mercado de Motores** se celebra el **sábado 12 (11:00–21:00/22:00 h) y el domingo 13 de diciembre (11:00–20:00/21:00 h)** entre las locomotoras históricas del **Museo del Ferrocarril de Madrid** (Paseo de las Delicias, 61). Esta edición prenavideña reúne decenas de diseñadores independientes, joyería artesanal, moda vintage, objetos de decoración, vinilos y productos gourmet dentro de la nave central, mientras el patio exterior se llena de **food trucks, vermú y bandas en directo**. El acceso es gratuito, pero conviene sacar la invitación anticipada en la web oficial para no esperar cola en el turno del mediodía.\n\nSi prefieres un ambiente más elegante y a cubierto en pleno centro para adelantar regalos, este fin de semana es tu **última oportunidad** para visitar la edición de Navidad del **Mercadillo del Gato** (cierra definitivamente el **domingo 13 de diciembre**): instalado en los salones de **The Palace** (Plaza de las Cortes, 7, junto a Neptuno, de **11:00 a 21:00 h**, entrada libre), reúne más de sesenta expositores de moda, bisutería de autor, arte, coleccionismo y rincón gourmet a cinco minutos a pie del Paseo del Prado."
-      },
-      {
-        "heading": "Del 11 al 13 dic: Retromóvil IFEMA, estreno de Harry Potter en Caleido, La Zambombada y conciertos",
-        "venue": "IFEMA Madrid, Espacio Caleido (Cuatro Torres), Centro y Movistar Arena",
-        "location": "Metro Feria de Madrid (L8) · Metro Begoña (L10) · Centro · Metro Goya (L2/L4)",
-        "price": "Harry Potter Caleido y La Zambombada gratis · Retromóvil y conciertos según entrada",
+        "heading": "Del 18 al 20 dic: Gamergy 2026 en IFEMA y «Solo en Casa» en concierto",
+        "venue": "IFEMA Madrid (Pabellones Feria) y Palacio Vistalegre",
+        "location": "Av. del Partenón, 5 (Metro Feria de Madrid, L8) · Vistalegre: C/ de Utebo, 1 (Metro Vistalegre, L5)",
+        "price": "Gamergy abono/día desde ~16 € · Solo en Casa en concierto (domingo 20) desde ~32 €",
         "lat": 40.4659,
         "lng": -3.6169,
-        "image": "images/venues/mad-finde11-retromovil.jpg",
-        "imageAlt": "Deportivo clásico español Pegaso Z-102 de 1952, protagonista del 75 aniversario en Retromóvil Madrid",
-        "imageCredit": "Wikimedia Commons (CC BY-SA 4.0) · Pegaso Z-102, clásico homenajeado en Retromóvil",
-        "content": "Más allá de los mercados, la agenda exclusiva del **11 al 13 de diciembre** tiene propuestas para todos los perfiles. Para los apasionados del motor clásico, **IFEMA Madrid** acoge únicamente estos tres días **Retromóvil Madrid 2026**, con un homenaje histórico al **75 aniversario del Pegaso Z-102** (el mítico deportivo español), joyas restauradas, charlas y zona de realidad virtual. Y en el norte de la ciudad, el **viernes 11 de diciembre** se estrena en **Espacio Caleido** (Paseo de la Castellana, 259E) la experiencia gratuita ***Harry Potter: El Evento*** —con el Expreso de Hogwarts, el Andén 9 ¾ y campo de Quidditch—, que además celebra su **concurso oficial de cosplay el sábado 12** junto al *Plaza Christmas Food Market*.\n\nEn clave musical y castiza, el **Movistar Arena** despide gira con doble fecha de **Hombres G** (viernes 11 y sábado 12) y **Jay Wheeler** el domingo 13; **IFEMA** da el pistoletazo de salida a **Starlite Occident Madrid** el viernes 11; y el **domingo 13** regresa a las calles del centro **La Zambombada de Madrid (La Marimorena)**, un pasacalles gratuito de música navideña tradicional que anima la tarde antes de encenderse las luces. Hoja de ruta exprés: **viernes 11 tarde**, estreno de Harry Potter en Caleido o concierto de Hombres G; **sábado 12**, mañana en el **Mercado de las Flores de Jorge Juan**, comida por Salamanca y tarde en **Mercadillo del Gato** o **Retromóvil**; **domingo 13**, mañana entre locomotoras en **Mercado de Motores** (o Xmas Market de Ortega y Gasset) y tarde castiza con **La Zambombada** y una visita a nuestra [ruta de belenes gratis en Madrid 2026](/madrid/ruta-de-belenes-gratis-madrid-2026-cibeles-sol-horarios/)."
+        "image": "images/venues/mad-finde18-gamergy.jpg",
+        "imageAlt": "Escenario principal iluminado y gradas llenas de público durante Gamergy en IFEMA Madrid",
+        "imageCredit": "20minutos · Gamergy en IFEMA Madrid",
+        "content": "Exclusivamente **del viernes 18 al domingo 20 de diciembre**, los pabellones de **IFEMA Madrid** acogen **Gamergy 2026**, la mayor cita de videojuegos, *esports*, creadores de contenido y experiencias interactivas del invierno en España. Durante los tres días hay torneos oficiales en escenarios gigantes, zonas *free-to-play* para probar títulos recién salidos, arenas de simracing y encuentros con streamers, convirtiéndose en el plan a cubierto perfecto para adolescentes, grupos de amigos y familias frikis si el tiempo sale frío o lluvioso. Llega en **Metro L8 (Feria de Madrid)** —a 20 minutos desde Nuevos Ministerios— y evita la franja de acceso de las 11:30 h del sábado, que suele ser la de mayor cola en tornos.\n\nEl broche nostálgico del fin de semana llega el **domingo 20 de diciembre** al **Palacio Vistalegre** (Carabanchel, Metro Vistalegre L5 u Oporto L5/L6) con ***Solo en Casa* en Concierto**: la mítica película navideña se proyecta en pantalla gigante mientras una orquesta sinfónica y coro interpretan en directo la célebre banda sonora de John Williams. Es uno de los planes culturales más redondos para hacer en familia o en pareja antes de que arranque la semana de Nochebuena. Para completar la tarde por el barrio sin precios del centro, los alrededores de la calle General Ricardos y la Plaza de Vistalegre ofrecen buenas tabernas de raciones y cafeterías de especialidad para merendar antes o después de la función."
+      },
+      {
+        "heading": "Conciertos de Navidad de la ORCAM, Música en las Iglesias y ruta de compras artesanas",
+        "venue": "Fundación Canal, Iglesias Históricas y Paseo de Recoletos",
+        "location": "C/ Mateo Inurria, 2 (Metro Plaza de Castilla) · Eje Colón–Cibeles (Metro Colón, L4)",
+        "price": "Música en las Iglesias y Feria de Artesanía: gratis · Ciclo ORCAM consultar entradas",
+        "lat": 40.4669,
+        "lng": -3.6889,
+        "image": "images/venues/mad-finde18-musica.jpg",
+        "imageAlt": "Orquesta sinfónica y coro interpretando un concierto de Navidad bajo iluminación azul y dorada en Madrid",
+        "imageCredit": "ABC · Conciertos sinfónicos de Navidad en Madrid",
+        "content": "Si buscas un ambiente más pausado y musical, el fin de semana del 18 al 20 ofrece dos joyas con alma navideña. Por un lado, el **sábado 19 y domingo 20 de diciembre**, solistas de la **Orquesta y Coro de la Comunidad de Madrid (ORCAM)** protagonizan su tradicional **Concierto de Navidad** dentro del ciclo de cámara de la **Fundación Canal** (junto a Plaza de Castilla), con piezas emblemáticas como *Adeste Fideles* o *Panis Angelicus*. Por otro, el **viernes 18 de diciembre** el ciclo municipal **Música en las Iglesias** lleva recitales gratuitos de música sacra, clásica y fusiones flamencas a templos históricos como San Jerónimo el Real o la Parroquia del Perpetuo Socorro, y en Arganzuela la Casa del Reloj ofrece el recital gratuito *Navidad Castellana* con villancicos y rondas tradicionales.\n\nPara resolver los últimos regalos con sentido antes de Navidad sin pisar las franquicias de Gran Vía, pasea por la **Feria Mercado de Artesanía en el Paseo de Recoletos** (entre Colón y Cibeles, abierta todo el fin de semana de 11:00 a 21:00 h), donde más de un centenar de talleres españoles venden cerámica, joyería, cuero y textil hecho a mano. Como hoja de ruta para cuadrar el fin de semana completo: **viernes 18 tarde**, recital gratuito de *Música en las Iglesias* y paseo bajo las luces de Recoletos y Serrano; **sábado 19**, mañana en **Gamergy** (IFEMA) o **Matadero Madrid** y noche en el **estreno de drones del Hipódromo**; **domingo 20**, compras artesanas en Recoletos, comida tranquila en Chamberí y tarde de cine sinfónico con ***Solo en Casa* en Vistalegre**."
       }
     ],
     "tips": [
-      "Al Mercado de las Flores de Vogue (sábado 12 en Calle Jorge Juan) ve entre las 11:00 y las 12:30 h: a partir de las 13:30 h la calle se llena muchísimo y los arreglos de abeto más bonitos empiezan a agotarse.",
-      "Para entrar al Mercado de Motores (12 y 13 dic en el Museo del Ferrocarril) sin esperar cola en Delicias, descarga la entrada gratuita anticipada online y llega en Metro L3 o Cercanías Delicias.",
-      "El Mercadillo del Gato en The Palace (Plaza de las Cortes, 7) cierra definitivamente el domingo 13 de diciembre: es la última oportunidad de esta edición navideña.",
-      "Si vas con niños o fans de la saga al estreno gratuito de Harry Potter en Caleido (desde el viernes 11 dic), el sábado 12 se celebra el concurso de cosplay y conviene ir en Metro Begoña (L10) o Cercanías Chamartín.",
-      "Aprovecha el domingo 13 para combinar el Xmas Market de Ortega y Gasset (11:00–20:00 h) con la Feria de Artesanía del Paseo de Recoletos (a 15 min a pie) y La Zambombada en el centro."
+      "Para el espectáculo de drones del Hipódromo de la Zarzuela lleva abrigo térmico, gorro y guantes: al ser al aire libre junto a El Pardo refresca mucho más que en el centro.",
+      "Si vas a Gamergy en IFEMA el sábado 19, llega a la apertura de puertas (10:00 h) o después de comer (15:30 h) para evitar las colas largas en los pabellones principales.",
+      "Los conciertos gratuitos del ciclo Música en las Iglesias del viernes 18 son de entrada libre hasta completar aforo: acude al menos 30 minutos antes del inicio.",
+      "En el Paseo de Recoletos la Feria de Artesanía está mucho más despejada el domingo por la mañana (11:00–13:00 h) que el sábado por la tarde.",
+      "Evita la estación de Metro Sol entre las 18:00 y las 21:00 h todo el fin de semana: utiliza Sevilla (L2), Ópera (L2/L5) o Banco de España (L2) para moverte por el centro."
     ],
     "faq": [
       {
-        "q": "¿Cuándo y dónde es el Mercado de las Flores de Navidad de Vogue en Madrid 2026?",
-        "a": "Se celebra únicamente el sábado 12 de diciembre de 2026, de 11:00 a 20:00 h, en la calle Jorge Juan (entre Serrano y Núñez de Balboa / Castelló), en el Barrio de Salamanca, con entrada libre y gratuita."
+        "q": "¿Cuándo se estrena el espectáculo de drones de Navidad en el Hipódromo de la Zarzuela?",
+        "a": "Arranca precisamente el sábado 19 de diciembre de 2026 con pases nocturnos de más de 2.000 drones sincronizados, música navideña y zona de food trucks."
       },
       {
-        "q": "¿Hay Mercado de Motores este fin de semana del 12 y 13 de diciembre?",
-        "a": "Sí. El Mercado de Motores abre el sábado 12 y domingo 13 de diciembre en el Museo del Ferrocarril (Paseo de las Delicias, 61) con acceso gratuito, diseño independiente, food trucks y música en directo."
+        "q": "¿Qué días se celebra Gamergy 2026 en IFEMA Madrid?",
+        "a": "Gamergy 2026 tiene lugar exclusivamente durante este fin de semana, del viernes 18 al domingo 20 de diciembre, en los pabellones de IFEMA Madrid (Metro Feria de Madrid, L8)."
       },
       {
-        "q": "¿Qué otros planes exclusivos solo pasan del 11 al 13 de diciembre en Madrid?",
-        "a": "El Xmas Market de Ortega y Gasset (solo domingo 13), Retromóvil Madrid en IFEMA (11 al 13 dic), los últimos días del Mercadillo del Gato en The Palace (hasta el 13 dic), La Zambombada de Madrid (domingo 13), el estreno de Harry Potter en Caleido (viernes 11) y los conciertos de Hombres G en Movistar Arena (11 y 12 dic)."
+        "q": "¿Qué planes gratis hay este fin de semana del 18 al 20 de diciembre en Madrid?",
+        "a": "El arranque de Navidad de Encuentro en Matadero Madrid (desde el sábado 19), los conciertos de Música en las Iglesias (viernes 18), la Feria de Artesanía de Recoletos y el paseo por la Plaza Mayor y La Navideña."
       },
       {
-        "q": "¿Cuál es la mejor forma de llegar al Mercado de las Flores de Jorge Juan?",
-        "a": "En Metro hasta Serrano (L4) o Velázquez (L4), ambas a menos de 3 minutos a pie del tramo peatonalizado de la calle Jorge Juan. Evita el coche particular por las restricciones y falta de aparcamiento en Salamanca."
+        "q": "¿Cuándo es el concierto sinfónico de Solo en Casa en Madrid?",
+        "a": "La proyección de Solo en Casa con orquesta sinfónica en directo se celebra el domingo 20 de diciembre en el Palacio Vistalegre (Metro Vistalegre, L5)."
       }
     ],
-    "cta": "Guarda esta guía y elige tu ruta del 11 al 13 de diciembre en Madrid antes de que se acaben las citas de este fin de semana."
+    "cta": {
+      "partner": "Navidad Madrid",
+      "badge": "Agenda oficial",
+      "title": "Consultar programación oficial de Navidad en Madrid 2026",
+      "description": "Revisa horarios de conciertos en iglesias, Matadero Madrid, mercadillos y actividades navideñas de este fin de semana.",
+      "url": "https://www.navidadmadrid.com/"
+    }
   },
   {
     "id": "bcn-finde-actual",
     "city": "Barcelona",
     "category": "Este Fin de Semana",
-    "weekendDates": "11 al 13 de diciembre",
+    "weekendDates": "18 al 20 de diciembre",
     "slug": "planes-este-fin-de-semana-barcelona-que-hacer-hoy",
-    "title": "Planes en Barcelona del 11 al 13 de diciembre: Disseny Market, Fàbrica Lehmann y Palau de la Música",
-    "metaTitle": "Planes en Barcelona del 11 al 13 de diciembre 2026: Disseny Market, Santa Llúcia y Conciertos | Qué Plan Hoy",
-    "metaDescription": "Qué hacer en Barcelona del 11 al 13 de diciembre 2026: 14º Disseny Market en el DHub, Mercat de Nadal en Fàbrica Lehmann, Día de las Tradiciones en Santa Llúcia, Así Canta Jerez y Muestra de Cine Italiano.",
-    "keyword": "planes en barcelona este fin de semana 11 al 13 de diciembre 2026",
-    "publishedAt": "2026-12-10",
+    "title": "Qué hacer este fin de semana en Barcelona (18 al 20 de diciembre)",
+    "metaTitle": "Planes este fin de semana en Barcelona (18 al 20 dic 2026)",
+    "metaDescription": "Planes del 18 al 20 de diciembre en Barcelona: Amaral y Amaia en el Sant Jordi, último finde de Santa Llúcia, Sagrada Família y Plaça de Nadal.",
+    "keyword": "planes este fin de semana barcelona 18 19 20 diciembre 2026",
+    "publishedAt": "2026-12-15",
     "readTime": "7 min de lectura",
-    "priceRange": "Gratis – 25 €",
+    "priceRange": "Ferias y festival gratis + conciertos desde 30 €",
     "neighborhoods": [
-      "Glòries (Disseny Hub)",
-      "Eixample (Fàbrica Lehmann)",
-      "Barri Gòtic y Sant Pere",
-      "Port Vell y Raval"
+      "Montjuïc (Palau Sant Jordi)",
+      "Barri Gòtic (Catedral)",
+      "Sagrada Família",
+      "Plaça de Catalunya",
+      "Port Vell"
     ],
-    "excerpt": "Del 11 al 13 de diciembre Barcelona combina sus mejores mercados de diseño independientes —Disseny Market en el DHub y Fàbrica Lehmann— con el Día de las Tradiciones en Santa Llúcia, «Así Canta Jerez» en el Palau de la Música y la Muestra de Cine Italiano.",
-    "image": "images/venues/bcn-finde11-hero.jpg",
-    "imageAlt": "Puesto navideño repleto de coronas de abeto, flores y tions en las ferias de Nadal de Barcelona",
-    "imageCredit": "Wikimedia Commons (CC BY-SA 4.0) · Fira de Nadal de la Sagrada Família, Barcelona",
-    "intro": "El fin de semana del **11 al 13 de diciembre de 2026** es uno de los mejores del año para adelantar regalos de autor y vivir el *Nadal* barcelonés con citas que **solo suceden estos tres días**: la **14ª edición del Disseny Market Barcelona** en el Disseny Hub, el **Mercat de Nadal de la Fàbrica Lehmann** (solo 12 y 13), el **Día de las Tradiciones en la Fira de Santa Llúcia** el sábado 12, el concierto ***Así Canta Jerez en Navidad*** en el **Palau de la Música Catalana** y la **Muestra de Cine Italiano**. Aquí tienes horarios, transporte y cómo organizar cada jornada.",
+    "excerpt": "Del 18 al 20 de diciembre Barcelona vibra con tres conciertos históricos en el Palau Sant Jordi (Amaral, Jay Wheeler y Amaia), el último gran finde de la Fira de Santa Llúcia, la iluminación especial de la Sagrada Família y el Festival de Nadal.",
+    "image": "images/venues/bcn-finde18-hero.jpg",
+    "imageAlt": "Árbol gigante de Navidad iluminado frente a la fachada gótica de la Catedral de Barcelona junto a la Fira de Santa Llúcia",
+    "imageCredit": "Prensa Ibérica · Catedral de Barcelona y Fira de Santa Llúcia",
+    "intro": "Barcelona afronta el fin de semana del **18 al 20 de diciembre de 2026** con una agenda de auténtico lujo antes de que arranquen las cenas familiares de Navidad. El **Palau Sant Jordi** enlaza tres noches consecutivas de grandes directos (**Amaral** el viernes 18, **Jay Wheeler** el sábado 19 y el fin de gira de **Amaia** el domingo 20), la **Sagrada Família** celebra su concierto navideño *L'arbre de la vida* e ilumina de forma especial la fachada del Nacimiento, y las históricas **Fira de Santa Llúcia** y **Fira de la Sagrada Família** viven su último gran fin de semana antes de cerrar el 23 de diciembre. Aquí tienes horarios, transporte en metro/FGC, trucos para esquivar aglomeraciones y un itinerario día por día.",
     "sections": [
       {
-        "heading": "Del 11 al 13 dic: 14º Disseny Market en el DHub y Mercat de Nadal en Fàbrica Lehmann",
-        "venue": "Disseny Hub Barcelona (Glòries) y Fàbrica Lehmann (C/ Consell de Cent, 159)",
-        "location": "Plaça de les Glòries Catalanes (Metro Glòries, L1) · Eixample Esquerre (Metro Urgell, L1)",
-        "price": "Disseny Market entrada simbólica / socios gratis · Fàbrica Lehmann acceso libre (12 y 13 dic)",
-        "lat": 41.4024,
-        "lng": 2.1879,
-        "image": "images/venues/bcn-finde11-dhub.jpg",
-        "imageAlt": "Edificio iluminado del Disseny Hub Barcelona en Glòries, sede del 14º Disseny Market Barcelona",
-        "imageCredit": "Wikimedia Commons (CC BY-SA 3.0) · Disseny Hub Barcelona (DHub)",
-        "content": "Si buscas regalos locales lejos de las grandes cadenas, la gran cita exclusiva del **11 al 13 de diciembre** es la **14ª edición del Disseny Market Barcelona** en el **Disseny Hub (DHub)** de Glòries. Cerca de setenta diseñadores y estudios independientes seleccionados por el FAD muestran cerámica contemporánea, joyería de autor, moda sostenible, láminas ilustradas, mobiliario pequeño y objetos de diseño creados en la ciudad. Llegar en **Metro L1 (Glòries)** o tranvía T4 te deja a la puerta y puedes aprovechar la mañana del sábado o del domingo antes de las 13:00 h para hablar con calma con los creadores.\n\nPara completar la ruta de diseño de proximidad, los días **12 y 13 de diciembre** abre sus puertas el **Mercat de Nadal de la Fàbrica Lehmann** (calle Consell de Cent, 159, en pleno Eixample): una antigua fábrica de muñecas reconvertida en patio de artesanos donde encontrarás papelería fina, cerámica, moda local y un ambiente súper acogedor al aire libre. Como ambos espacios conectan directamente por la **línea roja L1 del Metro** (Glòries–Urgell), puedes hacer los dos en la misma mañana y comer por **Sant Antoni**."
+        "heading": "Triplete musical en el Palau Sant Jordi (Amaral, Jay Wheeler y Amaia) y Sagrada Família",
+        "venue": "Palau Sant Jordi (Montjuïc), Sala Apolo y Basílica de la Sagrada Família",
+        "location": "Passeig Olímpic, 5-7 (Metro Espanya L1/L3 + lanzadera TMB) · Sagrada Família (Metro L2/L5)",
+        "price": "Conciertos Sant Jordi según localidad · Iluminación exterior Sagrada Família gratis",
+        "lat": 41.3635,
+        "lng": 2.1526,
+        "image": "images/venues/bcn-finde18-santjordi.jpg",
+        "imageAlt": "Interior del Palau Sant Jordi de Barcelona repleto de público en un gran concierto nocturno",
+        "imageCredit": "Wikimedia Commons (CC BY-SA 4.0) · Palau Sant Jordi, Barcelona",
+        "content": "Pocas veces un mismo fin de semana de diciembre concentra un cartel tan potente en la montaña de Montjuïc. El **viernes 18 de diciembre**, **Amaral** desembarca en el **Palau Sant Jordi** con su *Dolce Vita Tour* en uno de los directos más esperados del año; el **sábado 19** toma el relevo la música urbana de **Jay Wheeler** (mientras **Sho-Hai** llena la Sala Apolo en el Paral·lel); y el **domingo 20**, **Amaia** cierra su multitudinaria gira *Si abro los ojos no es real* con el mayor concierto en solitario de su carrera. Para subir al Sant Jordi sin perder tiempo en atascos, baja en **Metro Espanya (L1/L3)** y utiliza las **escaleras mecánicas de la Avinguda Maria Cristina** (20 minutos a pie) o el bus lanzadera especial que TMB refuerza a la entrada y salida de cada concierto.\n\nSi te apetece un registro totalmente distinto para arrancar el viernes, el **18 de diciembre** se celebra también el tradicional concierto de Navidad de la **Sagrada Família** (*L'arbre de la vida*). Y aunque no tengas invitación para el interior del templo, guarda un hueco al anochecer del sábado 19 o domingo 20: durante esas noches la basílica suele ofrecer iluminaciones especiales sobre la **fachada del Nacimiento**, un espectáculo gratuito precioso que puedes rematar tomando un chocolate con melindros en alguna granja clásica del Eixample."
       },
       {
-        "heading": "Sábado 12 dic: Día de las Tradiciones en Santa Llúcia y «Así Canta Jerez» en el Palau",
-        "venue": "Fira de Santa Llúcia (Avinguda de la Catedral) y Palau de la Música Catalana",
-        "location": "Barri Gòtic y Sant Pere · Metro Urquinaona (L1/L4) o Jaume I (L4)",
-        "price": "Santa Llúcia y pasacalles gratis · Concierto en el Palau según localidad",
-        "lat": 41.3876,
-        "lng": 2.1753,
-        "image": "images/venues/bcn-finde11-palau.jpg",
-        "imageAlt": "Sala modernista del Palau de la Música Catalana, escenario del concierto Así Canta Jerez en Navidad",
-        "imageCredit": "Wikimedia Commons (CC BY-SA 4.0) · Palau de la Música Catalana, Barcelona",
-        "content": "La **Fira de Santa Llúcia** (con más de 180 puestos de abetos, belenes, *tions* y *caganers* frente a la Catedral) celebra justo el **sábado 12 de diciembre** su jornada especial del **Día de las Tradiciones y Costumbres Navideñas**, con pasacalles festivos, música tradicional, bailes populares y actividades gratuitas para toda la familia a lo largo de la mañana y la tarde. Es el momento perfecto para combinar la visita con nuestra [ruta de pesebres y belenes gratis en Barcelona 2026](/barcelona/ruta-de-pesebres-belenes-gratis-barcelona-2026-sant-jaume-catedral/).\n\nAl caer la noche del mismo **sábado 12 de diciembre**, el **Palau de la Música Catalana** (a cinco minutos a pie desde la Catedral) acoge uno de los conciertos más vibrantes del calendario navideño: ***«Así Canta Jerez en Navidad»***, el montaje dirigido por Luis de Perikín que celebra su 15º aniversario llevando el compás de las zambombas jerezanas bajo la famosa claraboya modernista. Conviene revisar últimas entradas online y rematar la noche cenando tapas por el cercano barrio del **Born**."
+        "heading": "Último gran fin de semana de la Fira de Santa Llúcia y la Fira de la Sagrada Família",
+        "venue": "Avinguda de la Catedral y Plaça de la Sagrada Família",
+        "location": "Metro Jaume I (L4) / Catalunya (L1/L3) · Metro Sagrada Família (L2/L5)",
+        "price": "Acceso 100 % gratuito (abiertas de 10:00 a 21:00 h)",
+        "lat": 41.4036,
+        "lng": 2.1744,
+        "image": "images/venues/bcn-finde18-sagrada.jpg",
+        "imageAlt": "Casetas navideñas iluminadas de la Fira de Nadal junto a la Basílica de la Sagrada Família de noche en Barcelona",
+        "imageCredit": "Fira de Nadal de la Sagrada Família · Barcelona",
+        "content": "Con el cierre oficial marcado para el 23 de diciembre, este fin de semana del **18 al 20 de diciembre** es la última oportunidad sin prisas laborales para recorrer los dos mercados más emblemáticos de Barcelona. Frente a la Catedral, la **Fira de Santa Llúcia** despliega más de 200 paradas con figuras de pesebre, musgo, abetos, artesanía catalana, *caganers* de última hora y los tradicionales *tions*. Para recorrer sus pasillos sin empujones, ve el **viernes antes de las 17:00 h** o el **sábado/domingo a las 10:30 h**, justo tras la apertura, y aprovecha la cercanía de la **calle Petritxol** (a 4 minutos a pie) para desayunar churros o suizo en una de las granjas históricas del Gòtic.\n\nPor la tarde, cambia de barrio hacia la **Fira de Navidad de la Sagrada Família** (abierta de 10:00 a 21:00 h), más compacta, familiar y con puestos muy cuidados de turrones artesanos, dulces típicos y adornos bajo la silueta iluminada de las torres de Gaudí y la estrella de la Torre de María. Si buscas una cena informal después sin caer en menús turísticos junto a la basílica, camina diez minutos hacia el barrio vecino del **Clot** o hacia la zona de **Avinguda Gaudí** en dirección al Recinto Modernista de Sant Pau, donde además sigue abierta la experiencia nocturna *Els Llums de Sant Pau*."
       },
       {
-        "heading": "Muestra de Cine Italiano, recta final de Reteena y tardes de luces en Port Vell",
-        "venue": "CCCB, Filmoteca de Catalunya, Plaça Sant Jaume y Moll de la Fusta",
-        "location": "Raval (Metro Universitat / Liceu) · Barri Gòtic · Port Vell (Metro Drassanes, L3)",
-        "price": "Nadal al Port y luces gratis · Sesiones de cine según entrada en taquilla",
-        "lat": 41.3765,
-        "lng": 2.1802,
-        "image": "images/venues/bcn-finde27-portvell-sec2.jpg",
-        "imageAlt": "Noria iluminada de noche en la feria Nadal al Port frente al mar en Barcelona",
-        "imageCredit": "Wikimedia Commons (CC BY-SA 4.0) · Nadal al Port, Barcelona",
-        "content": "Si prefieres un plan cultural a cubierto cuando refresca, este fin de semana coinciden dos citas cinéfilas de nivel: el **viernes 11 de diciembre** arranca la **Muestra de Cine Italiano de Barcelona** (hasta el 15 dic), con estrenos recientes en versión original subtitulada, y el **domingo 13** se despide el **Festival Reteena** (cine joven y charlas en el CCCB y la Filmoteca). Además, como Barcelona estrena calendario de **Capital Mundial de la Arquitectura 2026**, el fin de semana ofrece rutas guiadas y jornadas de puertas abiertas en edificios emblemáticos.\n\nPara cerrar cualquier tarde al aire libre sin gastar un euro, acércate al anochecer a la **Plaça de Sant Jaume** para ver la instalación artística *Postals de Nadal* y baja después hasta **Nadal al Port** en el Moll de la Fusta (árbol musical iluminado, barcos históricos y noria frente al mar). Plan redondo: **viernes 11**, Muestra de Cine Italiano + luces del Passeig de Gràcia; **sábado 12**, mañana en **Disseny Market** y **Santa Llúcia**, noche en el **Palau de la Música**; **domingo 13**, mañana en **Fàbrica Lehmann** + paseo en **Nadal al Port** y merienda en el Born."
+        "heading": "La Plaça de Nadal en Plaça Catalunya, Nadal al Port y la gran feria de Can Zam",
+        "venue": "Plaça de Catalunya, Moll de la Fusta (Port Vell) y Parc de Can Zam",
+        "location": "Metro Catalunya (L1/L3) · Drassanes (L3) · Can Zam (L9 Nord, Santa Coloma)",
+        "price": "Plaça Catalunya y paseo Nadal al Port: gratis · Atracciones y pistas de hielo de pago",
+        "lat": 41.387,
+        "lng": 2.17,
+        "image": "images/venues/bcn-finde18-placacatalunya.jpg",
+        "imageAlt": "Panorámica al anochecer del Festival de Nadal iluminado en Plaça de Catalunya en Barcelona",
+        "imageCredit": "Ajuntament de Barcelona / Barcelona Secreta · Festival de Nadal en Plaça de Catalunya",
+        "content": "El sábado 19 y domingo 20 arranca con fuerza el ambiente vacacional en **La Plaça de Nadal (Plaça de Catalunya)**, que ofrece una programación gratuita continua pensada por franjas horarias: talleres y juegos familiares por la mañana, espectáculos de circo contemporáneo y danza por la tarde, y música y artes de calle al caer la noche. Justo al lado, la **Fira de Consum Responsable** permite comprar regalos de comercio local y proyectos sociales sin gastar de más.\n\nCuando caiga el sol, baja caminando por La Rambla o Via Laietana hasta **Nadal al Port** en el Moll de la Fusta (abierto hasta medianoche): la gran noria iluminada sobre el Mediterráneo, el mercado navideño marítimo y los espectáculos de luz y música con estética modernista crean uno de los paseos más fotogénicos de diciembre. Y si vas con niños o adolescentes que buscan atracciones de feria a lo grande, a 20 minutos en **Metro L9 Nord** te espera la **Feria de Can Zam** (Santa Coloma de Gramenet) con más de 30 atracciones, su espectacular árbol-noria gigante y una pista de hielo natural de 500 m². Plan maestro para los tres días: **viernes 18**, compras en Santa Llúcia + concierto de Amaral (o paseo por Sagrada Família); **sábado 19**, mañana en Plaça de Nadal + tarde-noche en Nadal al Port; **domingo 20**, Fira de la Sagrada Família + feria de Can Zam o concierto de Amaia en el Sant Jordi."
       }
     ],
     "tips": [
-      "Enlaza el Disseny Market (Glòries) y el Mercat de Nadal de la Fàbrica Lehmann (Urgell) en la misma mañana usando directamente la línea L1 de Metro (solo 6 paradas).",
-      "El sábado 12 de diciembre la Fira de Santa Llúcia estará más animada de lo habitual por el Día de las Tradiciones: ve antes de las 12:30 h si vas con carrito de bebé.",
-      "Para el concierto «Así Canta Jerez en Navidad» en el Palau de la Música (sábado 12), llega 25 minutos antes para disfrutar del vestíbulo modernista sin colas.",
-      "Aprovecha el domingo 13 para visitar la Fira de Nadal de la Sagrada Família antes de las 12:00 h y combinarla con la programación familiar de Nadal al Port al atardecer.",
-      "En la Muestra de Cine Italiano y el Festival Reteena (último día el domingo 13), saca las entradas online con antelación porque las sesiones de tarde del sábado suelen llenarse."
+      "Si vas a alguno de los conciertos del Palau Sant Jordi (Amaral, Jay Wheeler o Amaia), sube desde Plaça d'Espanya en bus lanzadera o escaleras mecánicas y evita el coche privado.",
+      "La Fira de Santa Llúcia cierra el 23 de diciembre: este fin de semana es el último grande para visitarla; entra entre las 10:00 y las 12:00 h para pasear con calma.",
+      "En la Sagrada Família la iluminación especial de la fachada del Nacimiento se disfruta gratis desde la Plaça de Gaudí (junto al estanque), con el mejor reflejo en el agua.",
+      "Para merendar cerca de Santa Llúcia sin colas eternas, prueba las granjas de la calle Petritxol antes de las 17:00 h o cruza hacia el Born.",
+      "Si vas a patinar a Nadal al Port o a la Feria de Can Zam, lleva guantes propios y reserva online el turno de tarde para no esperar."
     ],
     "faq": [
       {
-        "q": "¿Qué días se celebra el Disseny Market Barcelona 2026?",
-        "a": "La 14ª edición del Disseny Market Barcelona tiene lugar exclusivamente del viernes 11 al domingo 13 de diciembre en el Disseny Hub Barcelona (Plaça de les Glòries)."
+        "q": "¿Qué conciertos importantes hay en el Palau Sant Jordi del 18 al 20 de diciembre de 2026?",
+        "a": "El Palau Sant Jordi acoge a Amaral el viernes 18 (Dolce Vita Tour), Jay Wheeler el sábado 19 y el gran concierto de cierre de gira de Amaia el domingo 20 de diciembre."
       },
       {
-        "q": "¿Cuándo abre el Mercat de Nadal de la Fàbrica Lehmann?",
-        "a": "Abre únicamente el sábado 12 y el domingo 13 de diciembre en la calle Consell de Cent, 159 (Eixample), con acceso gratuito y puestos de creadores y artesanos locales."
+        "q": "¿Hasta cuándo está abierta la Fira de Santa Llúcia en Barcelona?",
+        "a": "La Fira de Santa Llúcia abre todos los días de 10:00 a 21:00 h hasta el 23 de diciembre, por lo que el fin de semana del 18 al 20 es el último antes de su clausura."
       },
       {
-        "q": "¿Qué pasa el sábado 12 de diciembre en la Fira de Santa Llúcia?",
-        "a": "Se celebra el Día de las Tradiciones y Costumbres Navideñas, con pasacalles, actuaciones folclóricas gratuitas y animación especial frente a la Catedral de Barcelona."
+        "q": "¿Qué planes gratis hay este fin de semana en Barcelona?",
+        "a": "La programación de circo, teatro y música de La Plaça de Nadal en Plaça de Catalunya, pasear por la Fira de Santa Llúcia y la de Sagrada Família, la iluminación de la fachada del Nacimiento y el ambiente nocturno de Nadal al Port."
       },
       {
-        "q": "¿Qué planes gratis destacan en Barcelona del 11 al 13 de diciembre?",
-        "a": "El Día de las Tradiciones en la Fira de Santa Llúcia, el Mercat de Nadal de la Fàbrica Lehmann, el paseo por Nadal al Port, las instalaciones de Plaça Sant Jaume y la ruta de pesebres del Gòtic."
+        "q": "¿Cómo llegar a la Feria de Can Zam desde el centro de Barcelona?",
+        "a": "Se llega cómodamente en unos 20–25 minutos en transporte público tomando la línea L9 Nord de Metro hasta la estación Can Zam (Santa Coloma de Gramenet)."
       }
     ],
-    "cta": "Guarda esta guía del 11 al 13 de diciembre y aprovecha los mercados de diseño y tradiciones que solo suceden este fin de semana en Barcelona."
+    "cta": {
+      "partner": "Nadal Barcelona",
+      "badge": "Programa oficial",
+      "title": "Consultar la agenda oficial de Navidad en Barcelona 2026",
+      "description": "Horarios actualizados de La Plaça de Nadal, Nadal al Port, ferias y actividades gratuitas en los barrios.",
+      "url": "https://www.barcelona.cat/nadal/es"
+    }
   },
   {
     "id": "vlc-finde-actual",
     "city": "Valencia",
     "category": "Este Fin de Semana",
-    "weekendDates": "11 al 13 de diciembre",
+    "weekendDates": "18 al 20 de diciembre",
     "slug": "planes-este-fin-de-semana-valencia-que-hacer-hoy",
-    "title": "Planes en Valencia del 11 al 13 de diciembre: Mercado de la Ciudad de las Artes, Mercat del Grau y Barco de Navidad",
-    "metaTitle": "Planes en Valencia del 11 al 13 de diciembre 2026: Mercado CAC, Mercat del Grau y Conciertos | Qué Plan Hoy",
-    "metaDescription": "Qué hacer en Valencia del 11 al 13 de diciembre 2026: estreno del Mercado de Navidad en la Ciudad de las Artes (sábado 12), III Mercado Castellar-L'Oliveral, concierto gratis en el Mercat del Grau y Barco de la Navidad.",
-    "keyword": "planes en valencia este fin de semana 11 al 13 de diciembre 2026",
-    "publishedAt": "2026-12-10",
+    "title": "Qué hacer este fin de semana en Valencia (18 al 20 de diciembre)",
+    "metaTitle": "Planes este fin de semana en Valencia (18 al 20 dic 2026)",
+    "metaDescription": "Planes del 18 al 20 de diciembre en Valencia: estreno de HoHoHo! Tapinería, Valencia Christmas Market con nieve, Plaza de la Reina y Circo Wonderland.",
+    "keyword": "planes este fin de semana valencia 18 19 20 diciembre 2026",
+    "publishedAt": "2026-12-15",
     "readTime": "7 min de lectura",
-    "priceRange": "Gratis – 15 €",
+    "priceRange": "Mercados gratis + circos y pista desde 8 €",
     "neighborhoods": [
+      "Ciutat Vella (Tapinería y Reina)",
+      "Benimaclet / Primado Reig",
+      "Plaza del Ayuntamiento",
       "Ciudad de las Artes y las Ciencias",
-      "El Grau y La Marina",
-      "Ciutat Vella y Ensanche",
-      "Castellar-L'Oliveral"
+      "Bioparc y La Marina"
     ],
-    "excerpt": "Del 11 al 13 de diciembre Valencia estrena el gran Mercado de Navidad de la Ciudad de las Artes (sábado 12), celebra el III Mercado de Castellar-L'Oliveral, música clásica gratis en el Mercat del Grau y salidas en El Barco de la Navidad.",
-    "image": "images/venues/vlc-puente-dic-hero.jpg",
-    "imageAlt": "Árbol gigante de estrellas y fachada iluminada del Ayuntamiento de Valencia en diciembre",
-    "imageCredit": "Wikimedia Commons (CC BY-SA 2.0) · Plaza del Ayuntamiento, Valencia",
-    "intro": "Valencia estrena de lleno su ambiente más navideño el fin de semana del **11 al 13 de diciembre de 2026** con varias aperturas y citas concretas de estos tres días: el **sábado 12** abre sus puertas el gran **Mercado de Navidad de la Ciudad de las Artes y las Ciencias**, del **11 al 13** se celebra el **III Mercado de Navidad de Castellar-L'Oliveral** con chocolatada popular, el **Mercat del Grau** acoge un concierto matinal gratuito de cuarteto de cuerda y **La Marina** suma salidas en **El Barco de la Navidad**. Aquí tienes horarios, cómo moverte y la mejor hoja de ruta.",
+    "excerpt": "Del 18 al 20 de diciembre Valencia estrena HoHoHo! en Mercado de Tapinería, celebra el 25º aniversario de la Feria de Artesanía de la Reina, despliega nieve y pista de hielo en Valencia Christmas Market y enciende las carpas del Circo Wonderland y Gran Circo WOW.",
+    "image": "images/venues/vlc-finde18-hero.jpg",
+    "imageAlt": "Gran estrella fugaz navideña iluminada en dorado frente a las Torres de Serranos de noche en Valencia",
+    "imageCredit": "Viajando por el Mundo Mundial · Iluminación navideña en las Torres de Serranos, Valencia",
+    "intro": "Valencia vive del **viernes 18 al domingo 20 de diciembre de 2026** el gran estallido navideño previo a las vacaciones escolares, con estrenos muy esperados y todos sus grandes mercados abiertos a la vez. El viernes 18 inaugura **HoHoHo! en el Mercado de Tapinería** para quienes buscan regalos de diseño independiente en pleno casco antiguo, la **Feria de Artesanía de la Plaza de la Reina** celebra su **25 aniversario** junto a la Catedral, el **Valencia Christmas Market** (Av. Primado Reig) ofrece nieve artificial, pista de hielo de 400 m² y *food trucks*, y las grandes carpas del **Circo Wonderland** y **Gran Circo WOW** despliegan sus funciones de fin de semana. Aquí tienes horarios, cómo llegar en EMT o Metrovalencia y dónde parar a comer bien.",
     "sections": [
       {
-        "heading": "Sábado 12 dic: estreno del Mercado de Navidad en la Ciudad de las Artes y Castellar-L'Oliveral",
-        "venue": "Paseo de los Arbotantes (Ciudad de las Artes) y Castellar-L'Oliveral",
-        "location": "Av. del Professor López Piñero, 7 (Tranvía L10 / EMT 35, 95) · Castellar-L'Oliveral",
-        "price": "Entrada libre y gratuita en ambos mercados",
-        "lat": 39.4549,
-        "lng": -0.3504,
-        "image": "images/venues/vlc-puente-dic-ocean.jpg",
-        "imageAlt": "Ciudad de las Artes y las Ciencias de Valencia, sede del gran Mercado de Navidad desde el 12 de diciembre",
-        "imageCredit": "Wikimedia Commons (CC BY-SA 4.0) · Ciudad de las Artes y las Ciencias, Valencia",
-        "content": "La gran apertura del fin de semana llega el **sábado 12 de diciembre**: el **Paseo de los Arbotantes** (junto a L'Umbracle, en la **Ciudad de las Artes y las Ciencias**) inaugura su esperado **Mercado de Navidad** en horario continuo de **11:00 a 23:00 h** y acceso gratuito. Reúne decenas de puestos de artesanía, talleres infantiles creativos, demostraciones de oficios tradicionales, la **Caseta de Papá Noel**, música y una cuidada zona de *food trucks* junto a las láminas de agua. Si quieres conocer todos los horarios de talleres y atracciones, tienes también nuestra guía completa de [Navidad en la Ciudad de las Artes y Feria de Atracciones](/valencia/navidad-ciudad-artes-ciencias-feria-atracciones-valencia-2026-horarios/).\n\nEn clave mucho más local y de barrio, únicamente **del viernes 11 al domingo 13 de diciembre** se celebra el **III Mercado de Navidad de Castellar-L'Oliveral**, una feria de comercio de proximidad con entrada libre que suma actuaciones musicales en directo, juegos familiares y una clásica **chocolatada popular**. Es una excusa estupenda para combinar una mañana soleada con un arroz cerca de la huerta sur o L'Albufera."
+        "heading": "Viernes 18 dic: estreno de HoHoHo! en Mercado de Tapinería y 25º aniversario en la Reina",
+        "venue": "Mercado de Tapinería y Feria de Artesanía de la Plaza de la Reina",
+        "location": "C/ de la Tapineria, 15 · Plaza de la Reina (Metro Xàtiva L3/L5/L9 o Colón)",
+        "price": "Entrada 100 % gratuita a ambos mercados",
+        "lat": 39.4748,
+        "lng": -0.3765,
+        "image": "images/venues/vlc-finde18-tapineria.jpg",
+        "imageAlt": "Patio iluminado con guirnaldas y tiendas efímeras del Mercado de Tapinería en Ciutat Vella, Valencia",
+        "imageCredit": "Mercado de Tapinería · Ciutat Vella, Valencia",
+        "content": "El plan con más personalidad de este fin de semana arranca justo el **viernes 18 de diciembre** en el corazón de Ciutat Vella: vuelve **HoHoHo! al Mercado de Tapinería**, el mercado efímero más alternativo y divertido de Valencia. Sus patios peatonales y locales *pop-up* reúnen marcas locales de moda, ilustración, cerámica, velas artesanales, joyería y objetos de diseño pensados para huir del regalo típico de centro comercial. Además, sus terrazas interiores son perfectas para hacer un vermut o tomar una tapa al sol del mediodía valenciano antes de seguir caminando.\n\nA menos de tres minutos a pie, la **Feria de Artesanía de Navidad de la Plaza de la Reina** celebra este año su **25 aniversario** frente a la Catedral y el Miguelete. Sus casetas agrupan a maestros artesanos acreditados de toda la Comunitat Valenciana (cuero, vidrio soplado, esmalte, madera y belenes hechos a mano). Aprovecha para cruzar después hasta el **Salón de Cristal del Ayuntamiento** (a 5 minutos bajando por San Vicente) para visitar gratis el Belén Municipal y terminar merendando unos buñuelos con chocolate caliente en la histórica **Horchatería Santa Catalina** o en los alrededores de la Plaza Redonda."
       },
       {
-        "heading": "Concierto gratuito en el Mercat del Grau, Candlelight y tardeo en el Mercado de Colón",
-        "venue": "Mercat del Grau, Mercado de Colón y salas de conciertos de Valencia",
-        "location": "Plaça del Mercat Nou (El Grau) · Carrer de Jorge Juan, 19 (Metro Colón)",
-        "price": "Concierto en Mercat del Grau gratis (11:00–12:30 h) · Candlelight según entrada",
-        "lat": 39.4688,
-        "lng": -0.3685,
-        "image": "images/venues/vlc-finde27-colon-sec2.jpg",
-        "imageAlt": "Interior iluminado y decorado por Navidad del Mercado de Colón en Valencia",
-        "imageCredit": "Wikimedia Commons (CC BY-SA 4.0) · Mercado de Colón, Valencia",
-        "content": "Si te apetece un plan matinal diferente y con encanto de barrio marítimo, el patio interior del histórico **Mercat del Grau** acoge una sesión musical gratuita (de **11:00 a 12:30 h**) a cargo del **Cuarteto de Cuerda Valencia**, perfecta para escuchar música clásica en vivo mientras compras producto fresco o te tomas un almuerzo valenciano clásico (*esmorzaret*) en los bares de El Cabanyal y El Grau.\n\nPara la tarde, la agenda musical de Valencia incluye pases especiales de **conciertos a la luz de las velas (Candlelight)** dedicados a villancicos y bandas sonoras navideñas en espacios singulares del centro, además de talleres creativos de cerámica con vino o vermut en **Ruzafa** y **Extramurs**. Y si simplemente buscas un refugio bonito con ambiente navideño, el **Mercado de Colón** es parada obligatoria para tomar horchata con fartons o chocolate caliente bajo su nave modernista iluminada."
+        "heading": "Valencia Christmas Market (Primado Reig) y el Mercado de L'Umbracle",
+        "venue": "Teatro La PlaZeta (Av. Primado Reig, 8) y Ciudad de las Artes y las Ciencias",
+        "location": "Metro Benimaclet (L3/L9) / Tranvía L4 · CAC: Metro Ciutat Arts i Ciències (L10)",
+        "price": "Acceso libre al mercado · Pista Ice Wonderland y atracciones con entrada",
+        "lat": 39.4847,
+        "lng": -0.3694,
+        "image": "images/venues/vlc-finde18-christmasmarket.jpg",
+        "imageAlt": "Casetas navideñas de madera iluminadas y árbol de Navidad en un mercadillo navideño de Valencia",
+        "imageCredit": "El Confidencial · Mercados navideños en Valencia",
+        "content": "Si buscas un plan con ambiente de película navideña para pasar la tarde del sábado con amigos o niños, el **Valencia Christmas Market** (en el recinto del Teatro La PlaZeta, Av. Primado Reig) funciona a pleno rendimiento todo el fin de semana con su reclamo más fotogénico: nevadas artificiales programadas, la pista de hielo ***Ice Wonderland* de 400 m²**, el tren *Polar Express*, el hinchable gigante *Jumping Kingdom* y la zona gastronómica *Santa's Foodtrucks*. Al estar conectado directamente por el **tranvía L4** y a pocos minutos del **Metro Benimaclet**, te ahorras los atascos del centro.\n\nEn el otro extremo del jardín del Turia, el **Mercado de Navidad de la Ciudad de las Artes y las Ciencias** (Paseo de L'Umbracle, abierto de **11:00 a 23:00 h**) vive un fin de semana muy animado tras anunciar el **viernes 18** el fallo de su tradicional concurso de dibujo navideño. Aquí puedes enlazar el paseo entre casetas de artesanía y puestos de comida callejera con talleres infantiles gratuitos y una visita al atardecer junto a los estanques iluminados del Hemisfèric y el Museu de les Ciències. Si quieres cenar por la zona sin precios turísticos, el barrio de **Monteolivete** y el extremo sur de **Ruzafa** quedan a diez minutos a pie."
       },
       {
-        "heading": "El Barco de la Navidad en La Marina, Plaza del Ayuntamiento e itinerario del finde",
-        "venue": "La Marina de Valencia, Plaza del Ayuntamiento y Valencia Christmas Market (La PlaZeta)",
-        "location": "La Marina (Tranvía L8) · Plaça de l'Ajuntament (Metro Xàtiva) · Primado Reig",
-        "price": "Paseo de luces, Plaza de la Reina y Belén gratis · Barco de la Navidad y pista según ticket",
-        "lat": 39.4622,
-        "lng": -0.3248,
-        "image": "images/venues/vlc-puente-dic-playa.jpg",
-        "imageAlt": "Frente marítimo y entorno de La Marina de Valencia durante el fin de semana de diciembre",
-        "imageCredit": "Wikimedia Commons (CC BY-SA 4.0) · La Marina de Valencia",
-        "content": "Justo al lado del Mercat del Grau, **La Marina de Valencia** propone uno de los planes familiares más originales del fin de semana del **12 y 13 de diciembre**: las salidas tematizadas de **El Barco de la Navidad**, una travesía corta y decorada para la ocasión con vistas al skyline marítimo que encanta a los niños (conviene reservar plaza online antes de acercarse al pantalán). Muy cerca sigue también abierta la **Feria de Atracciones de Navidad**.\n\nEn el centro, completa el fin de semana enlazando la pista de hielo y el **Belén del Salón de Cristal** de la **Plaza del Ayuntamiento** con la **Feria de Artesanía de la Plaza de la Reina** y el **Valencia Christmas Market** junto al Teatro La PlaZeta. Plan exprés para los tres días: **viernes 11 tarde**, luces de Plaza del Ayuntamiento y tardeo en **Mercado de Colón**; **sábado 12**, estreno del **Mercado de Navidad en la Ciudad de las Artes** + concierto **Candlelight** al anochecer; **domingo 13**, mañana marítima entre el **Mercat del Grau** y **El Barco de la Navidad** + comida en El Cabanyal y paseo por nuestra [ruta de belenes gratis en Valencia 2026](/valencia/ruta-de-belenes-gratis-valencia-2026-ayuntamiento-nuevo-centro-horarios/)."
+        "heading": "Circo Wonderland, Gran Circo WOW y talleres creativos en Ruzafa",
+        "venue": "Circo Wonderland (frente a Bioparc), Gran Circo WOW (La Marina) y Plaza del Ayuntamiento",
+        "location": "Metro Nou d'Octubre (L3/L5/L9) · La Marina: Tranvía L6/L8 · Centro: Metro Xàtiva",
+        "price": "Entradas circo desde ~12–15 € · Pista de hielo Ayuntamiento ~6–9 € (llevar guantes)",
+        "lat": 39.4781,
+        "lng": -0.4084,
+        "image": "images/venues/vlc-finde18-circo.jpg",
+        "imageAlt": "Carpa de circo navideño en rojo y blanco iluminada con guirnaldas de luces por la noche en Valencia",
+        "imageCredit": "Valencia Extra · Temporada de circos de Navidad en Valencia",
+        "content": "Diciembre en Valencia no se entiende sin sus carpas de circo, y el fin de semana del 18 al 20 ofrece dos estilos complementarios para elegir. Frente al Bioparc (Parque de Cabecera, Metro Nou d'Octubre) vuelve el clásico **Circo Wonderland**, garantía de magia tradicional, payasos, trapecistas y nostalgia familiar; mientras que en **La Marina de València** el **Gran Circo WOW** apuesta por una puesta en escena contemporánea de acrobacias, luz y música frente al mar. Conviene reservar las funciones del sábado tarde y domingo mediodía con antelación, porque al coincidir con el inicio de las vacaciones escolares se agotan rápido.\n\nSi tu plan es en pareja o con amigos y prefieres una actividad distinta, durante todo el fin de semana los estudios de **Ruzafa** y **Extramurs** multiplican sus talleres creativos (cerámica y vino, creación de velas navideñas o pasta fresca artesanal). Como itinerario completo para el fin de semana: **viernes 18 tarde**, estreno de **HoHoHo! en Tapinería**, Feria de la Plaza de la Reina y paseo de luces hasta las Torres de Serranos; **sábado 19**, mañana en la Plaza del Ayuntamiento (pista de hielo y carrusel antes de las 13:00 h) y tarde en **Valencia Christmas Market** o **L'Umbracle**; **domingo 20**, sesión de **Circo Wonderland** o **Gran Circo WOW** seguida de un buen arroz en El Cabanyal o junto al Turia."
       }
     ],
     "tips": [
-      "Al estreno del Mercado de Navidad de la Ciudad de las Artes (sábado 12 dic) llega en tranvía L10 (Ciutat Arts i Ciències - Justícia) o EMT 35/95 para evitar colas en los parkings.",
-      "Combina la mañana en el Mercat del Grau (música de cuerda gratis) con un paseo por La Marina y El Barco de la Navidad: están a menos de 10 minutos a pie.",
-      "El III Mercado de Navidad de Castellar-L'Oliveral solo dura del 11 al 13 de diciembre: acércate por la mañana si quieres disfrutar de la música y la chocolatada popular sin prisas.",
-      "Para los conciertos a la luz de las velas (Candlelight) y los talleres de cerámica con vino en Ruzafa, reserva con 48 h de antelación porque los pases de sábado vuelan.",
-      "Aprovecha las horas centrales soleadas (12:00–15:30 h) para pasear por La Marina o el Jardín del Turia y deja el Mercado de Colón y las luces del Ayuntamiento para partir de las 18:00 h."
+      "HoHoHo! en Mercado de Tapinería arranca el viernes 18 de diciembre: ve a primera hora de la tarde o el sábado por la mañana para ver todas las piezas únicas de diseño antes de que se agoten.",
+      "Si vas a patinar en la Plaza del Ayuntamiento o en Ice Wonderland (Primado Reig), lleva guantes propios: son obligatorios sobre el hielo.",
+      "Para moverte entre Ciutat Vella y la Ciudad de las Artes sin coche, usa la línea L10 de Metrovalencia desde Alacant (junto a Xàtiva) o las líneas 19 y 95 de la EMT.",
+      "En la Plaza de la Reina y la Plaza del Ayuntamiento el pico de gente llega el sábado entre las 18:00 y las 20:30 h; visita el Belén del Salón de Cristal por la mañana.",
+      "Reserva con 24–48 horas de margen tanto los pases de fin de semana del Circo Wonderland / WOW como mesa para comer en Ruzafa o El Cabanyal."
     ],
     "faq": [
       {
-        "q": "¿Cuándo abre el Mercado de Navidad de la Ciudad de las Artes y las Ciencias en 2026?",
-        "a": "Se inaugura precisamente este sábado 12 de diciembre (y permanece abierto hasta el 6 de enero, de 11:00 a 23:00 h) en el Paseo de los Arbotantes junto a L'Umbracle, con entrada gratuita."
+        "q": "¿Cuándo abre HoHoHo! Mercado de Tapinería en diciembre 2026?",
+        "a": "La edición navideña HoHoHo! de Mercado de Tapinería (Ciutat Vella) inaugura justo este viernes 18 de diciembre, con entrada gratuita y puestos de diseño independiente y regalos originales."
       },
       {
-        "q": "¿Qué horario tiene la música en directo gratis en el Mercat del Grau?",
-        "a": "El ciclo de actuaciones del Cuarteto de Cuerda Valencia se celebra en horario matinal (11:00 a 12:30 h) en el patio interior del Mercat del Grau, con acceso libre."
+        "q": "¿Qué tiene de especial el Valencia Christmas Market de Primado Reig?",
+        "a": "Ambientado como un poblado navideño con nevadas artificiales, reúne la pista de hielo Ice Wonderland de 400 m², el tren Polar Express, hinchables infantiles y zona de Santa's Foodtrucks."
       },
       {
-        "q": "¿Qué días se celebra el III Mercado de Navidad de Castellar-L'Oliveral?",
-        "a": "Únicamente durante este fin de semana, del viernes 11 al domingo 13 de diciembre, con puestos de comercio local, actividades familiares, música y chocolatada popular gratuita."
+        "q": "¿Qué horario tiene el Mercado de Navidad de la Ciudad de las Artes y las Ciencias?",
+        "a": "El mercado del Paseo de L'Umbracle abre todos los días de 11:00 a 23:00 h con acceso libre, casetas de regalos, food trucks y talleres infantiles."
       },
       {
-        "q": "¿Qué planes originales con niños hay en Valencia del 11 al 13 de diciembre?",
-        "a": "El estreno del Mercado de Navidad y la Caseta de Papá Noel en la Ciudad de las Artes, las salidas en El Barco de la Navidad en La Marina, la pista de hielo de la Plaza del Ayuntamiento y el Valencia Christmas Market en La PlaZeta."
+        "q": "¿Qué circos de Navidad están abiertos en Valencia del 18 al 20 de diciembre?",
+        "a": "Puedes elegir entre el clásico Circo Wonderland (frente a Bioparc, junto al Parque de Cabecera) y el Gran Circo WOW de formato contemporáneo en La Marina de València."
       }
     ],
-    "cta": "Elige tu ruta del 11 al 13 de diciembre en Valencia y estrena la temporada navideña entre el mar, el centro y la Ciudad de las Artes."
+    "cta": {
+      "partner": "Visit València",
+      "badge": "Guía oficial",
+      "title": "Consultar la agenda oficial de Navidad en Valencia 2026",
+      "description": "Horarios de mercados navideños, iluminación, pista de hielo de la Plaza del Ayuntamiento y programación cultural.",
+      "url": "https://www.visitvalencia.com/"
+    }
   },
   {
     "id": "sev-finde-actual",
     "city": "Sevilla",
     "category": "Este Fin de Semana",
-    "weekendDates": "11 al 13 de diciembre",
+    "weekendDates": "18 al 20 de diciembre",
     "slug": "planes-este-fin-de-semana-sevilla-que-hacer-hoy",
-    "title": "Planes en Sevilla del 11 al 13 de diciembre: maratón de Zambombas, Farrucos en Cartuja y luces",
-    "metaTitle": "Planes en Sevilla del 11 al 13 de diciembre 2026: Zambombas, Conciertos y Navidad | Qué Plan Hoy",
-    "metaDescription": "Qué hacer en Sevilla del 11 al 13 de diciembre 2026: zambombas en Omnium Sanctorum, Los Gitanos y Pastora de Triana, Espacio Turina, Jerez Flamenca en FIBES y Farrucos en Cartuja Center.",
-    "keyword": "planes en sevilla este fin de semana 11 al 13 de diciembre 2026",
-    "publishedAt": "2026-12-10",
+    "title": "Qué hacer este fin de semana en Sevilla (18 al 20 de diciembre)",
+    "metaTitle": "Planes este fin de semana en Sevilla (18 al 20 dic 2026)",
+    "metaDescription": "Lo mejor del 18 al 20 de diciembre en Sevilla: último finde de Sabores de Navidad en la Diputación, Recoveco Market, Raya Real y Gala en el Maestranza.",
+    "keyword": "planes este fin de semana sevilla 18 19 20 diciembre 2026",
+    "publishedAt": "2026-12-15",
     "readTime": "7 min de lectura",
-    "priceRange": "Gratis – 25 €",
+    "priceRange": "Ferias y mercados gratis + conciertos desde 20 €",
     "neighborhoods": [
-      "Casco Antiguo y Feria",
-      "Triana (Plazuela de Santa Ana)",
-      "Isla de la Cartuja y FIBES",
-      "Plaza de San Francisco y Prado"
+      "Centro y Avenida de la Constitución",
+      "San Bernardo / Menéndez Pelayo",
+      "San Julián y Feria",
+      "Plaza Nueva",
+      "Arenal y Cartuja"
     ],
-    "excerpt": "Del 11 al 13 de diciembre Sevilla se llena de compás navideño: zambombas gratuitas en Omnium Sanctorum (viernes 11), Los Gitanos y Pastora de Triana (sábado 12), Jerez Flamenca en FIBES y Farrucos y Fernández en Cartuja Center.",
-    "image": "images/venues/sev-puente-dic-hero.jpg",
-    "imageAlt": "Arcos navideños iluminados en azul y dorado a lo largo de la Avenida de la Constitución de Sevilla",
-    "imageCredit": "Wikimedia Commons (CC BY-SA 4.0) · Avenida de la Constitución, Sevilla",
-    "intro": "Si hay un fin de semana en el que Sevilla suena a Navidad auténtica, es este del **11 al 13 de diciembre de 2026**. La agenda reúne un auténtico **maratón de zambombas flamencas gratuitas** en patios y plazas —desde **Omnium Sanctorum** el viernes 11 hasta la **Hermandad de los Gitanos** y la **Plazuela de Santa Ana en Triana** el sábado 12—, además de grandes citas escénicas en **Espacio Turina**, **FIBES** y **Cartuja Center CITE**. Aquí tienes horarios, ubicaciones y cómo cuadrar los tres días sin perderte nada.",
+    "excerpt": "Del 18 al 20 de diciembre Sevilla despide la feria gratuita 'Sabores de Navidad' en el Patio de la Diputación, estrena edición invernal de Recoveco Market en San Julián y vibra con Raya Real y el Teatro de la Maestranza.",
+    "image": "images/venues/sev-finde18-hero.jpg",
+    "imageAlt": "Luces doradas de Navidad y grandes esferas luminosas sobre la Avenida de la Constitución en Sevilla por la noche",
+    "imageCredit": "Ayuntamiento de Sevilla · Iluminación de Navidad en la Avenida de la Constitución",
+    "intro": "Sevilla entra en la recta final hacia Nochebuena del **18 al 20 de diciembre de 2026** con planes que combinan gastronomía de la provincia, mercadillos con encanto, villancicos flamencos y grandes conciertos. Este sábado 19 y domingo 20 son los **dos últimos días** de la exitosa feria gratuita ***Sabores de Navidad* en el Patio de la Diputación**, el barrio de San Julián acoge la edición invernal de **Recoveco Market**, y los escenarios de la ciudad reciben a **Raya Real** (viernes 18 en Cartuja Center) y al espectáculo ***Así canta nuestra tierra en Navidad*** (sábado 19 en el Teatro de la Maestranza). Aquí tienes todos los horarios, cómo moverte sin coche y las mejores paradas para tapear entre plan y plan.",
     "sections": [
       {
-        "heading": "Viernes 11 y sábado 12 dic: ruta de Zambombas Flamencas gratis en el centro y Triana",
-        "venue": "Parroquia de Omnium Sanctorum, Colegio Santa Isabel (Los Gitanos) y Plazuela de Santa Ana",
-        "location": "Calle Feria · Casco Antiguo · Triana (C/ Pureza / Santa Ana)",
-        "price": "Entrada libre y gratuita (ambigú y barras solidarias a precios populares)",
-        "lat": 37.3976,
-        "lng": -5.9912,
-        "image": "images/venues/sev-puente-dic-sierpes.jpg",
-        "imageAlt": "Ambiente monumental del centro histórico de Sevilla durante el fin de semana de zambombas navideñas",
-        "imageCredit": "Wikimedia Commons (CC BY-SA 4.0) · Centro histórico de Sevilla",
-        "content": "El pistoletazo de salida al compás llega el **viernes 11 de diciembre a las 21:00 h** con la zambomba del grupo **Las Molina** en la histórica **Parroquia de Omnium Sanctorum** (en plena calle Feria), dentro del ciclo municipal de Navidad. Conviene acercarse 20 minutos antes y aprovechar después las tabernas y bares de tapas de la zona de **Feria** y la **Alameda de Hércules**.\n\nEl plato fuerte llega el **sábado 12 de diciembre desde las 13:00 h**, con tres citas gratuitas irrepetibles: la **I Zambomba Navideña de la Hermandad de los Gitanos** en el Patio del **Colegio Santa Isabel** (de 13:00 a 23:00 h, con entrada libre, ambigú a precios populares, buñuelos y chocolate caliente), la **Zambomba de la Archicofradía de la Misión** en su Casa Hermandad (calle Teba, 1) y, cruzando el río, el **XIV Festival Navideño Pastora de Triana** en la emblemática **Plazuela de Santa Ana** a partir del mediodía. Además, la Plaza de San Gabriel suma coros y zambombas de barrio (*Nacerá en San Leandro*) durante la jornada."
+        "heading": "Sábado 19 y domingo 20: último fin de semana de 'Sabores de Navidad' en la Diputación",
+        "venue": "Patio de la Diputación de Sevilla (Av. Menéndez Pelayo, 32)",
+        "location": "Junto a los Jardines de Murillo · Metro Prado de San Sebastián (L1) o Tranvía T1",
+        "price": "Entrada 100 % gratuita (sábado 11:00–20:00 h · domingo 11:00–18:00 h)",
+        "lat": 37.3849,
+        "lng": -5.9862,
+        "image": "images/venues/sev-finde18-diputacion.jpg",
+        "imageAlt": "Bandejas de mantecados artesanales, trufas y dulces típicos de la provincia en Sabores de Navidad de Sevilla",
+        "imageCredit": "Sevilla Secreta · Feria Sabores de Navidad en la Diputación de Sevilla",
+        "content": "Si todavía no has llenado la despensa navideña con producto bueno de verdad, marca en rojo el **sábado 19 y domingo 20 de diciembre**: es el **segundo y último fin de semana** de la **XVIII Feria de Productos Locales *Sabores de Navidad*** en el Patio de la Diputación de Sevilla. Con entrada totalmente gratuita, cerca de cuarenta productores artesanos de los pueblos sevillanos acercan al centro mantecados y polvorones recién horneados de Estepa, quesos curados de la Sierra Norte, aceites de oliva virgen extra de nueva cosecha, chacinas ibéricas, mieles y vinos de la tierra.\n\nLo mejor del recinto es que permite probar y comprar directamente al productor sin intermediarios, en un patio abierto y muy agradable donde suele haber ambiente familiar y degustaciones. El consejo local es acercarte el **sábado entre las 11:00 y las 12:30 h** para comprar con calma antes de la hora punta del mediodía; al salir, estás a dos pasos de los **Jardines de Murillo** y del barrio de **Santa Cruz** o de **San Bernardo**, donde puedes seguir con un aperitivo de cañas y tapas clásicas antes de la tarde."
       },
       {
-        "heading": "Conciertos del 11 al 13 dic: Espacio Turina, Jerez Flamenca (FIBES) y Farrucos en Cartuja",
-        "venue": "Espacio Turina, Palacio de Congresos FIBES y Cartuja Center CITE",
-        "location": "C/ Laraña, 4 (Centro) · Sevilla Este (Cercanías C4) · Isla de la Cartuja",
-        "price": "Según localidad (conviene compra anticipada online)",
-        "lat": 37.3924,
-        "lng": -5.9936,
-        "image": "images/venues/sev-puente-dic-torre.jpg",
-        "imageAlt": "Guadalquivir y atardecer de Sevilla camino de Triana y la Isla de la Cartuja",
-        "imageCredit": "Wikimedia Commons (CC BY-SA 4.0) · Sevilla",
-        "content": "Quien prefiera disfrutar de la música sentado en auditorio tiene un cartel de lujo repartido por los tres días. El **viernes 11 de diciembre a las 20:00 h**, el **Espacio Turina** (calle Laraña, a dos pasos de Las Setas) ofrece una propuesta exquisita de música antigua con ***Napoli Inedita*** a cargo de Tiento Nuovo, un refugio perfecto de acústica impecable en pleno centro.\n\nEl **sábado 12 de diciembre**, el Palacio de Congresos **FIBES** acoge el espectáculo ***Jerez Flamenca Navidad***, reuniendo sobre las tablas la esencia de la Navidad jerezana en gran formato; y el **domingo 13 de diciembre**, el **Cartuja Center CITE** sube el telón para uno de los grandes reclamos flamencos de diciembre: el espectáculo navideño de la familia **Farrucos y Fernández**, pura fuerza escénica y tradición familiar para despedir el fin de semana."
-      },
-      {
-        "heading": "Mapping en Plaza de San Francisco, pistas de hielo, Acuario y hoja de ruta del finde",
-        "venue": "Plaza de San Francisco, Prado de San Sebastián, FIBES y Acuario / CaixaForum",
-        "location": "Centro Histórico · Metro Prado de San Sebastián (L1) · Muelle de las Delicias",
-        "price": "Mapping y belenes gratis · Sevilla Xmas Park, pista Prado y Acuario según entrada",
+        "heading": "Recoveco Market en San Julián, Feria de Artesanía de Plaza Nueva y Feria del Belén",
+        "venue": "Barrio de San Julián, Plaza Nueva y Av. de la Constitución",
+        "location": "San Julián (Bus TUSSAM C3/C4) · Plaza Nueva: Metro Puerta de Jerez / Tranvía T1",
+        "price": "Acceso libre y gratuito a todos los mercados",
         "lat": 37.3886,
         "lng": -5.9953,
-        "image": "images/venues/sev-finde27-luces-hero.jpg",
-        "imageAlt": "Espectáculo nocturno de luces y mapping navideño sobre el Ayuntamiento en Plaza de San Francisco",
-        "imageCredit": "Wikimedia Commons (CC BY-SA 4.0) · Plaza de San Francisco, Sevilla",
-        "content": "Para completar el fin de semana en familia —o alternar las zambombas con planes de tarde—, la **Plaza de San Francisco** ofrece cada tarde seis pases gratuitos de su **videomapping** sobre la fachada del Ayuntamiento (desde las **18:30 h**), justo al lado del Belén de Cajasol y la Feria del Belén. Si te apetece patinar, tienes dos opciones activas todo el fin de semana: la clásica pista del **Prado de San Sebastián** y el gran recinto **Sevilla Xmas Park (Xtmas Ice)** en FIBES.\n\nCon niños pequeños también funcionan de maravilla los talleres navideños de **CaixaForum Sevilla** (junto a Torre Sevilla) y la programación especial de villancicos marinos del **Acuario de Sevilla**. Hoja de ruta recomendada: **viernes 11**, música antigua en **Espacio Turina** (20:00 h) o zambomba de **Las Molina** en Omnium Sanctorum (21:00 h); **sábado 12**, mediodía de compás en **Plazuela de Santa Ana (Triana)** o **Los Gitanos**, paseo por las luces del centro y show en **FIBES**; **domingo 13**, mañana tranquila con nuestra [ruta de belenes gratis en Sevilla 2026](/sevilla/ruta-de-belenes-gratis-sevilla-2026-cajasol-arquillo-catedral-horarios/) y tarde flamenca con **Farrucos y Fernández** en Cartuja Center."
+        "image": "images/venues/sev-finde18-mercado.jpg",
+        "imageAlt": "Casetas iluminadas de la Feria de Artesanía Creativa de Sevilla en Plaza Nueva al anochecer bajo luces navideñas",
+        "imageCredit": "Andalunet · Feria de Artesanía Creativa en Plaza Nueva, Sevilla",
+        "content": "Justo los días **19 y 20 de diciembre**, el casco norte suma un plan alternativo con muchísimo tirón local: la edición invernal de **Recoveco Market** en el **barrio de San Julián**, un mercado efímero de diseño independiente, moda local, cerámica, ilustración y piezas vintage perfecto para encontrar regalos originales lejos de las cadenas de la calle Tetuán. Al estar pegado a la **calle Feria** y la **Alameda de Hércules**, puedes rematar la mañana con un café de especialidad o unas tapas en los bares del Mercado de Feria.\n\nPor la tarde, baja hacia el corazón monumental para enlazar dos imprescindibles gratuitos: la **Feria de Artesanía Creativa de Sevilla en Plaza Nueva** (con decenas de talleres locales de cuero, joyería, madera y textil) y la histórica **Feria del Belén** junto a la Catedral y el Archivo de Indias. A partir de las **18:30 h** se encienden las más de 300 calles iluminadas de la ciudad, con los grandes giraldillos y esferas doradas de la **Avenida de la Constitución** brillando al máximo; es el momento ideal para buscar algún coro de campanilleros espontáneo en la **Plaza del Salvador** o la **Plaza del Cabildo**."
+      },
+      {
+        "heading": "Conciertos de Raya Real, Teatro de la Maestranza y zambombas en Triana",
+        "venue": "Cartuja Center CITE, Teatro de la Maestranza y tablaos de Triana / Centro",
+        "location": "C/ Leonardo da Vinci, 7 (Cartuja) · Paseo de Cristóbal Colón, 22 (Arenal)",
+        "price": "Entradas conciertos desde ~22–30 € · Zambombas en tablaos desde ~18 €",
+        "lat": 37.3834,
+        "lng": -5.9985,
+        "image": "images/venues/sev-finde18-maestranza.jpg",
+        "imageAlt": "Interior iluminado y patio de butacas del Teatro de la Maestranza de Sevilla para un concierto de Navidad",
+        "imageCredit": "ABC de Sevilla · Teatro de la Maestranza",
+        "content": "La banda sonora de este fin de semana en Sevilla tiene sabor cien por cien andaluz. El **viernes 18 de diciembre**, el **Cartuja Center CITE** se llena de palmas y rumbas navideñas con el concierto de **Raya Real**, mientras los amantes de la música clásica tienen cita con el ciclo sinfónico de la **Real Orquesta Sinfónica de Sevilla (ROSS)** y las familias con la *Gala Mágica de Navidad*. El **sábado 19**, el protagonismo pasa al **Teatro de la Maestranza** (Paseo de Cristóbal Colón) con el esperado espectáculo ***Así canta nuestra tierra en Navidad***, una noche de villancicos tradicionales, emoción y puesta en escena impecable.\n\nY aunque las zambombas municipales de distrito ya concluyeron la semana pasada, el **domingo 20** (y durante todo el finde) la **Navidad flamenca** sigue muy viva en peñas, bares castizos de **Triana** y la **Alameda**, y tablaos del centro como *La Cantaora*, que programan pases especiales de villancicos por bulerías. Hoja de ruta redonda: **viernes 18**, paseo al encendido de las 18:30 h por Avenida de la Constitución + concierto de Raya Real o ROSS; **sábado 19**, mañana en *Sabores de Navidad* (Diputación) + tarde de compras en Plaza Nueva y noche en el Maestranza; **domingo 20**, mañana en Recoveco Market (San Julián) + tapeo en calle Feria y zambomba flamenca de tarde en Triana."
       }
     ],
     "tips": [
-      "En las zambombas del sábado 12 (Los Gitanos en Colegio Santa Isabel y Pastora de Triana en Santa Ana), llega entre las 13:00 y las 14:00 h para coger sitio cómodo y probar los buñuelos recién hechos.",
-      "Para la zambomba de Las Molina el viernes 11 (21:00 h) en Omnium Sanctorum, acércate a pie desde la Alameda de Hércules o en autobús urbano porque la calle Feria tiene tráfico muy restringido.",
-      "Si vas a los espectáculos de FIBES (sábado 12) o Cartuja Center (domingo 13), sal con 30 minutos de margen: el tráfico de acceso en fines de semana de diciembre se densifica rápido.",
-      "Combina las zambombas del mediodía con el primer pase del videomapping de Plaza de San Francisco (18:30 h) para aprovechar la luz y el clima suave de Sevilla.",
-      "Si viajas con niños, alterna el bullicio del centro con una mañana tranquila en el Acuario de Sevilla o en los talleres familiares de CaixaForum."
+      "Sabores de Navidad en el Patio de la Diputación termina definitivamente el domingo 20 a las 18:00 h: ve el sábado por la mañana para encontrar todo el surtido de mantecados y quesos.",
+      "No intentes entrar en coche al Casco Antiguo: el Plan Especial de Movilidad de Navidad restringe accesos y colapsa los parkings; usa Metro L1 (Prado o Puerta de Jerez) o TUSSAM.",
+      "El alumbrado navideño se enciende cada tarde a las 18:30 h: sitúate en Plaza Nueva o frente a la Catedral cinco minutos antes para disfrutar del momento.",
+      "Si vas a Recoveco Market en San Julián el sábado o domingo, combina la visita con un desayuno o aperitivo por la calle Feria y la Alameda de Hércules.",
+      "Para el espectáculo del sábado en el Teatro de la Maestranza o las zambombas en tablaos de Triana, reserva con antelación porque el aforo vuela el fin de semana previo a Nochebuena."
     ],
     "faq": [
       {
-        "q": "¿Qué zambombas flamencas gratis hay en Sevilla el 11 y 12 de diciembre de 2026?",
-        "a": "El viernes 11 a las 21:00 h actúa el grupo Las Molina en Omnium Sanctorum; el sábado 12 desde las 13:00 h destacan la I Zambomba de la Hermandad de los Gitanos (Colegio Santa Isabel), la de la Misión (C/ Teba, 1) y el XIV Festival Navideño Pastora de Triana en la Plazuela de Santa Ana."
+        "q": "¿Qué horario tiene la feria 'Sabores de Navidad' de la Diputación el 19 y 20 de diciembre?",
+        "a": "El segundo y último fin de semana de Sabores de Navidad abre el sábado 19 de 11:00 a 20:00 h y el domingo 20 de 11:00 a 18:00 h en el Patio de la Diputación (Av. Menéndez Pelayo, 32), con entrada gratuita."
       },
       {
-        "q": "¿Qué conciertos destacados hay en Sevilla del 11 al 13 de diciembre?",
-        "a": "Napoli Inedita en Espacio Turina (viernes 11, 20:00 h), Jerez Flamenca Navidad en FIBES (sábado 12) y el espectáculo flamenco de la familia Farrucos y Fernández en Cartuja Center CITE (domingo 13)."
+        "q": "¿Dónde y cuándo se celebra Recoveco Market en Sevilla?",
+        "a": "La edición invernal de Recoveco Market tiene lugar este sábado 19 y domingo 20 de diciembre en el barrio de San Julián, con acceso libre y puestos de artesanía, moda y diseño local."
       },
       {
-        "q": "¿Cuánto cuesta entrar a las zambombas de hermandades?",
-        "a": "El acceso a la mayoría de las zambombas populares y de hermandades es libre y gratuito; las consumiciones en el ambigú solidario (tapas, buñuelos, chocolate o bebidas) tienen precios populares."
+        "q": "¿Qué grandes conciertos de Navidad hay en Sevilla del 18 al 20 de diciembre?",
+        "a": "Destacan Raya Real el viernes 18 en el Cartuja Center CITE, el ciclo sinfónico de la ROSS y el espectáculo 'Así canta nuestra tierra en Navidad' el sábado 19 en el Teatro de la Maestranza."
       },
       {
-        "q": "¿Qué planes con niños funcionan mejor en Sevilla este fin de semana?",
-        "a": "El videomapping gratuito de Plaza de San Francisco, las pistas de hielo de Prado de San Sebastián y FIBES (Sevilla Xmas Park), el Acuario de Sevilla y los talleres navideños de CaixaForum."
+        "q": "¿A qué hora se encienden las luces de Navidad en Sevilla?",
+        "a": "El alumbrado navideño de las más de 300 calles iluminadas de Sevilla se enciende todas las tardes a las 18:30 h, con especial protagonismo en la Avenida de la Constitución y Plaza Nueva."
       }
     ],
-    "cta": "Guarda esta agenda del 11 al 13 de diciembre en Sevilla y vive el mejor fin de semana de zambombas, flamenco y luces de Navidad."
+    "cta": {
+      "partner": "Turismo de Sevilla",
+      "badge": "Agenda oficial",
+      "title": "Consultar el programa oficial de Navidad en Sevilla 2026",
+      "description": "Horarios de mercados navideños, iluminación, belenes y actividades culturales del Ayuntamiento de Sevilla.",
+      "url": "https://www.sevilla.org/"
+    }
   },
   {
     "id": "tol-finde-actual",
     "city": "Toledo",
     "category": "Este Fin de Semana",
-    "weekendDates": "11 al 13 de diciembre",
+    "weekendDates": "18 al 20 de diciembre",
     "slug": "planes-este-fin-de-semana-toledo-que-hacer-hoy",
-    "title": "Planes en Toledo del 11 al 13 de diciembre: estreno de Belenes, Catedral y mercados en Mocejón e Illescas",
-    "metaTitle": "Planes en Toledo del 11 al 13 de diciembre 2026: Belenes, Conciertos y Pueblos de Toledo | Qué Plan Hoy",
-    "metaDescription": "Qué hacer en Toledo y pueblos cercanos del 11 al 13 de diciembre 2026: estreno de La Ciudad de los Belenes (11 dic), conciertos en la Catedral y San Sebastián (13 dic), y mercados en Mocejón, Illescas, El Viso de San Juan y Sonseca.",
-    "keyword": "planes en toledo este fin de semana 11 al 13 de diciembre 2026",
-    "publishedAt": "2026-12-10",
+    "title": "Qué hacer este fin de semana en Toledo (18 al 20 de diciembre)",
+    "metaTitle": "Planes este fin de semana en Toledo (18 al 20 dic 2026)",
+    "metaDescription": "Planes del 18 al 20 de diciembre en Toledo y provincia: Belén Viviente de Navamorcuende (sáb 19), conciertos Candlelight, Toledo Coral gratis y mercados.",
+    "keyword": "planes este fin de semana toledo 18 19 20 diciembre 2026",
+    "publishedAt": "2026-12-15",
     "readTime": "7 min de lectura",
-    "priceRange": "Gratis – 10 €",
+    "priceRange": "Belén Viviente y Toledo Coral gratis + Candlelight desde 22 €",
     "neighborhoods": [
-      "Zocodover y Paseo del Miradero",
-      "Catedral e Iglesia de San Sebastián",
-      "Puente de Alcántara y Bisagra",
-      "Mocejón, Illescas y Sonseca (15–25 min)"
+      "Navamorcuende (Sierra de San Vicente)",
+      "Palacio Buenavista",
+      "Catedral y Plaza del Ayuntamiento",
+      "Plaza de Zocodover",
+      "Santo Domingo el Antiguo"
     ],
-    "excerpt": "Del 11 al 13 de diciembre Toledo estrena oficialmente «La Ciudad de los Belenes» (viernes 11), celebra dos conciertos únicos el domingo 13 en San Sebastián y la Catedral Primada, y suma escapadas navideñas en Mocejón, Illescas, El Viso de San Juan y Sonseca.",
-    "image": "images/venues/tol-puente-dic-hero.jpg",
-    "imageAlt": "Bola gigante iluminada y casetas navideñas de noche en la Plaza de Zocodover de Toledo",
-    "imageCredit": "Ayuntamiento de Toledo (toledo.es) · Plaza de Zocodover",
-    "intro": "Toledo y los pueblos de su provincia concentran del **11 al 13 de diciembre de 2026** una agenda navideña repleta de citas que **solo suceden este fin de semana** —más allá de los planes clásicos habituales—: el **viernes 11** arranca el circuito oficial ***«La Ciudad de los Belenes»***, el **domingo 13** coinciden dos conciertos especiales en la **Iglesia de San Sebastián** y la **Catedral Primada**, y a apenas 15–25 minutos en coche tienes mercados navideños puntuales en **Mocejón**, **Illescas**, **El Viso de San Juan** y el concierto benéfico de **Sonseca**. Aquí tienes todos los horarios y la mejor hoja de ruta.",
+    "excerpt": "Del 18 al 20 de diciembre Toledo y su provincia ofrecen planes irrepetibles fuera de lo habitual: el Belén Viviente de Navamorcuende (Interés Turístico Regional el sábado 19), conciertos Candlelight con velas y el ciclo gratuito Toledo Coral.",
+    "image": "images/venues/tol-finde18-hero.jpg",
+    "imageAlt": "Plaza del Ayuntamiento de Toledo y Catedral Primada iluminadas al anochecer con el tiovivo y casetas navideñas reflejadas",
+    "imageCredit": "Rutas de Toledo · Plaza del Ayuntamiento y Catedral Primada en Navidad",
+    "intro": "Si te apetece vivir un fin de semana navideño diferente en **Toledo y su provincia del 18 al 20 de diciembre de 2026** sin repetir los mismos planes de siempre, estas fechas traen tres citas que solo suceden este finde. En la Sierra de San Vicente, **Navamorcuende** celebra el **sábado 19** su célebre **Belén Viviente** (Fiesta de Interés Turístico Regional, con oficios antiguos, mercadillo y cocido popular); esa misma tarde-noche el **Hotel Eurostars Palacio Buenavista** se ilumina con cientos de velas para tres pases de **Candlelight**; y en el Casco Histórico arranca el fin de semana grande de **Toledo Coral**, con conciertos gratuitos en la Catedral Primada, conventos e iglesias históricas. Aquí tienes horarios, distancias, aparcamiento y cómo organizar los tres días.",
     "sections": [
       {
-        "heading": "Desde el viernes 11 dic: estreno de «La Ciudad de los Belenes» y mercados del Casco",
-        "venue": "Casas Consistoriales, Conventos del Casco, Paseo del Miradero y Plaza Mayor",
-        "location": "Casco Histórico de Toledo · Acceso directo desde parking gratuito de Safont",
-        "price": "Circuito de belenes y mercadillos gratis · Tiovivo clásico según ticket",
-        "lat": 39.8576,
-        "lng": -4.0226,
-        "image": "images/venues/tol-puente-dic-casco.jpg",
-        "imageAlt": "Casco Histórico de Toledo con la Catedral y el Alcázar al atardecer en el estreno de La Ciudad de los Belenes",
-        "imageCredit": "Wikimedia Commons (CC BY-SA 4.0) · Casco Histórico de Toledo",
-        "content": "La gran novedad que arranca justo este **viernes 11 de diciembre** es la apertura oficial del circuito ***«La Ciudad de los Belenes»***, que despliega nacimientos artísticos gratuitos por las **Casas Consistoriales**, el **Archivo Municipal**, el **Museo del Ejército** y conventos de clausura del barrio de los Cobertizos como **Santo Domingo el Real**. Puedes consultar el recorrido paso a paso en nuestra [ruta de belenes gratis en Toledo 2026](/toledo/ruta-de-belenes-gratis-toledo-2026-ayuntamiento-conventos-horarios/).\n\nEntre parada y parada belenista, el fin de semana es perfecto para recorrer sin prisas los tres **mercadillos navideños** activos en el centro: el del **Paseo del Miradero** (con vistas abiertas a la vega del Tajo), el de la **Plaza Mayor** y el de la **Plaza del Ayuntamiento** frente a la Catedral, donde gira el tradicional **tiovivo clásico** para los más pequeños. Aprovecha para comprar mazapán recién horneado en obradores centenarios o en los tornos conventuales."
+        "heading": "Sábado 19 dic: Belén Viviente de Navamorcuende (Interés Turístico Regional)",
+        "venue": "Casco Antiguo de Navamorcuende (Sierra de San Vicente, Toledo)",
+        "location": "A ~1 h en coche desde Toledo capital por la A-5 / CM-5002 (junto a Talavera de la Reina)",
+        "price": "Acceso gratuito al Belén Viviente y mercadillo artesanal (cocido popular a precio simbólico)",
+        "lat": 40.1558,
+        "lng": -4.7867,
+        "image": "images/venues/tol-finde18-navamorcuende.jpg",
+        "imageAlt": "Puesto tradicional de especias y oficios antiguos en el Belén Viviente de Navamorcuende en la provincia de Toledo",
+        "imageCredit": "Cadena SER · Belén Viviente de Navamorcuende (Toledo)",
+        "content": "La gran escapada navideña de la provincia este fin de semana ocurre el **sábado 19 de diciembre** en **Navamorcuende**, un precioso pueblo de piedra en plena Sierra de San Vicente (a una hora de Toledo capital y a apenas 25 minutos de Talavera). Con más de veinte años de historia y declarado **Fiesta de Interés Turístico Regional**, su **Belén Viviente** transforma callejones, patios y plazas enteras del casco antiguo en un poblado hebreo y tradicional donde decenas de vecinos caracterizados recrean oficios perdidos: herreros, panaderas, hilanderas, vendedores de especias, pastores junto a la lumbre y el portal viviente.\n\nAdemás de la representación principal y el mercadillo de productos artesanos de la sierra, el sábado 19 se organiza ambiente festivo desde el mediodía con **comida popular de cocido**, lo que convierte la excursión en un plan de día completo auténtico y alejado de los parques temáticos masificados. El consejo práctico es salir de Toledo sobre las **11:00 h**, aparcar en las entradas habilitadas del municipio antes de la hora punta, comer en el ambiente del pueblo y disfrutar del recorrido iluminado con antorchas y hogueras al caer la tarde (lleva calzado cómodo para calles empedradas y buen abrigo serrano)."
       },
       {
-        "heading": "Luz y sonido en Zocodover y ruta nocturna por el Puente de Alcántara y Bisagra",
-        "venue": "Plaza de Zocodover, Puente de Alcántara, Puerta de Bisagra y San Juan de los Reyes",
-        "location": "Casco Histórico y murallas de Toledo · Recorrido circular a pie de 60 minutos",
-        "price": "Gratis · Pases de luz y sonido cada tarde/noche en Zocodover",
-        "lat": 39.8604,
-        "lng": -4.0182,
-        "image": "images/venues/tol-finde11-alcantara.jpg",
-        "imageAlt": "Puente medieval de Alcántara iluminado de noche sobre el río Tajo en Toledo",
-        "imageCredit": "Wikimedia Commons (CC BY-SA 3.0) · Puente de Alcántara, Toledo",
-        "content": "Cuando cae el sol sobre el Tajo (a partir de las **18:00 h**), Toledo se disfruta como un decorado de cuento siguiendo su circuito iluminado. Empieza en la **Plaza de Zocodover** para ver uno de los pases vespertinos del **espectáculo gratuito de luz y sonido** junto a la bola gigante y el Arco de la Sangre.\n\nDesde ahí, baja hacia el este para cruzar el espectacular **túnel de luz del Puente de Alcántara** (una de las fotos más bonitas de esta Navidad toledana), bordea después las murallas hasta la estrella gigante de la **Puerta de Bisagra** y, si aún te quedan ganas de caminar, adéntrate en la Judería para ver el árbol iluminado junto a **San Juan de los Reyes** y los elementos lumínicos del **Parque del Tránsito**. Lleva abrigo de verdad: al anochecer el frío seco junto al río se nota rápido."
+        "heading": "Sábado 19 dic: Conciertos Candlelight de Navidad y Queen vs. ABBA en Palacio Buenavista",
+        "venue": "Hotel Eurostars Palacio Buenavista (Toledo)",
+        "location": "C/ Concilios de Toledo, 1 (a 8 min en coche del Casco Histórico · parking gratuito en el hotel)",
+        "price": "Entradas desde ~22–28 € según zona (pases a las 17:00, 19:00 y 21:00 h)",
+        "lat": 39.8744,
+        "lng": -4.0518,
+        "image": "images/venues/tol-finde18-candlelight.jpg",
+        "imageAlt": "Cuarteto de cuerda actuando rodeado de cientos de velas cálidas en un concierto Candlelight",
+        "imageCredit": "Fever / Candlelight · Conciertos a la luz de las velas",
+        "content": "Si prefieres quedarte en Toledo capital el **sábado 19 de diciembre** y darte un capricho en pareja o con amigos, los salones del **Hotel Eurostars Palacio Buenavista** acogen una triple sesión especial de **Candlelight** a la luz de cientos de velas. La programación del sábado permite elegir entre dos repertorios muy distintos: a las **17:00 h** y a las **21:00 h** suena el especial ***Bandas Sonoras de Películas Navideñas*** (ideal para meterse de lleno en el espíritu de diciembre), mientras que a las **19:00 h** el cuarteto de cuerda cambia de registro con el vibrante tributo ***Queen vs. ABBA***.\n\nCada concierto dura aproximadamente 60 minutos y las puertas abren 45 minutos antes del inicio; conviene llegar con margen porque los asientos se asignan por orden de llegada dentro de cada zona de entrada. Además, al estar en la zona de Buenavista con vistas panorámicas hacia el casco histórico y aparcamiento propio, te ahorras el estrés de buscar parking dentro de la muralla. Al salir del pase de las 19:00 h, puedes bajar al centro para cenar unas carcamusas o venado en la zona de **Alfileritos** o **Santo Tomé**."
       },
       {
-        "heading": "Domingo 13 dic: conciertos en la Catedral y San Sebastián, y mercados en Mocejón, Illescas y Sonseca",
-        "venue": "Catedral Primada, Iglesia de San Sebastián y pueblos cercanos (Mocejón, Illescas, El Viso de San Juan y Sonseca)",
-        "location": "Casco Histórico de Toledo · Pueblos a 15–25 min en coche (CM-4001, A-42 y N-401)",
-        "price": "Mercados en pueblos y belenes gratis · Conciertos según aforo o entrada solidaria",
-        "lat": 39.8571,
-        "lng": -4.0235,
-        "image": "images/venues/tol-finde11-catedral.jpg",
-        "imageAlt": "Fachada gótica y torre iluminada de la Catedral Primada de Toledo desde la Plaza del Ayuntamiento",
-        "imageCredit": "Wikimedia Commons (CC BY 2.0) · Catedral Primada de Toledo",
-        "content": "En clave musical, el **domingo 13 de diciembre** regala dos citas difíciles de repetir en Toledo capital: a las **12:00 h**, la rehabilitada **Iglesia de San Sebastián** acoge el cierre de las **Jornadas de Música y Patrimonio** con un concierto de cámara en un templo de atmósfera única; y a las **20:00 h**, la **Catedral Primada** celebra su recital ***Navidad Musical en la Catedral*** a cargo del **Orfeón Tres Culturas**, dedicado a recuperar repertorio histórico navideño bajo las bóvedas góticas.\n\nY si te apetece combinar la capital con una escapada corta de pueblo —solo este fin de semana—, la provincia de Toledo ofrece cuatro planes redondos a menos de 25 minutos: **Mocejón** (a 15 min) celebra su **Mercado de Navidad** únicamente el **12 y 13 de diciembre**; **Illescas** (a 25 min por la A-42) abre su **Mercado Artesanal de Navidad** en la **Plaza de Los Leones** (10:00–14:00 y 16:00–21:00 h) y suma el **domingo 13** un mercado solidario con magia (*Edu el Mago*, 12:30 h) y talleres infantiles en el Espacio de Creación Joven; **El Viso de San Juan** monta su **Mercado Fantasía de Navidad** exclusivamente **del 11 al 13 dic**; y **Sonseca** (a 20 min, cuna del mazapán) acoge un **Concierto Benéfico de Navidad** en el **Teatro Cervantes** (20:00 h, con el *Orfeón Juan del Enzina* y la *Coral Polifónica Contraste* a beneficio de Cruz Roja). Hoja de ruta sin prisas: **viernes 11**, estreno de belenes y **Zocodover**; **sábado 12**, mañana de mercado en **Mocejón** o **Illescas** + tarde en la pista de hielo del **Paseo de Sisebuto** y túnel de luz del **Puente de Alcántara**; **domingo 13**, concierto de las **12:00 h en San Sebastián**, comida en el Casco y **Orfeón Tres Culturas en la Catedral** a las 20:00 h."
+        "heading": "Toledo Coral gratis en la Catedral y conventos, mercadillos y pista de hielo",
+        "venue": "Catedral Primada, Santo Domingo el Antiguo, Salón Rico, Zocodover y Sisebuto",
+        "location": "Casco Histórico de Toledo (Parking gratuito en Safont + escaleras mecánicas)",
+        "price": "Toledo Coral y mercadillos: gratis · Pista de hielo Sisebuto: 7 € (45 min con patines)",
+        "lat": 39.8594,
+        "lng": -4.0214,
+        "image": "images/venues/tol-finde18-coral.jpg",
+        "imageAlt": "Plaza de Zocodover iluminada al anochecer con la gran bola gigante de Navidad y luces festivas en Toledo",
+        "imageCredit": "Rutas de Toledo · Plaza de Zocodover en Navidad",
+        "content": "Para disfrutar del Casco Histórico con banda sonora en directo y sin pagar entrada, del **18 al 20 de diciembre** el ciclo municipal **Toledo Coral** llena de voces iglesias, conventos y patios monumentales. El **viernes 18** es la jornada más intensa: actúan formaciones en el Convento de Santo Domingo el Real, hay zambomba flamenca en el **Salón Rico del Corral de Don Diego** y, como plato fuerte a las **20:30 h**, la **Capilla Musical de la Diócesis y los Seises** ofrecen un concierto sobrecogedor dentro de la **Catedral Primada**. El **sábado 19 a las 19:00 h** toma el relevo el *Orfeón Tres Culturas* en la Iglesia de Santo Domingo el Antiguo, y por la noche el **Círculo de Arte** anima el ambiente con música en directo y tardeos.\n\nEntre concierto y concierto, aprovecha para recorrer los mercados de **El Corazón de la Navidad** en la Plaza del Ayuntamiento (con su tiovivo clásico y vistas a la torre de la Catedral), los puestos de **Zocodover** y **El Miradero**, y llevar a los peques a la **pista de hielo del Paseo de Sisebuto** (7 € por 45 min con patines incluidos) o la feria infantil de Recaredo. Plan redondo de fin de semana: **viernes 18**, paseo al atardecer por Plaza del Ayuntamiento y concierto gratuito de los Seises en la Catedral (20:30 h); **sábado 19**, escapada al **Belén Viviente de Navamorcuende** o concierto **Candlelight** en Palacio Buenavista; **domingo 20**, mañana de pista de hielo en Sisebuto, compra de mazapán en el torno de San Clemente y comida tranquila en el Casco."
       }
     ],
     "tips": [
-      "Aparca gratis en el aparcamiento disuasorio de Safont (junto a la estación de autobuses) y sube al Casco en 3 minutos por las escaleras mecánicas del Miradero.",
-      "El circuito «La Ciudad de los Belenes» arranca el viernes 11 de diciembre (incluyendo el Belén de la Estrella en la Ermita del Arrabal y el Belén de Playmobil solidario): recoge el mapa en Zocodover.",
-      "Si el sábado 12 te escapas a los mercados de Mocejón (15 min) o Illescas (Plaza de Los Leones, 25 min), ve por la mañana (11:00–13:30 h) y regresa a Toledo capital al anochecer para las luces.",
-      "Para los conciertos del domingo 13 en la Iglesia de San Sebastián (12:00 h) y en la Catedral Primada (20:00 h), llega con 25 minutos de margen porque el aforo patrimonial es limitado.",
-      "Si te acercas a Sonseca (a 20 min por la N-401) para el concierto benéfico del Teatro Cervantes, aprovecha antes para comprar mazapán y dulces artesanos directamente en sus obradores locales."
+      "Si vas al Belén Viviente de Navamorcuende el sábado 19, sal con tiempo desde Toledo (1 h por A-5 / CM-5002) y lleva calzado antideslizante y ropa muy abrigada para la caída de la tarde.",
+      "Para el concierto gratuito de los Seises en la Catedral Primada (viernes 18 a las 20:30 h), acude 30 minutos antes para asegurar buen asiento.",
+      "Si visitas el Casco Histórico en coche, aparca gratis en el Parking Disuasorio de Safont (junto a la estación de autobuses) y sube en 3 minutos por las escaleras mecánicas a El Miradero y Zocodover.",
+      "En los conciertos Candlelight del sábado 19 en Palacio Buenavista las puertas abren 45 minutos antes y los asientos no están numerados dentro de cada zona: llegar pronto marca la diferencia.",
+      "Reserva mesa para comer el domingo 20 en el Casco Histórico con 48 horas de antelación, ya que coinciden las comidas navideñas de grupos y familias."
     ],
     "faq": [
       {
-        "q": "¿Qué eventos exclusivos solo pasan en Toledo capital del 11 al 13 de diciembre?",
-        "a": "El estreno oficial del circuito «La Ciudad de los Belenes» el viernes 11, el concierto de cámara de las Jornadas de Música y Patrimonio en la Iglesia de San Sebastián (domingo 13, 12:00 h) y el recital del Orfeón Tres Culturas en la Catedral Primada (domingo 13, 20:00 h)."
+        "q": "¿Cuándo es el Belén Viviente de Navamorcuende y cuánto cuesta?",
+        "a": "El sábado 19 de diciembre de 2026 Navamorcuende (Sierra de San Vicente, Toledo) celebra su Belén Viviente de Interés Turístico Regional con acceso gratuito, mercadillo artesanal y comida popular de cocido."
       },
       {
-        "q": "¿Qué pueblos cerca de Toledo tienen mercado de Navidad este fin de semana del 11 al 13 de diciembre?",
-        "a": "Mocejón (Mercado de Navidad el 12 y 13 dic, a 15 min), Illescas (Mercado Artesanal en Plaza de Los Leones + magia infantil el domingo 13, a 25 min) y El Viso de San Juan (Mercado Fantasía de Navidad del 11 al 13 dic)."
+        "q": "¿Qué horarios tienen los conciertos Candlelight en Toledo el sábado 19 de diciembre?",
+        "a": "Se celebran en el Hotel Eurostars Palacio Buenavista con tres pases: Bandas Sonoras de Películas Navideñas a las 17:00 h y 21:00 h, y Queen vs. ABBA a las 19:00 h."
       },
       {
-        "q": "¿Cuáles son los puntos más bonitos para ver las luces de Navidad en Toledo?",
-        "a": "La Plaza de Zocodover (con espectáculo diario de luz y sonido), el túnel luminoso del Puente de Alcántara, la estrella gigante de la Puerta de Bisagra, San Juan de los Reyes y el Parque del Tránsito."
+        "q": "¿Son gratuitos los conciertos de Toledo Coral en iglesias y la Catedral?",
+        "a": "Sí, los conciertos del ciclo Toledo Coral (como los Seises en la Catedral el viernes 18 a las 20:30 h o el Orfeón Tres Culturas en Santo Domingo el Antiguo el sábado 19 a las 19:00 h) son gratuitos hasta completar aforo."
       },
       {
-        "q": "¿Dónde aparcar gratis en Toledo durante el fin de semana?",
-        "a": "En el aparcamiento gratuito de Safont (junto a las escaleras mecánicas del Miradero hacia Zocodover) o en el parking de Santa Teresa si vas a la zona de Bisagra, Recaredo y Sisebuto."
+        "q": "¿Cuánto cuesta patinar en la pista de hielo de Toledo este fin de semana?",
+        "a": "La pista de hielo del Paseo de Sisebuto cuesta 7 € por sesión de 45 minutos con alquiler de patines incluido (recuerda llevar guantes propios)."
       }
     ],
-    "cta": "Guarda esta guía del 11 al 13 de diciembre y disfruta en Toledo del estreno de La Ciudad de los Belenes, las luces medievales y los mercados."
+    "cta": {
+      "partner": "Turismo de Toledo",
+      "badge": "Programa oficial",
+      "title": "Consultar el programa de Navidad en Toledo 2026",
+      "description": "Horarios de Toledo Coral, ruta de belenes, mercadillos del Casco Histórico y pista de hielo de Sisebuto.",
+      "url": "https://turismo.toledo.es/"
+    }
   },
   {
     "id": "mad-navidad-gratis-ninos-2026",
