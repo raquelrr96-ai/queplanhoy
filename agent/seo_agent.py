@@ -1279,7 +1279,11 @@ def run_monday_christmas_lead() -> list:
       build_site.build_all()
       return list(reversed(published))
 
-  # 2. Si no hay lote nuevo pendiente, no pisar los artículos más recientes en portada
+  # 2. Si no hay lote nuevo pendiente, bajar de portada cualquier "Este Fin de Semana" ya caducado (p.ej. el lunes) dejando arriba las guías vigentes (como Nochevieja)
+  existing_articles, demoted_cnt = _demote_expired_weekends(existing_articles)
+  if demoted_cnt:
+    save_json(ARTICLES_FILE, existing_articles)
+    build_site.build_all()
   return []
 
 
