@@ -10,10 +10,12 @@ on:
     - cron: '0 8 * * 1'
     # Martes a las 17:00 (Hora España / 16:00 UTC): publica las 5 guías de planes de Este Fin de Semana con margen SEO antes del sábado
     - cron: '0 16 * * 2'
-    # Miércoles a las 09:00 AM (Hora España / 08:00 UTC): publica las 5 guías temáticas de Navidad
-    - cron: '0 8 * * 3'
+    # Miércoles a las 08:00 AM (Hora España / 07:00 UTC): publica las 5 guías temáticas de la semana a primera hora (p.ej. Churrerías)
+    - cron: '0 7 * * 3'
     # Jueves a las 09:00 AM (Hora España / 08:00 UTC): publica el lote temático del jueves (p.ej. Nochevieja 2026)
     - cron: '0 8 * * 4'
+    # Viernes a las 08:00 AM (Hora España / 07:00 UTC): sube a portada las guías vigentes de Este Fin de Semana para todo el finde
+    - cron: '0 7 * * 5'
   workflow_dispatch:
     inputs:
       lote:
@@ -66,10 +68,12 @@ jobs:
               python3 agent/seo_agent.py --monday-christmas-lead
             elif [ "${{ github.event.schedule }}" = "0 16 * * 2" ]; then
               python3 agent/seo_agent.py --thursday-weekend-all-cities
-            elif [ "${{ github.event.schedule }}" = "0 8 * * 3" ]; then
+            elif [ "${{ github.event.schedule }}" = "0 7 * * 3" ]; then
               python3 agent/seo_agent.py --wednesday-christmas-originals
             elif [ "${{ github.event.schedule }}" = "0 8 * * 4" ]; then
               python3 agent/seo_agent.py --thursday-batch
+            elif [ "${{ github.event.schedule }}" = "0 7 * * 5" ]; then
+              python3 agent/seo_agent.py --promote-current-weekend
             else
               python3 agent/seo_agent.py --thursday-weekend-all-cities
             fi

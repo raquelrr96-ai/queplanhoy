@@ -1257,10 +1257,35 @@ def run_thursday_scheduled_articles() -> list:
 
 
 def run_monday_christmas_lead() -> list:
-  """Publica el lunes las guías pendientes de Ruta de Belenes (data/scheduled_monday_belenes_articles.json) o, si ya están publicadas, reposiciona Mercadillos en portada."""
+  """Publica el lunes el lote programado (p.ej. puente de Navidad 25-27 dic o Belenes) y baja de portada cualquier finde ya caducado."""
   existing_articles = load_json(ARTICLES_FILE)
   existing_slugs = {a.get("slug") for a in existing_articles}
-  today_str = date.today().isoformat()
+  today_d = date.today()
+  today_str = today_d.isoformat()
+
+  # 0. Si hay un lote especial de fin de semana programado para el lunes (p.ej. puente de Navidad 25-27 dic) y aún no está publicado con esas fechas:
+  wk_nav_file = os.path.join(BASE_DIR, "data", "scheduled_weekend_navidad_25_27_articles.json")
+  if os.path.exists(wk_nav_file):
+    wk_nav = load_json(wk_nav_file)
+    if wk_nav:
+      target_dates = wk_nav[0].get("weekendDates", "")
+      already_live = any(
+          a.get("category") == "Este Fin de Semana" and a.get("weekendDates") == target_dates
+          for a in existing_articles
+      )
+      is_current, _ = _is_weekend_batch_current(wk_nav, today_d)
+      if is_current and not already_live:
+        wk_slugs = {a.get("slug") for a in wk_nav}
+        filtered = [a for a in existing_articles if a.get("slug") not in wk_slugs]
+        published = []
+        for art in reversed(wk_nav):
+          art["publishedAt"] = today_str
+          filtered.insert(0, art)
+          published.append(art)
+        filtered, _ = _demote_expired_weekends(filtered)
+        save_json(ARTICLES_FILE, filtered)
+        build_site.build_all()
+        return list(reversed(published))
 
   # 1. Si hay un lote nuevo programado para el lunes (p.ej. Ruta de Belenes gratis 2026), publicarlo sin duplicar
   belenes_file = os.path.join(BASE_DIR, "data", "scheduled_monday_belenes_articles.json")
@@ -1287,6 +1312,30 @@ def run_monday_christmas_lead() -> list:
   return []
 
 
+def promote_current_weekend_to_top() -> list:
+  """Sube a portada (posiciones 0..4) las guías vigentes de 'Este Fin de Semana' para todo el fin de semana."""
+  existing_articles = load_json(ARTICLES_FILE)
+  today_d = date.today()
+  active_wk = []
+  rest = []
+  for art in existing_articles:
+    if art.get("category") == "Este Fin de Semana":
+      end_d = _parse_weekend_end_date(art.get("weekendDates", ""), today_d)
+      if end_d is not None and end_d >= today_d:
+        active_wk.append(art)
+        continue
+    rest.append(art)
+  if not active_wk:
+    return []
+  city_order = {"Madrid": 0, "Barcelona": 1, "Valencia": 2, "Sevilla": 3, "Toledo": 4}
+  active_wk.sort(key=lambda a: city_order.get(a.get("city", ""), 99))
+  reordered = active_wk + rest
+  if [a.get("slug") for a in reordered[:len(active_wk)]] != [a.get("slug") for a in existing_articles[:len(active_wk)]]:
+    save_json(ARTICLES_FILE, reordered)
+    build_site.build_all()
+  return active_wk
+
+
 def run_wednesday_christmas_originals() -> list:
   """Publica el miércoles las nuevas guías navideñas programadas aún no publicadas (p.ej. Pistas de Hielo 2026) sin duplicar ni re-subir lotes anteriores."""
   candidate_files = [
@@ -1295,6 +1344,7 @@ def run_wednesday_christmas_originals() -> list:
       "scheduled_wednesday_christmas_monographics.json",
       "scheduled_wednesday_christmas_kids_articles.json",
       "scheduled_wednesday_turrones_articles.json",
+      "scheduled_wednesday_churrerias_articles.json",
   ]
   existing_articles = load_json(ARTICLES_FILE)
   existing_slugs = {a.get("slug") for a in existing_articles}
@@ -1369,6 +1419,12 @@ if __name__ == "__main__":
       ),
   )
   parser.add_argument(
+      "--promote-current-weekend",
+      dest="promote_current_weekend",
+      action="store_true",
+      help="Sube a portada las guías vigentes de Este Fin de Semana",
+  )
+  parser.add_argument(
       "--next",
       action="store_true",
       help="Publica el siguiente artículo programado en la cola",
@@ -1426,6 +1482,10 @@ if __name__ == "__main__":
           f"[OK] [{a['city']}] Guía de Fin de Semana publicada/verificada:"
           f" {a['title']}"
       )
+  elif args.promote_current_weekend:
+    arts = promote_current_weekend_to_top()
+    for a in arts:
+      print(f"[OK] [{a['city']}] Fin de semana subido a portada: {a['title']}")
   elif args.next or not args.keyword:
     art = run_next_from_queue()
     print(f"[OK] Artículo SEO generado y publicado: {art['title']}")
