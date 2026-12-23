@@ -1,5 +1,440 @@
 [
   {
+    "id": "mad-churrerias-2026",
+    "city": "Madrid",
+    "category": "Gastronomía",
+    "slug": "mejores-churrerias-chocolate-con-churros-madrid",
+    "title": "Las mejores churrerías y sitios de chocolate con churros en Madrid",
+    "metaTitle": "Mejores churrerías y chocolate con churros en Madrid (guía local)",
+    "metaDescription": "Dónde tomar el mejor chocolate con churros y porras en Madrid: San Ginés, Chocolatería 1902 y Maestro Churrero, con precios, direcciones y trucos sin cola.",
+    "keyword": "mejores churrerias chocolate con churros madrid",
+    "publishedAt": "2026-12-23",
+    "readTime": "6 min de lectura",
+    "priceRange": "5 € – 8 € por persona",
+    "neighborhoods": [
+      "Sol y Ópera",
+      "Callao y Arenal",
+      "Tirso de Molina / Benavente"
+    ],
+    "excerpt": "De la histórica Chocolatería San Ginés (1894) a los chocolates a la carta de Chocolatería 1902 y las porras de Maestro Churrero: guía con direcciones, precios y trucos para evitar colas.",
+    "image": "images/venues/mad-churros-hero.jpg",
+    "imageAlt": "Fachada histórica verde con faroles encendidos de la Chocolatería San Ginés en Madrid",
+    "imageCredit": "Wikimedia Commons · Chocolatería San Ginés",
+    "intro": "Pocas meriendas saben tanto a invierno y a Navidad en Madrid como una taza humeante de **chocolate espeso con churros de lazo o porras crujientes recién salidas de la freidora**. Entre los clásicos centenarios del centro y las chocolaterías artesanas que ofrecen opciones sin gluten o chocolates de origen, hemos reunido las paradas imprescindibles en Madrid con sus direcciones exactas, precios orientativos y el mejor horario para sentarte sin esperar media hora en la puerta.",
+    "sections": [
+      {
+        "heading": "Chocolatería San Ginés: el templo centenario abierto desde 1894",
+        "venue": "Chocolatería San Ginés",
+        "location": "Pasadizo de San Ginés, 5 · Metro Sol (L1, L2, L3) u Ópera (L2, L5)",
+        "price": "Chocolate con 6 churros o 2 porras: ~6 €",
+        "lat": 40.4167,
+        "lng": -3.707,
+        "image": "images/venues/mad-churros-sec1.jpg",
+        "imageAlt": "Taza de chocolate espeso derramándose junto a churros recién hechos en Chocolatería San Ginés",
+        "imageCredit": "Wikimedia Commons · Chocolate con churros en San Ginés",
+        "content": "Hablar de chocolate con churros en Madrid es hablar de **Chocolatería San Ginés**, escondida en el evocador pasadizo junto a la calle Arenal desde **1894**. Sus mesas de mármol blanco, sus paredes de madera verde y el aroma a masa recién frita forman parte del ADN madrileño desde hace más de un siglo. Aquí el chocolate sale denso, brillante y nada empalagoso, y puedes elegir entre la ración clásica de **6 churros** o **2 porras** bien crujientes.\n\n**Truco local anti-cola:** en Navidad entre las 17:30 y las 20:30 h la cola da la vuelta al pasadizo. Si quieres entrar directo, acude entre las **08:30 y las 10:30 h** para desayunar, o recuerda que tienen varios salones repartidos en el propio pasadizo y servicio rápido para llevar si prefieres tomarlos paseando hacia la Plaza Mayor."
+      },
+      {
+        "heading": "Chocolatería 1902: cinco generaciones y chocolates a la carta",
+        "venue": "Chocolatería 1902",
+        "location": "C/ de San Martín, 2 · Metro Callao (L3, L5) u Ópera (L2, L5)",
+        "price": "Chocolate con churros o porras: ~6 € – 7,50 €",
+        "lat": 40.4181,
+        "lng": -3.7064,
+        "image": "images/venues/mad-churros-sec2.jpg",
+        "imageAlt": "Tazas de chocolate caliente artesanal y granos de cacao de Chocolatería 1902",
+        "imageCredit": "Chocolatería 1902 · Web oficial",
+        "content": "A apenas cuatro minutos a pie de San Ginés, en la calle de San Martín, **Chocolatería 1902** reúne cinco generaciones de maestros chocolateros y churreros con un diferencial clarísimo: aquí puedes elegir el **tipo de chocolate a la carta** (tradicional, 70 % cacao, con naranja, con canela, sin azúcar o con leche vegetal) y además disponen de **churros sin gluten** elaborados en freidora independiente para celíacos.\n\nEs la alternativa perfecta cuando San Ginés está hasta arriba o cuando en tu grupo hay distintas preferencias de cacao o intolerancias. Sus porras salen ligeras y nada aceitosas, y el salón interior es cálido y luminoso para descansar tras ver las luces de Callao y Preciados."
+      },
+      {
+        "heading": "Maestro Churrero: tradición artesana en Plaza de Jacinto Benavente",
+        "venue": "Maestro Churrero",
+        "location": "Plaza de Jacinto Benavente, 2 · Metro Sol (L1, L2, L3) o Tirso de Molina (L1)",
+        "price": "Chocolate con churros: ~5,50 € – 7,50 € (churros rellenos aparte)",
+        "lat": 40.4146,
+        "lng": -3.7037,
+        "image": "images/venues/mad-churros-sec3.jpg",
+        "imageAlt": "Porras doradas recién hechas acompañadas de taza caliente en Maestro Churrero",
+        "imageCredit": "Maestro Churrero · Web oficial",
+        "content": "Con más de un siglo de oficio familiar detrás, **Maestro Churrero** (en plena Plaza de Jacinto Benavente, a un paso de la Plaza Mayor y del Barrio de las Letras) combina la churrería madrileña de toda la vida con una carta muy golosa: además de sus **churros y porras clásicas**, preparan churros bañados en chocolate y versiones rellenas de crema, dulce de leche o cacao (*Churrogolosos*).\n\nTambién ofrecen opciones **sin gluten y veganas**, y cuentan con mesas amplias y formato *take away* muy práctico si vienes de recorrer el mercado navideño de la Plaza Mayor o el eje de la calle de Alcalá."
+      }
+    ],
+    "tips": [
+      "Para evitar las colas más largas en el centro (especialmente de 17:30 a 20:30 h en Navidad), ve a desayunar antes de las 10:30 h o a merendar justo a las 16:30 h.",
+      "Si alguien de tu grupo es celíaco o vegano, Chocolatería 1902 y Maestro Churrero tienen opciones específicas sin gluten.",
+      "En Madrid los churros finos suelen servirse en lazo y las porras son más gruesas y esponjosas: pide media de cada para compartir."
+    ],
+    "faq": [
+      {
+        "q": "¿Cuánto cuesta un chocolate con churros en Madrid?",
+        "a": "En las chocolaterías clásicas del centro (San Ginés, 1902 o Maestro Churrero) una taza de chocolate con ración de churros o porras cuesta entre 5,50 € y 7,50 € por persona."
+      },
+      {
+        "q": "¿Dónde tomar churros sin gluten en el centro de Madrid?",
+        "a": "Tanto Chocolatería 1902 (C/ San Martín, 2) como Maestro Churrero (Plaza de Jacinto Benavente, 2) ofrecen churros sin gluten preparados con protocolo específico."
+      },
+      {
+        "q": "¿Cuál es la mejor hora para ir a San Ginés sin cola?",
+        "a": "A primera hora de la mañana (entre las 08:30 y las 10:30 h) o a primera hora de la tarde (15:30–16:30 h), evitando el pico de merienda de las 18:00–20:30 h."
+      }
+    ],
+    "cta": {
+      "partner": "Chocolatería 1902",
+      "badge": "Carta oficial",
+      "title": "Ver carta de chocolates y churros artesanales en Madrid",
+      "description": "Consulta variedades de chocolate a la taza, horarios y opciones sin gluten en el centro.",
+      "url": "https://chocolateria1902.com/"
+    }
+  },
+  {
+    "id": "bcn-churrerias-2026",
+    "city": "Barcelona",
+    "category": "Gastronomía",
+    "slug": "mejores-churrerias-chocolate-con-churros-barcelona",
+    "title": "Las mejores churrerías y granjas de chocolate con churros en Barcelona",
+    "metaTitle": "Mejores churrerías y chocolate con churros en Barcelona",
+    "metaDescription": "Dónde tomar el mejor chocolate con churros y suís en Barcelona: Granja La Pallaresa y Dulcinea en Petritxol, Xurreria Trébol y Xurreria Laietana.",
+    "keyword": "mejores churrerias chocolate con churros barcelona",
+    "publishedAt": "2026-12-23",
+    "readTime": "6 min de lectura",
+    "priceRange": "4,50 € – 7,50 € por persona",
+    "neighborhoods": [
+      "Barri Gòtic (Carrer de Petritxol)",
+      "Gràcia / Eixample",
+      "Via Laietana / Born"
+    ],
+    "excerpt": "De las granjas centenarias del Carrer de Petritxol (La Pallaresa y Dulcinea) a la mítica Xurreria Trébol de Gràcia y Xurreria Laietana: guía con direcciones y precios.",
+    "image": "images/venues/bcn-churros-hero.jpg",
+    "imageAlt": "Churro recién hecho mojándose en una taza de chocolate espeso de Granja La Pallaresa en Barcelona",
+    "imageCredit": "Granja La Pallaresa · Web oficial",
+    "intro": "En Barcelona el ritual invernal del chocolate caliente tiene nombre propio: **las granjas históricas del Barri Gòtic**, donde el chocolate espeso se corona con una montaña de nata montada casera (*suís*) junto a churros crujientes o *melindros*. A esas instituciones de la calle Petritxol se suman churrerías míticas de barrio abiertas desde hace décadas. Aquí tienes las paradas imprescindibles en Barcelona con sus direcciones, precios orientativos y cuándo ir.",
+    "sections": [
+      {
+        "heading": "Carrer de Petritxol: Granja La Pallaresa (1947) y Granja Dulcinea (1941)",
+        "venue": "Granja La Pallaresa y Granja Dulcinea",
+        "location": "C/ de Petritxol, 11 y C/ de Petritxol, 2 (Barri Gòtic) · Metro Liceu (L3) o Plaça Catalunya",
+        "price": "Chocolate o suís con churros: ~5,50 € – 7,50 €",
+        "lat": 41.3831,
+        "lng": 2.1735,
+        "image": "images/venues/bcn-churros-sec1.jpg",
+        "imageAlt": "Taza de chocolate a la taza con plato de churros dorados en una granja tradicional de Barcelona",
+        "imageCredit": "Wikimedia Commons · Chocolate con churros",
+        "content": "El estrecho y peatonal **Carrer de Petritxol**, a dos pasos de La Rambla y de la Basílica de Santa Maria del Pi, es literalmente la calle del chocolate de Barcelona. En el número 11 aguarda **Granja La Pallaresa** (abierta desde **1947**), famosa por sus camareros con pajarita, su chocolate espesísimo y su legendario **suís** coronado con nata montada artesana que se deshace lentamente sobre la taza.\n\nA pocos metros, en el número 2, **Granja Dulcinea** (fundada en **1941**) conserva intactas sus mesas de mármol y su ambiente de merienda literaria del siglo XX. En ambas conviene evitar las 18:30 h del sábado si no quieres esperar cola en la calle; llegar sobre las **16:15 h** o a media mañana te asegura mesa casi al momento."
+      },
+      {
+        "heading": "Xurreria Trébol: un mito en Gràcia / Eixample con churros clásicos y rellenos",
+        "venue": "Xurreria Trébol",
+        "location": "C/ de Còrsega, 341 · Metro Diagonal (L3, L5) / FGC Provença",
+        "price": "Raciones clásicas desde ~2,50 € · Rellenos 2,50 € – 3,50 €",
+        "lat": 41.3967,
+        "lng": 2.1592,
+        "image": "images/venues/bcn-churros-sec2.jpg",
+        "imageAlt": "Churros crujientes acompañados de chocolate negro fundido para mojar",
+        "imageCredit": "Wikimedia Commons · Churros y chocolate negro",
+        "content": "Si te mueves por la frontera entre el **Eixample y Gràcia**, **Xurreria Trébol** (Carrer de Còrsega, 341) es una institución local con décadas de historia y famosa en toda la ciudad por abrir de forma ininterrumpida los fines de semana. Sus churros tradicionales salen crujientes y recién espolvoreados con azúcar al instante.\n\nAdemás de la ración clásica con vaso de chocolate caliente para llevar, son conocidísimos por sus **churros rellenos** (crema de cacao, dulce de leche, vainilla o cremas especiales) y por ofrecer opciones veganas, lo que la convierte en una parada muy práctica si paseas por Passeig de Gràcia o las calles iluminadas de Vila de Gràcia."
+      },
+      {
+        "heading": "Xurreria Laietana: churros artesanos al peso desde 1962",
+        "venue": "Xurreria Laietana",
+        "location": "Via Laietana, 46 · Metro Urquinaona (L1, L4) o Jaume I (L4)",
+        "price": "Churros al peso y vaso de chocolate: ~4 € – 6 €",
+        "lat": 41.3863,
+        "lng": 2.1763,
+        "image": "images/venues/bcn-churros-sec3.jpg",
+        "imageAlt": "Plato de churros de lazo recién hechos junto a una taza de chocolate caliente",
+        "imageCredit": "Wikimedia Commons · Chocolate con churros de lazo",
+        "content": "En activo desde **1962**, **Xurreria Laietana** es una de las churrerías con más solera del centro de Barcelona, a medio camino entre el Born y la Catedral. Su formato tradicional permite pedir los **churros al peso** (100 g, 250 g o por unidades) recién salidos de la freidora frente a ti, acompañados de un vaso de chocolate caliente bien denso para mojar.\n\nAl estar pegada a la Catedral y a cinco minutos del Mercat de Santa Caterina, es una parada perfecta y económica para recargar energías mientras recorres las luces del Gòtic o bajas hacia Nadal al Port."
+      }
+    ],
+    "tips": [
+      "En las granjas de Petritxol pide un «suís» (chocolate a la taza con nata montada casera) si quieres vivir la merienda barcelonesa clásica.",
+      "Si vas en fin de semana navideño, acude a Petritxol a las 16:00–16:30 h o por la mañana para esquivar las colas de las 18:30 h.",
+      "También en el Raval (C/ d'en Xuclà, 4) tienes Granja Viader, abierta desde 1870 y cuna del Cacaolat, otra joya histórica para merendar."
+    ],
+    "faq": [
+      {
+        "q": "¿Cuál es la calle famosa del chocolate con churros en Barcelona?",
+        "a": "El Carrer de Petritxol, en el Barri Gòtic, donde conviven dos instituciones históricas: Granja La Pallaresa (1947) y Granja Dulcinea (1941)."
+      },
+      {
+        "q": "¿Cuánto cuesta merendar chocolate con churros en Barcelona?",
+        "a": "En las granjas históricas del Gòtic ronda los 5,50 € – 7,50 € por persona; en churrerías de mostrador como Laietana o Trébol puedes merendar por 4 € – 6 €."
+      },
+      {
+        "q": "¿Qué es un suís en las chocolaterías de Barcelona?",
+        "a": "Es la bebida icónica de las granjas catalanas: una taza de chocolate caliente espeso coronada con una generosa porción de nata montada fresca."
+      }
+    ],
+    "cta": {
+      "partner": "Granja La Pallaresa",
+      "badge": "Web oficial",
+      "title": "Consultar horarios de Granja La Pallaresa en Petritxol",
+      "description": "Revisa horarios de apertura en festivos navideños y su carta clásica de chocolate, suís y churros.",
+      "url": "https://www.granjaixocolaterialapallaresa.com/"
+    }
+  },
+  {
+    "id": "vlc-churrerias-2026",
+    "city": "Valencia",
+    "category": "Gastronomía",
+    "slug": "mejores-churrerias-chocolate-con-churros-valencia",
+    "title": "Las mejores churrerías y sitios de chocolate con churros en Valencia",
+    "metaTitle": "Mejores churrerías y chocolate con churros en Valencia",
+    "metaDescription": "Dónde tomar el mejor chocolate con churros y buñuelos de calabaza en Valencia: Santa Catalina, Horchatería Fabián, El Collado y El Contraste en Ruzafa.",
+    "keyword": "mejores churrerias chocolate con churros valencia",
+    "publishedAt": "2026-12-23",
+    "readTime": "6 min de lectura",
+    "priceRange": "5 € – 8 € por persona",
+    "neighborhoods": [
+      "Ciutat Vella (Santa Catalina)",
+      "Mercado Central / Lonja",
+      "Ruzafa"
+    ],
+    "excerpt": "En Valencia el invierno sabe a chocolate espeso con churros y buñuelos de calabaza: de los azulejos centenarios de Santa Catalina a Horchatería Fabián, El Collado y El Contraste.",
+    "image": "images/venues/vlc-churros-hero.jpg",
+    "imageAlt": "Churro crujiente mojándose en una taza de chocolate caliente de Horchatería Santa Catalina en Valencia",
+    "imageCredit": "Horchatería Santa Catalina · Web oficial",
+    "intro": "En verano son templos de la horchata y los fartons, pero en cuanto llega diciembre las horchaterías históricas de Valencia encienden sus calderos de **chocolate espeso** y empiezan a freír **churros crujientes y buñuelos de calabaza** recién hechos. Desde los azulejos de Manises de **Santa Catalina** hasta los obradores familiares de **Fabián**, **El Collado** y **Ruzafa**, esta es la ruta definitiva para merendar en Valencia.",
+    "sections": [
+      {
+        "heading": "Horchatería Santa Catalina: dos siglos de historia y azulejos de Manises",
+        "venue": "Horchatería Santa Catalina",
+        "location": "Plaça de Santa Caterina, 6 · Ciutat Vella (junto a Plaza de la Reina)",
+        "price": "Taza de chocolate + ración de churros o buñuelos: ~6 € – 8 €",
+        "lat": 39.4741,
+        "lng": -0.3764,
+        "image": "images/venues/vlc-churros-sec1.jpg",
+        "imageAlt": "Taza de chocolate a la taza de Santa Catalina acompañada de buñuelos recién hechos",
+        "imageCredit": "Horchatería Santa Catalina · Especialidades oficiales",
+        "content": "Situada a los pies del campanario barroco de Santa Catalina y a un paso de la Plaza de la Reina, **Horchatería Santa Catalina** es una de las paradas más bonitas de toda España para tomar un chocolate caliente: su interior está revestido de **cerámica tradicional de Manises** y mármoles clásicos que te transportan a otra época.\n\nSu chocolate a la taza es denso y aromático, y puedes acompañarlo tanto de **churros tradicionales** como de **buñuelos de calabaza** recién hechos. Si vas en fin de semana navideño, intenta acercarte antes de las 17:00 h o por la mañana tras pasear por la Plaza de la Virgen para conseguir mesa dentro sin espera."
+      },
+      {
+        "heading": "Horchatería Fabián y Horchatería El Collado: los favoritos de los locales",
+        "venue": "Horchatería Fabián (C/ Moratín) y Horchatería El Collado (C/ Ercilla)",
+        "location": "C/ de Moratín, 1 y C/ d'Ercilla, 13 · Ciutat Vella (junto al Ayuntamiento y Mercado Central)",
+        "price": "Chocolate con churros o buñuelos: ~5 € – 7 €",
+        "lat": 39.4713,
+        "lng": -0.3762,
+        "image": "images/venues/vlc-churros-sec2.jpg",
+        "imageAlt": "Chocolate espeso recién vertido en taza blanca junto a un churro crujiente",
+        "imageCredit": "Horchatería Santa Catalina · Chocolate a la taza",
+        "content": "Si preguntas a un valenciano dónde comer los mejores buñuelos y churros sin postureo, casi siempre salen estos dos nombres históricos del centro. **Horchatería Fabián** (actualmente en Carrer de Moratín, 1, junto a la Plaza del Ayuntamiento) es famosa por su trato cercano y sus **buñuelos de calabaza caseros** ligeros y nada grasientos, perfectos para mojar en chocolate bien caliente.\n\nA cinco minutos, pegada a la Lonja de la Seda y al Mercado Central, **Horchatería El Collado** (Carrer d'Ercilla, 13) lleva más de un siglo sirviendo chocolate espeso y masa recién frita a precios populares. Es el descanso ideal tras visitar el Belén del Ayuntamiento o el Mercado de Tapinería."
+      },
+      {
+        "heading": "Buñolería El Contraste en Ruzafa y Chocolatería Valor en Plaza de la Reina",
+        "venue": "Buñolería El Contraste (Ruzafa) y Chocolatería Valor",
+        "location": "C/ de Sant Valero, 12 (Ruzafa) · Plaza de la Reina, 20",
+        "price": "Merienda completa: ~5 € – 7,50 €",
+        "lat": 39.4631,
+        "lng": -0.3736,
+        "image": "images/venues/vlc-churros-sec3.jpg",
+        "imageAlt": "Churros crujientes azucarados servidos con taza de chocolate caliente",
+        "imageCredit": "Unsplash · Chocolate con churros",
+        "content": "Fuera de Ciutat Vella, el barrio de **Ruzafa** tiene su propio santuario en **Buñolería El Contraste** (Carrer de Sant Valero, 12), una dirección imprescindible para probar tanto **churros** como **buñuelos de calabaza y de viento** durante todo el invierno, en un ambiente de barrio auténtico y mucho más relajado que el eje de la Catedral.\n\nY si te apetece un chocolate alicantino de referencia con distintos porcentajes de cacao (incluido chocolate puro o con leche) y mesas amplias en pleno corazón peatonal, **Chocolatería Valor** en la renovada Plaza de la Reina es una apuesta segura para familias con niños."
+      }
+    ],
+    "tips": [
+      "En Valencia no te quedes solo con los churros: pide media ración de buñuelos de calabaza recién hechos para probar el clásico local.",
+      "Las horas punta en Ciutat Vella son entre las 17:30 y las 19:30 h; desayunar a media mañana o merendar a las 16:30 h te ahorra colas.",
+      "Si paseas por Ruzafa para ver sus calles iluminadas en Navidad, Buñolería El Contraste te pilla justo de paso."
+    ],
+    "faq": [
+      {
+        "q": "¿Cuál es la chocolatería más emblemática de Valencia?",
+        "a": "Horchatería Santa Catalina (Plaça de Santa Caterina, 6), famosa por sus más de dos siglos de historia, su decoración de cerámica de Manises y su chocolate con churros y buñuelos."
+      },
+      {
+        "q": "¿Cuánto cuesta un chocolate con churros o buñuelos en Valencia?",
+        "a": "Entre 5 € y 8 € por persona sumando taza de chocolate a la taza y ración de churros o buñuelos de calabaza."
+      },
+      {
+        "q": "¿Dónde tomar buenos buñuelos con chocolate en Ruzafa?",
+        "a": "En Buñolería El Contraste (Carrer de Sant Valero, 12), uno de los locales más queridos por los vecinos del barrio."
+      }
+    ],
+    "cta": {
+      "partner": "Horchatería Santa Catalina",
+      "badge": "Web oficial",
+      "title": "Consultar carta y horarios de Horchatería Santa Catalina",
+      "description": "Descubre las especialidades de invierno, chocolate a la taza, churros y buñuelos en pleno centro de Valencia.",
+      "url": "https://www.horchateriasantacatalina.com/"
+    }
+  },
+  {
+    "id": "sev-churrerias-2026",
+    "city": "Sevilla",
+    "category": "Gastronomía",
+    "slug": "mejores-churrerias-chocolate-con-churros-sevilla",
+    "title": "Las mejores churrerías y sitios de chocolate con churros en Sevilla",
+    "metaTitle": "Mejores churrerías y calentitos con chocolate en Sevilla",
+    "metaDescription": "Dónde tomar los mejores calentitos y chocolate con churros en Sevilla: Bar El Comercio (1904), Kukuchurro en Triana y Kiosko de la Macarena.",
+    "keyword": "mejores churrerias chocolate con churros calentitos sevilla",
+    "publishedAt": "2026-12-23",
+    "readTime": "6 min de lectura",
+    "priceRange": "3,50 € – 7 € por persona",
+    "neighborhoods": [
+      "Centro (Salvador / Setas)",
+      "Triana (Altozano)",
+      "Macarena"
+    ],
+    "excerpt": "En Sevilla se llaman «calentitos» y se disfrutan de rueda o de papa: del legendario Bar El Comercio (1904) a Triana y el clásico kiosko frente al Arco de la Macarena.",
+    "image": "images/venues/sev-churros-hero.jpg",
+    "imageAlt": "Taza de chocolate espeso caliente con plato de churros recién hechos sobre mesa de mármol",
+    "imageCredit": "Unsplash · Chocolate con churros artesanal",
+    "intro": "En Sevilla el chocolate con churros tiene vocabulario y reglas propias: aquí se piden **«calentitos»** —ya sean **de rueda** (en espiral, gruesos y muy crujientes por fuera) o **de papa** (más finos y tiernos)— y casi siempre son un ritual sagrado de **mañana**, aunque algunas instituciones centenarias también encienden el perol por la tarde. Aquí tienes las mejores paradas de Sevilla con direcciones, precios y consejos locales.",
+    "sections": [
+      {
+        "heading": "Bar El Comercio: institución sevillana desde 1904 (mañana y tarde)",
+        "venue": "Bar El Comercio",
+        "location": "C/ Lineros, 9 · Centro (entre Plaza del Salvador y Las Setas)",
+        "price": "Ración de churros con taza de chocolate: ~5 € – 7 €",
+        "lat": 37.3902,
+        "lng": -5.9936,
+        "image": "images/venues/sev-churros-sec1.jpg",
+        "imageAlt": "Churro recién mojado en taza de chocolate caliente espeso",
+        "imageCredit": "Wikimedia Commons · Churros con chocolate",
+        "content": "Si solo pudieras elegir una churrería en Sevilla, el consenso local es abrumador: **Bar El Comercio** (Calle Lineros, 9), abierto desde **1904** con su barra clásica de madera y azulejos. Sus **churros de rueda** salen ligeros, crujientes y nada grasientos, y el chocolate a la taza tiene el punto exacto de espesor para mojar sin resultar pesado.\n\nSu gran ventaja frente a la mayoría de puestos sevillanos es que **sirven churros tanto por la mañana como por la tarde**, así que es la parada perfecta para merendar justo antes o después de ver Las Setas iluminadas o el videomapping de la Plaza de San Francisco. Las raciones son generosas y cunden mucho para compartir."
+      },
+      {
+        "heading": "Triana: Kukuchurro junto al Altozano y las calenterías del barrio",
+        "venue": "Kukuchurro y calenterías de Triana",
+        "location": "C/ San Jacinto, 6 (junto a Plaza del Altozano y Puente de Triana)",
+        "price": "Ración de churros ~2,30–2,50 € · Chocolate ~2,50 €",
+        "lat": 37.3849,
+        "lng": -6.0044,
+        "image": "images/venues/sev-churros-sec2.jpg",
+        "imageAlt": "Taza de chocolate espeso con churros crujientes servidos en mesa tradicional",
+        "imageCredit": "Wikimedia Commons · Chocolate a la taza y churros",
+        "content": "Cruzar el **Puente de Triana** por la mañana con olor a masa recién frita es otro de los grandes placeres de Sevilla. Nada más pisar la peatonal calle San Jacinto, **Kukuchurro** (San Jacinto, 6) ofrece calentitos recién hechos y chocolate caliente en formato ágil, tanto para desayunar al sol como para merendar tras pasear por la calle Betis.\n\nEn el entorno de Triana y Los Remedios también mantienen enorme fama puestos de barrio como *Calentería El Barba*, donde por menos de cinco euros combinas una buena bolsa de calentitos (de rueda o de papa) con vaso de chocolate caliente."
+      },
+      {
+        "heading": "Kiosko de Calentitos de la Macarena: el puesto callejero más querido",
+        "venue": "Kiosko de Calentitos Macarena",
+        "location": "C/ Don Fadrique, 1 (frente al Arco y la Basílica de la Macarena)",
+        "price": "Medias raciones y raciones de 1,30 € a 2,50 €",
+        "lat": 37.4027,
+        "lng": -5.9896,
+        "image": "images/venues/sev-churros-sec3.jpg",
+        "imageAlt": "Churros crujientes recién hechos servidos en vaso de papel para llevar",
+        "imageCredit": "Wikimedia Commons · Churros para llevar",
+        "content": "Frente al histórico **Arco de la Macarena** y el Parlamento de Andalucía, este pequeño quiosco familiar lleva décadas despachando algunos de los calentitos más baratos y auténticos de Sevilla. Aquí puedes elegir entre **calentitos de rueda** o **de papa** recién cortados en cartucho de papel a precios imbatibles (desde 1,30 €).\n\n**Cómo lo hacen los sevillanos:** compras tu cartucho de calentitos en el kiosko y te sientas en las terrazas de los bares vecinos —como el clásico Bar Plata— a pedir tu café o tu taza de chocolate. Recuerda madrugar porque funciona en horario de mañana (aprox. 07:30 a 12:30 h)."
+      }
+    ],
+    "tips": [
+      "En Sevilla pide «calentitos»: los de rueda son gruesos y crujientes; los de papa son más finos y blanditos.",
+      "La mayoría de quioscos callejeros solo abren por la mañana (hasta las 12:00–12:30 h); para merendar por la tarde ve a Bar El Comercio o Kukuchurro.",
+      "Los domingos y festivos de Navidad ve antes de las 10:00 h a Bar El Comercio si quieres evitar espera en la puerta."
+    ],
+    "faq": [
+      {
+        "q": "¿Cuál es la churrería más famosa del centro de Sevilla?",
+        "a": "Bar El Comercio (C/ Lineros, 9), abierto desde 1904 y uno de los pocos clásicos donde sirven churros de rueda y chocolate caliente tanto de mañana como de tarde."
+      },
+      {
+        "q": "¿Qué diferencia hay entre churros de rueda y de papa en Sevilla?",
+        "a": "Los de rueda se fríen en espiral grande y quedan gruesos y crujientes por fuera (similares a la porra); los de papa son más finos, suaves y tiernos."
+      },
+      {
+        "q": "¿Cuánto cuesta desayunar calentitos con chocolate en Sevilla?",
+        "a": "En quioscos tradicionales como la Macarena o Triana entre 3,50 € y 5 €; en mesa en Bar El Comercio entre 5 € y 7 € por persona."
+      }
+    ],
+    "cta": {
+      "partner": "Kukuchurro Sevilla",
+      "badge": "Web oficial",
+      "title": "Ver ubicación y horarios de Kukuchurro en Triana",
+      "description": "Consulta su carta de calentitos, chocolate a la taza y horario festivo en el corazón de Triana.",
+      "url": "https://kukuchurro.com/"
+    }
+  },
+  {
+    "id": "tol-churrerias-2026",
+    "city": "Toledo",
+    "category": "Gastronomía",
+    "slug": "mejores-churrerias-chocolate-con-churros-toledo",
+    "title": "Las mejores churrerías y sitios de chocolate con churros en Toledo",
+    "metaTitle": "Mejores churrerías y chocolate con churros en Toledo",
+    "metaDescription": "Dónde tomar el mejor chocolate con churros en Toledo: el histórico Kiosco Catalino en La Vega, obradores con chocolate en Zocodover y consejos para entrar en calor.",
+    "keyword": "mejores churrerias chocolate con churros toledo",
+    "publishedAt": "2026-12-23",
+    "readTime": "6 min de lectura",
+    "priceRange": "4 € – 7 € por persona",
+    "neighborhoods": [
+      "Parque de la Vega (Puerta de Bisagra)",
+      "Plaza de Zocodover",
+      "Casco Histórico"
+    ],
+    "excerpt": "Del mítico Kiosco Catalino en el Parque de la Vega a las cafeterías y obradores de Zocodover donde acompañar el chocolate caliente con churros o mazapán recién horneado.",
+    "image": "images/venues/tol-churros-hero.jpg",
+    "imageAlt": "Ruedas recién fritas de churros y porras artesanales en bandeja de churrería tradicional",
+    "imageCredit": "Wikimedia Commons · Churros y porras artesanales",
+    "intro": "Con el frío seco de la meseta en diciembre, pocas cosas reconfortan tanto tras subir las cuestas del Casco Histórico de Toledo como un **tazón de chocolate caliente con churros o porras crujientes**. Desde el legendario **Kiosco Catalino** junto a la Puerta de Bisagra hasta las cafeterías con vistas en **Plaza de Zocodover** —donde puedes combinar el chocolate con auténtico mazapán toledano—, aquí tienes las mejores paradas para desayunar o merendar en Toledo.",
+    "sections": [
+      {
+        "heading": "Kiosco Catalino (Parque de la Vega): el gran icono churrero de Toledo",
+        "venue": "Kiosco Catalino",
+        "location": "Parque de la Vega, C/ Cardenal Tavera, s/n · Junto a la Puerta de Bisagra",
+        "price": "Chocolate con churros o porras: ~4 € – 6 €",
+        "lat": 39.8634,
+        "lng": -4.0252,
+        "image": "images/venues/tol-churros-sec1.jpg",
+        "imageAlt": "Plato de churros dorados crujientes junto a una taza blanca de chocolate espeso",
+        "imageCredit": "Wikimedia Commons · Chocolate con churros tradicional",
+        "content": "Si preguntas a cualquier toledano dónde ir a por churros, la primera respuesta es siempre la misma: **Kiosco Catalino**, en el histórico **Parque de la Vega**, a un paso de la Puerta de Bisagra y a unos 10 minutos a pie bajando desde Zocodover por el Miradero. Es el referente intergeneracional de la ciudad tanto para desayunos de domingo como para meriendas de invierno.\n\nSirven **churros crujientes y porras esponjosas** recién hechos junto a un chocolate tradicional espeso pero fácil de tomar, con una amplia terraza exterior rodeada de árboles y vistas a las murallas. Se pide directamente en barra y conviene ir antes de las **10:30 h** en fin de semana para evitar las colas del desayuno."
+      },
+      {
+        "heading": "Plaza de Zocodover y Casco Histórico: chocolate caliente entre luces y mazapán",
+        "venue": "Obradores y cafeterías de Plaza de Zocodover (entorno Santo Tomé)",
+        "location": "Plaza de Zocodover y Calle del Comercio · Casco Histórico de Toledo",
+        "price": "Chocolate con churros o dulces artesanales: ~5 € – 7 €",
+        "lat": 39.8595,
+        "lng": -4.0213,
+        "image": "images/venues/tol-churros-sec2.jpg",
+        "imageAlt": "Porras artesanas recién hechas acompañadas de taza de chocolate caliente",
+        "imageCredit": "Wikimedia Commons · Porras y chocolate a la taza",
+        "content": "Si estás ya arriba en el Casco Histórico viendo el espectáculo de luz y sonido de **Zocodover** o el mercado de la Plaza del Ayuntamiento, no hace falta bajar de la muralla para entrar en calor. En la propia **Plaza de Zocodover** y las calles aledañas (como la Calle del Comercio) encontrarás cafeterías clásicas que sirven chocolate a la taza con churros durante toda la tarde.\n\nAdemás, los obradores históricos de **Mazapán Santo Tomé** permiten rematar la merienda con el maridaje más toledano posible: una taza de chocolate espeso acompañada de figuritas de mazapán o delicias recién horneadas."
+      },
+      {
+        "heading": "Chocolaterías clásicas del centro y truco para enlazar con tu ruta navideña",
+        "venue": "Chocolaterías del Casco Antiguo (eje Zocodover–Catedral)",
+        "location": "Eje Calle del Comercio – Hombre de Palo – Plaza del Ayuntamiento",
+        "price": "Merienda completa: ~4,50 € – 7 €",
+        "lat": 39.8577,
+        "lng": -4.0235,
+        "image": "images/venues/tol-churros-sec3.jpg",
+        "imageAlt": "Taza humeante de chocolate caliente denso de invierno",
+        "imageCredit": "Unsplash · Chocolate caliente artesanal",
+        "content": "Para cuadrar una jornada redonda en Toledo durante las vacaciones navideñas, la estrategia que mejor funciona es **desayunar en Kiosco Catalino** en el Parque de la Vega nada más aparcar junto a Safont o Bisagra, subir descansado en las escaleras mecánicas al Casco Histórico y reservar la tarde para merendar un **chocolate caliente en el entorno de Zocodover** justo antes del primer pase de luces de las 19:00 h.\n\nSi vas en sábado o domingo con niños, evita apurar hasta las 18:30 h para buscar mesa cubierta en el centro: entrar a merendar a las **17:15 h** te garantiza sitio caliente y te deja libre a tiempo para ver iluminarse la plaza."
+      }
+    ],
+    "tips": [
+      "Kiosco Catalino está en el Parque de la Vega (junto a Puerta de Bisagra), perfecto para desayunar antes de subir al Casco Histórico.",
+      "Los fines de semana y festivos de 10:00 a 12:00 h se forma cola en Kiosco Catalino: madruga un poco o ve a primera hora de la tarde.",
+      "Combina el chocolate caliente del centro con un par de piezas de mazapán artesano recién hecho en los obradores de Zocodover."
+    ],
+    "faq": [
+      {
+        "q": "¿Cuál es la churrería más famosa de Toledo?",
+        "a": "Kiosco Catalino, en el Parque de la Vega (junto a la Puerta de Bisagra), todo un clásico local para tomar chocolate con churros y porras."
+      },
+      {
+        "q": "¿Cuánto cuesta un chocolate con churros en Toledo?",
+        "a": "Entre 4 € y 6 € en Kiosco Catalino y entre 5 € y 7 € en cafeterías del entorno de Plaza de Zocodover."
+      },
+      {
+        "q": "¿Cómo llegar a Kiosco Catalino desde Plaza de Zocodover?",
+        "a": "Está a unos 10–15 minutos caminando cuesta abajo pasando por el Paseo del Miradero y la Puerta de Bisagra."
+      }
+    ],
+    "cta": {
+      "partner": "Turismo de Toledo",
+      "badge": "Guía oficial",
+      "title": "Planificar tu ruta navideña y gastronómica por Toledo",
+      "description": "Descubre horarios de monumentos, mercados de Navidad y rutas por el Casco Histórico de Toledo.",
+      "url": "https://turismo.toledo.es/"
+    }
+  },
+  {
     "id": "mad-finde-actual",
     "city": "Madrid",
     "category": "Este Fin de Semana",
