@@ -7,62 +7,12 @@
     <language>es-ES</language>
     <atom:link href="https://queplanhoy.es/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Las mejores churrerías y sitios de chocolate con churros en Madrid</title>
-      <link>https://queplanhoy.es/madrid/mejores-churrerias-chocolate-con-churros-madrid/</link>
-      <guid isPermaLink="true">https://queplanhoy.es/madrid/mejores-churrerias-chocolate-con-churros-madrid/</guid>
-      <description>Dónde tomar el mejor chocolate con churros y porras en Madrid: San Ginés, Chocolatería 1902 y Maestro Churrero, con precios, direcciones y trucos sin cola.</description>
-      <category>Madrid</category>
-      <pubDate>Wed, 23 Dec 2026 20:00:00 +0000</pubDate>
-      <enclosure url="https://queplanhoy.es/images/venues/mad-churros-hero.jpg" type="image/jpeg" length="234388" />
-      <media:content url="https://queplanhoy.es/images/venues/mad-churros-hero.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Las mejores churrerías y granjas de chocolate con churros en Barcelona</title>
-      <link>https://queplanhoy.es/barcelona/mejores-churrerias-chocolate-con-churros-barcelona/</link>
-      <guid isPermaLink="true">https://queplanhoy.es/barcelona/mejores-churrerias-chocolate-con-churros-barcelona/</guid>
-      <description>Dónde tomar el mejor chocolate con churros y suís en Barcelona: Granja La Pallaresa y Dulcinea en Petritxol, Xurreria Trébol y Xurreria Laietana.</description>
-      <category>Barcelona</category>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <enclosure url="https://queplanhoy.es/images/venues/bcn-churros-hero.jpg" type="image/jpeg" length="48380" />
-      <media:content url="https://queplanhoy.es/images/venues/bcn-churros-hero.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Las mejores churrerías y sitios de chocolate con churros en Valencia</title>
-      <link>https://queplanhoy.es/valencia/mejores-churrerias-chocolate-con-churros-valencia/</link>
-      <guid isPermaLink="true">https://queplanhoy.es/valencia/mejores-churrerias-chocolate-con-churros-valencia/</guid>
-      <description>Dónde tomar el mejor chocolate con churros y buñuelos de calabaza en Valencia: Santa Catalina, Horchatería Fabián, El Collado y El Contraste en Ruzafa.</description>
-      <category>Valencia</category>
-      <pubDate>Wed, 23 Dec 2026 18:00:00 +0000</pubDate>
-      <enclosure url="https://queplanhoy.es/images/venues/vlc-churros-hero.jpg" type="image/jpeg" length="173402" />
-      <media:content url="https://queplanhoy.es/images/venues/vlc-churros-hero.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Las mejores churrerías y sitios de chocolate con churros en Sevilla</title>
-      <link>https://queplanhoy.es/sevilla/mejores-churrerias-chocolate-con-churros-sevilla/</link>
-      <guid isPermaLink="true">https://queplanhoy.es/sevilla/mejores-churrerias-chocolate-con-churros-sevilla/</guid>
-      <description>Dónde tomar los mejores calentitos y chocolate con churros en Sevilla: Bar El Comercio (1904), Kukuchurro en Triana y Kiosko de la Macarena.</description>
-      <category>Sevilla</category>
-      <pubDate>Wed, 23 Dec 2026 17:00:00 +0000</pubDate>
-      <enclosure url="https://queplanhoy.es/images/venues/sev-churros-hero.jpg" type="image/jpeg" length="93718" />
-      <media:content url="https://queplanhoy.es/images/venues/sev-churros-hero.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Las mejores churrerías y sitios de chocolate con churros en Toledo</title>
-      <link>https://queplanhoy.es/toledo/mejores-churrerias-chocolate-con-churros-toledo/</link>
-      <guid isPermaLink="true">https://queplanhoy.es/toledo/mejores-churrerias-chocolate-con-churros-toledo/</guid>
-      <description>Dónde tomar el mejor chocolate con churros en Toledo: el histórico Kiosco Catalino en La Vega, obradores con chocolate en Zocodover y consejos para entrar en calor.</description>
-      <category>Toledo</category>
-      <pubDate>Wed, 23 Dec 2026 16:00:00 +0000</pubDate>
-      <enclosure url="https://queplanhoy.es/images/venues/tol-churros-hero.jpg" type="image/jpeg" length="196203" />
-      <media:content url="https://queplanhoy.es/images/venues/tol-churros-hero.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Qué hacer este fin de semana de Navidad en Madrid (25 al 27 de diciembre)</title>
       <link>https://queplanhoy.es/madrid/planes-este-fin-de-semana-madrid-que-hacer-hoy/</link>
       <guid isPermaLink="true">https://queplanhoy.es/madrid/planes-este-fin-de-semana-madrid-que-hacer-hoy/</guid>
       <description>Guía del 25 al 27 de diciembre en Madrid: qué está abierto el día de Navidad, Circo Price con Raluy Legacy, nieve en Matadero y pases de Cortylandia.</description>
       <category>Madrid</category>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:00:00 +0000</pubDate>
       <enclosure url="https://queplanhoy.es/images/venues/mad-finde25-hero.jpg" type="image/jpeg" length="221244" />
       <media:content url="https://queplanhoy.es/images/venues/mad-finde25-hero.jpg" medium="image" type="image/jpeg" />
     </item>
@@ -72,7 +22,7 @@
       <guid isPermaLink="true">https://queplanhoy.es/barcelona/planes-este-fin-de-semana-barcelona-que-hacer-hoy/</guid>
       <description>Guía del 25 al 27 de diciembre en Barcelona: Copa Nadal en el Port Vell, Nadal al Port abierto los tres días, Els Llums de Sant Pau y comercio el domingo 27.</description>
       <category>Barcelona</category>
-      <pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
       <enclosure url="https://queplanhoy.es/images/venues/bcn-finde25-hero.jpg" type="image/jpeg" length="155461" />
       <media:content url="https://queplanhoy.es/images/venues/bcn-finde25-hero.jpg" medium="image" type="image/jpeg" />
     </item>
@@ -82,7 +32,7 @@
       <guid isPermaLink="true">https://queplanhoy.es/valencia/planes-este-fin-de-semana-valencia-que-hacer-hoy/</guid>
       <description>Del 25 al 27 de diciembre en Valencia: Mercado de Navidad y Belén viviente en la Ciudad de las Artes, estreno de Expojove el 26 y Feria de Atracciones.</description>
       <category>Valencia</category>
-      <pubDate>Mon, 21 Dec 2026 13:00:00 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 18:00:00 +0000</pubDate>
       <enclosure url="https://queplanhoy.es/images/venues/vlc-finde25-hero.jpg" type="image/jpeg" length="93060" />
       <media:content url="https://queplanhoy.es/images/venues/vlc-finde25-hero.jpg" medium="image" type="image/jpeg" />
     </item>
@@ -92,7 +42,7 @@
       <guid isPermaLink="true">https://queplanhoy.es/sevilla/planes-este-fin-de-semana-sevilla-que-hacer-hoy/</guid>
       <description>Guía del 25 al 27 de diciembre en Sevilla: horarios de Setalandia en Navidad, videomapping en Plaza de San Francisco, luces de la Avenida y mercados.</description>
       <category>Sevilla</category>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 17:00:00 +0000</pubDate>
       <enclosure url="https://queplanhoy.es/images/venues/sev-finde25-hero.jpg" type="image/jpeg" length="355244" />
       <media:content url="https://queplanhoy.es/images/venues/sev-finde25-hero.jpg" medium="image" type="image/jpeg" />
     </item>
@@ -102,9 +52,59 @@
       <guid isPermaLink="true">https://queplanhoy.es/toledo/planes-este-fin-de-semana-toledo-que-hacer-hoy/</guid>
       <description>Del 25 al 27 de diciembre en Toledo: luces y música en Zocodover, Circo de la Navidad gratis, ballet El Lago de los Cisnes y apertura de Puy du Fou el 26 y 27.</description>
       <category>Toledo</category>
-      <pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
       <enclosure url="https://queplanhoy.es/images/venues/tol-finde25-hero.jpg" type="image/jpeg" length="145816" />
       <media:content url="https://queplanhoy.es/images/venues/tol-finde25-hero.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Las mejores churrerías y sitios de chocolate con churros en Madrid</title>
+      <link>https://queplanhoy.es/madrid/mejores-churrerias-chocolate-con-churros-madrid/</link>
+      <guid isPermaLink="true">https://queplanhoy.es/madrid/mejores-churrerias-chocolate-con-churros-madrid/</guid>
+      <description>Dónde tomar el mejor chocolate con churros y porras en Madrid: San Ginés, Chocolatería 1902 y Maestro Churrero, con precios, direcciones y trucos sin cola.</description>
+      <category>Madrid</category>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 +0000</pubDate>
+      <enclosure url="https://queplanhoy.es/images/venues/mad-churros-hero.jpg" type="image/jpeg" length="234388" />
+      <media:content url="https://queplanhoy.es/images/venues/mad-churros-hero.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Las mejores churrerías y granjas de chocolate con churros en Barcelona</title>
+      <link>https://queplanhoy.es/barcelona/mejores-churrerias-chocolate-con-churros-barcelona/</link>
+      <guid isPermaLink="true">https://queplanhoy.es/barcelona/mejores-churrerias-chocolate-con-churros-barcelona/</guid>
+      <description>Dónde tomar el mejor chocolate con churros y suís en Barcelona: Granja La Pallaresa y Dulcinea en Petritxol, Xurreria Trébol y Xurreria Laietana.</description>
+      <category>Barcelona</category>
+      <pubDate>Wed, 23 Dec 2026 14:00:00 +0000</pubDate>
+      <enclosure url="https://queplanhoy.es/images/venues/bcn-churros-hero.jpg" type="image/jpeg" length="48380" />
+      <media:content url="https://queplanhoy.es/images/venues/bcn-churros-hero.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Las mejores churrerías y sitios de chocolate con churros en Valencia</title>
+      <link>https://queplanhoy.es/valencia/mejores-churrerias-chocolate-con-churros-valencia/</link>
+      <guid isPermaLink="true">https://queplanhoy.es/valencia/mejores-churrerias-chocolate-con-churros-valencia/</guid>
+      <description>Dónde tomar el mejor chocolate con churros y buñuelos de calabaza en Valencia: Santa Catalina, Horchatería Fabián, El Collado y El Contraste en Ruzafa.</description>
+      <category>Valencia</category>
+      <pubDate>Wed, 23 Dec 2026 13:00:00 +0000</pubDate>
+      <enclosure url="https://queplanhoy.es/images/venues/vlc-churros-hero.jpg" type="image/jpeg" length="173402" />
+      <media:content url="https://queplanhoy.es/images/venues/vlc-churros-hero.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Las mejores churrerías y sitios de chocolate con churros en Sevilla</title>
+      <link>https://queplanhoy.es/sevilla/mejores-churrerias-chocolate-con-churros-sevilla/</link>
+      <guid isPermaLink="true">https://queplanhoy.es/sevilla/mejores-churrerias-chocolate-con-churros-sevilla/</guid>
+      <description>Dónde tomar los mejores calentitos y chocolate con churros en Sevilla: Bar El Comercio (1904), Kukuchurro en Triana y Kiosko de la Macarena.</description>
+      <category>Sevilla</category>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://queplanhoy.es/images/venues/sev-churros-hero.jpg" type="image/jpeg" length="93718" />
+      <media:content url="https://queplanhoy.es/images/venues/sev-churros-hero.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Las mejores churrerías y sitios de chocolate con churros en Toledo</title>
+      <link>https://queplanhoy.es/toledo/mejores-churrerias-chocolate-con-churros-toledo/</link>
+      <guid isPermaLink="true">https://queplanhoy.es/toledo/mejores-churrerias-chocolate-con-churros-toledo/</guid>
+      <description>Dónde tomar el mejor chocolate con churros en Toledo: el histórico Kiosco Catalino en La Vega, obradores con chocolate en Zocodover y consejos para entrar en calor.</description>
+      <category>Toledo</category>
+      <pubDate>Wed, 23 Dec 2026 11:00:00 +0000</pubDate>
+      <enclosure url="https://queplanhoy.es/images/venues/tol-churros-hero.jpg" type="image/jpeg" length="196203" />
+      <media:content url="https://queplanhoy.es/images/venues/tol-churros-hero.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Nochevieja 2026 en Madrid: campanadas en Sol, Preuvas, fiestas y metro</title>
