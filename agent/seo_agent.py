@@ -1225,16 +1225,20 @@ def run_tuesday_scheduled_articles() -> list:
 
 
 def run_thursday_scheduled_articles() -> list:
-  """Publica el jueves el siguiente lote temático pendiente (p.ej. Nochevieja 2026) sin duplicar lotes anteriores."""
+  """Publica el jueves el siguiente lote temático pendiente (p.ej. Nochevieja 2026 o CAHH Valencia tras Reyes) sin duplicar lotes anteriores."""
   candidate_files = [
-      "scheduled_thursday_articles.json",
-      "scheduled_thursday_nochevieja_articles.json",
+      ("scheduled_thursday_articles.json", None),
+      ("scheduled_thursday_nochevieja_articles.json", None),
+      ("scheduled_thursday_hortensia_herrero_valencia.json", date(2027, 1, 7)),
   ]
   existing_articles = load_json(ARTICLES_FILE)
   existing_slugs = {a.get("slug") for a in existing_articles}
-  today_str = date.today().isoformat()
+  today_d = date.today()
+  today_str = today_d.isoformat()
   published = []
-  for fname in candidate_files:
+  for fname, min_date in candidate_files:
+    if min_date is not None and today_d < min_date:
+      continue
     sched_path = os.path.join(BASE_DIR, "data", fname)
     if not os.path.exists(sched_path):
       continue
