@@ -4,40 +4,64 @@
     "city": "Madrid",
     "category": "Gastronomía",
     "slug": "mejores-roscones-de-reyes-madrid-2027",
-    "title": "Los mejores roscones de Reyes en Madrid 2027: 5 obradores imprescindibles, precios y cuándo encargar",
-    "metaTitle": "Mejores roscones de Reyes en Madrid 2027: 5 obradores y precios | QuePlanHoy",
-    "metaDescription": "Guía completa de los 5 mejores roscones de Reyes artesanales en Madrid en 2027: La Duquesita, El Horno de Babette, Pan.Delirio, La Mallorquina y Moulin Chocolat. Precios reales y reservas.",
+    "title": "Los mejores roscones de Reyes en Madrid 2027: ganadores oficiales, precios y obradores imprescindibles",
+    "metaTitle": "Mejores roscones de Reyes en Madrid 2027: ganadores oficiales y precios | QuePlanHoy",
+    "metaDescription": "Los 5 mejores roscones de Reyes en Madrid en 2027 según el palmarés oficial (Gastroactitud): Marea Bread (Ganador 2027), Doble Uve Obrador (2026), La Duquesita (2025), Babette y La Mallorquina.",
     "keyword": "mejores roscones de reyes madrid 2027",
     "publishedAt": "2026-12-28",
     "readTime": "8 min",
     "priceRange": "Desde 22 €",
     "neighborhoods": [
+      "Hortaleza",
+      "Retiro",
       "Justicia",
       "Salamanca",
-      "Chamberí",
-      "Sol",
-      "Retiro"
+      "Sol"
     ],
-    "excerpt": "Los 5 obradores donde acertar sí o sí con el roscón de Reyes en Madrid este 2027: análisis de masa, rellenos, precios por peso, fechas límite de encargo y dónde comprarlo sin reserva.",
+    "excerpt": "Del ganador oficial del IX Campeonato de Madrid 2027 (Marea Bread) a Doble Uve Obrador, La Duquesita, Babette y La Mallorquina: palmarés real, precios y qué hace único a cada uno.",
     "image": "images/venues/mad-roscon-hero.jpg",
     "imageAlt": "Roscón de Reyes artesanal recién horneado con naranja confitada y azúcar perlado en Madrid",
     "imageCredit": "El Horno de Babette",
-    "intro": "En Madrid, elegir bien el roscón de Reyes se ha convertido casi en un deporte de invierno. A partir del 26 de diciembre los grandes obradores artesanales abren sus cupos de reserva y, cuando llega el 4 o el 5 de enero, los mejores cuelgan el cartel de agotado antes de mediodía. Para que no acabes improvisando con un bollo industrial reseco, hemos seleccionado cinco obradores madrileños con estilos muy distintos —del brioche clásico de confitería centenaria a la fermentación lenta de masa madre o el salvavidas sin reserva en plena Puerta del Sol— con precios orientativos por tamaño, tipo de relleno y trucos prácticos para recogerlo sin pasar una hora de cola.",
+    "intro": "Cada diciembre, el **Campeonato al Mejor Roscón de Reyes Artesano de Madrid** (organizado por Gastroactitud en la Casa de la Panadería de la Plaza Mayor, con jurado presidido por Paco Torreblanca) marca el listón real de la temporada. En esta guía reunimos a los **tres campeones oficiales consecutivos (2027, 2026 y 2025)** junto a dos iconos madrileños imprescindibles —un referente de masa madre y el gran clásico de la Puerta del Sol—, con precios verificados, direcciones y lo que diferencia a cada obrador.",
     "sections": [
       {
-        "heading": "1. La Duquesita (Oriol Balaguer): el equilibrio clásico imbatible en Justicia",
+        "heading": "1. Marea Bread (Ganador oficial 2027): fermentación de 3 días y glaseado de yuzu",
+        "venue": "Marea Bread",
+        "location": "Calle de Oña, 125 (Virgen del Cortijo / Sanchinarro, Hortaleza)",
+        "price": "28 € (formato estándar de 500 g sin relleno)",
+        "lat": 40.4867,
+        "lng": -3.6612,
+        "image": "images/venues/mad-roscon-marea.jpg",
+        "imageAlt": "Roscón de Reyes artesanal de Marea Bread ganador oficial del campeonato de Madrid 2027",
+        "imageCredit": "Campeonato Mejor Roscón de Reyes de Madrid (Marea Bread)",
+        "content": "El obrador de Miguel Ángel Castro en Hortaleza —que ya venía de subir al podio el año anterior con el 3.º puesto y de brillar en certámenes internacionales de panettone— se ha coronado **Ganador oficial del IX Campeonato al Mejor Roscón Artesano de Madrid (Reyes 2027)**, por delante de La Crujiente (2.º) y Panda Tokio (3.º).\n\nSu roscón destaca por un proceso minucioso de **tres días con doble fermentación**, una técnica japonesa de cocción que deja una miga extraordinariamente jugosa y elástica, agua de azahar natural, ralladura de cítricos y un sutil **glaseado de yuzu fresco** acompañado de almendra laminada. Se vende en formato de 500 gramos sin relleno por 28 €; tras el premio la demanda se ha disparado, así que conviene comprobar disponibilidad y horarios en su web o perfil antes de desplazarte."
+      },
+      {
+        "heading": "2. Doble Uve Obrador (Ganador oficial 2026): alta panadería junto al Retiro",
+        "venue": "Doble Uve Obrador",
+        "location": "Calle de Antonio Arias, 5 (Barrio de Ibiza / Retiro · Metro: Sainz de Baranda / Ibiza)",
+        "price": "Desde ~30 € (500 g tradicional) · Formato individual desde ~4 €",
+        "lat": 40.4178,
+        "lng": -3.6725,
+        "image": "images/venues/mad-roscon-dobleuve.jpg",
+        "imageAlt": "Roscón de Reyes artesanal en caja oficial de Doble Uve Obrador en el barrio de Retiro",
+        "imageCredit": "Doble Uve Obrador",
+        "content": "Dirigido por la pastelera Paloma Silvestrin, **Doble Uve Obrador** conquistó el **primer premio oficial en la edición de Reyes 2026** y se mantiene como uno de los roscones más finos y equilibrados de todo Madrid. Su masa brioche fermenta lentamente con mantequilla de primera, ralladura fresca de naranja y limón y un toque comedido de azahar que deja brillar la textura ligera de la miga.\n\nLo coronan con dados de naranja confitada casera, almendra y azúcar perlado —sin fruta escarchada artificial— y ofrecen tanto la pieza tradicional de medio kilo (~30 €) como **formatos individuales (~4 €)**, ideales si quieres probarlo antes de decidirte por el grande. Su ubicación junto al Retiro lo convierte en una parada comodísima."
+      },
+      {
+        "heading": "3. La Duquesita (Ganador oficial 2025): el equilibrio clásico de Oriol Balaguer",
         "venue": "La Duquesita",
-        "location": "Calle de Fernando VI, 2 (Metro: Alonso Martínez / Chueca)",
+        "location": "Calle de Fernando VI, 2 (Justicia · Metro: Alonso Martínez / Chueca)",
         "price": "Sin relleno desde ~22 € (pequeño) · Con nata, trufa o crema tostada desde ~32 €",
         "lat": 40.4254,
         "lng": -3.6974,
         "image": "images/venues/mad-roscon-sec1.jpg",
         "imageAlt": "Roscón de Reyes tradicional de La Duquesita en la calle Fernando VI de Madrid",
         "imageCredit": "La Duquesita",
-        "content": "La histórica confitería de 1914 recuperada por Oriol Balaguer firma, año tras año, uno de los roscones más redondos y equilibrados de la capital. Su secreto está en una masa brioche trabajada con mantequilla de alta calidad, fermentación pausada y un aroma muy limpio a agua de azahar natural que no resulta artificial ni empalagoso. A diferencia de otros roscones donde la fruta escarchada acaba apartada en el plato, aquí utilizan naranja y calabazate confitados de verdad que se integran perfectamente con el azúcar perlado.\n\nLo preparan en varios tamaños (desde individual y pequeño hasta familiar) y en cuatro versiones: sin relleno, con nata fresca montada al momento, con trufa de chocolate o con crema tostada. **Truco para no hacer cola:** el 4 y el 5 de enero las filas en Fernando VI dan la vuelta a la esquina desde las 9:00 h; conviene encargar online o en tienda antes del 2 de enero y pedir recogida a primera hora de la mañana o justo tras la comida (15:30–16:30 h)."
+        "content": "La centenaria confitería de 1914 al frente de Oriol Balaguer se alzó con el título de **Mejor Roscón de Reyes de Madrid en la edición 2025** (por delante de Madreamiga y CientoTreintaGrados) y sigue siendo la gran referencia para quienes buscan el equilibrio clásico de pastelería de lujo.\n\nSu brioche de fermentación prolongada ofrece un aroma muy limpio a azahar y naranja confitada de verdad, y está disponible tanto sin relleno como con **nata montada al momento, trufa de chocolate o crema tostada**. En los días previos a Reyes se forman filas en Fernando VI desde primera hora, por lo que merece la pena organizarse con margen."
       },
       {
-        "heading": "2. El Horno de Babette: la miga más aireada con fermentación natural",
+        "heading": "4. El Horno de Babette: la miga más aireada con fermentación natural",
         "venue": "El Horno de Babette",
         "location": "Calle de Ayala, 79 / Joaquín Costa, 27 / Orellana, 16 (varias tiendas en Madrid)",
         "price": "Formato 530 g sin relleno ~29,95 € · Tarrina de nata fresca aparte disponible",
@@ -46,22 +70,10 @@
         "image": "images/venues/mad-roscon-sec2.jpg",
         "imageAlt": "Corte esponjoso del roscón de Reyes de masa madre de El Horno de Babette en Madrid",
         "imageCredit": "El Horno de Babette",
-        "content": "Si eres de los que juzga un roscón abriéndolo con las manos para mirar la miga, el de Beatriz Echeverría en El Horno de Babette juega en otra liga. Su receta huye de los rellenos pesados y de la fruta escarchada clásica para centrarse al 100 % en una masa de fermentación muy larga, con alveolado ligero, mantequilla fresca, ralladura natural de cítricos y una cobertura crujiente de almendra fileteada y azúcar humedecido en azahar.\n\nAl tener varias tiendas repartidas por Salamanca, El Viso y Justicia, la logística de recogida es mucho más cómoda que en obradores con un único local. Además, en lugar de rellenarlo con horas de antelación (lo que acaba reblandeciendo la base), ofrecen tarrinas de nata fresca montada aparte para que cada comensal se sirva a su gusto en casa. Reserva en su web seleccionando tienda y franja horaria antes del 2 de enero porque sus cupos para el día 5 vuelan."
+        "content": "El obrador de Beatriz Echeverría es parada fija para los puristas de la panadería artesanal que valoran la miga por encima de todo. Su roscón prescinde de la fruta escarchada clásica para lucir una masa de fermentación larga con alveolado ligero, mantequilla fresca, ralladura natural de cítricos y almendra fileteada.\n\nAl contar con varias tiendas repartidas por Salamanca, El Viso y Justicia, la recogida resulta muy ágil. Además, ofrecen **tarrina de nata fresca aparte** para rellenar cada porción en el momento de servir sin humedecer el brioche."
       },
       {
-        "heading": "3. Pan.Delirio: más de 72 horas de elaboración y masa premiada en Salamanca",
-        "venue": "Pan.Delirio",
-        "location": "Calle de Juan Bravo, 21 / Profesor Waksman, 8 / Naranjo, 7 (Madrid)",
-        "price": "1/2 kg sin relleno ~26 € · 1 kg sin relleno ~46 € (nata aparte opcional)",
-        "lat": 40.4326,
-        "lng": -3.6845,
-        "image": "images/venues/mad-roscon-sec3.jpg",
-        "imageAlt": "Roscón de Reyes artesanal de fermentación lenta de Pan.Delirio en el barrio de Salamanca",
-        "imageCredit": "Pan.Delirio",
-        "content": "Ganador en varias ocasiones de los principales certámenes madrileños, el roscón de Javier Cocheteux en Pan.Delirio es un auténtico ejercicio de paciencia panadera: más de tres días de proceso combinando masa madre, harina molida a la piedra, aceite de oliva virgen extra, mantequilla, miel ecológica y ralladura fresca de naranja y limón. El resultado es un bollo extraordinariamente aromático y húmedo que aguanta tierno incluso al día siguiente sin endurecerse.\n\nLo elaboran principalmente en formatos de medio kilo (ideal para 4–6 personas) y un kilo (para mesas grandes de 8–10 comensales), y se caracteriza por no llevar nada de fruta escarchada —solo almendra y azúcar—. Una gran ventaja frente a otros obradores es que **también ofrecen envío a domicilio en Madrid** si lo compras con margen en su tienda online, además de recogida en sus tres locales."
-      },
-      {
-        "heading": "4. La Mallorquina: el mito castizo de Sol y el mejor salvavidas sin reserva",
+        "heading": "5. La Mallorquina: el mito castizo de Sol y salvavidas sin reserva",
         "venue": "Pastelería La Mallorquina",
         "location": "Puerta del Sol, 8 / Calle de Velázquez, 39 / Glorieta de Quevedo, 2",
         "price": "Desde ~24 € (pequeño sin relleno) · ~32–44 € (mediano/grande con nata o trufa)",
@@ -70,137 +82,125 @@
         "image": "images/venues/mad-roscon-ig-extra.jpg",
         "imageAlt": "Roscón de Reyes tradicional de Pastelería La Mallorquina en la Puerta del Sol de Madrid",
         "imageCredit": "Wikimedia Commons (CC BY-SA)",
-        "content": "Fundada en 1894 en la esquina más transitada de la Puerta del Sol, La Mallorquina representa el sabor del roscón madrileño de toda la vida: bollo tierno, generoso de azúcar perlado y fruta escarchada brillante, y una nata montada muy golosa que lleva generaciones protagonizando los desayunos del 6 de enero en la capital.\n\nSu gran baza práctica es que **hornean y rellenan tandas de forma continua durante todo el 4 y el 5 de enero**, así que es tu mejor plan B si se te ha pasado la fecha de reserva en otros obradores. Si vas sin encargo el día 5, acércate antes de las 11:00 h o prueba en sus locales de Velázquez (39) o Quevedo (2), donde las colas avanzan bastante más rápido que en la Puerta del Sol."
-      },
-      {
-        "heading": "5. Moulin Chocolat: alta pastelería frente al Retiro con trufa y nata memorables",
-        "venue": "Moulin Chocolat",
-        "location": "Calle de Alcalá, 77 (Metro: Retiro L2 / Príncipe de Vergara)",
-        "price": "Sin relleno desde ~24–28 € · Con nata, trufa o crema tostada desde ~34–38 €",
-        "lat": 40.4209,
-        "lng": -3.6865,
-        "image": "images/venues/mad-roscon-sec5.jpg",
-        "imageAlt": "Corte de roscón de Reyes artesanal relleno de trufa de chocolate y naranja confitada",
-        "imageCredit": "Obrador artesanal",
-        "content": "El obrador de Ricardo Vélez —uno de los grandes maestros chocolateros de España— frente al Parque del Retiro es parada obligatoria si en tu casa el roscón se pide **relleno de trufa o nata**. Para la masa emplean auténtica agua de azahar sevillana de Luca de Tena, ralladura de cítricos y mantequilla de primera, logrando un brioche sedoso que equilibra a la perfección sus rellenos.\n\nSu roscón de trufa elaborada con chocolate Valrhona es probablemente el más adictivo de Madrid para los chocolateros, y también preparan versiones con nata fresca o crema de yema tostada. Como el local de Alcalá es pequeño y la producción muy cuidada, conviene reservar en tienda o web en cuanto acabe Nochevieja y aprovechar la recogida para dar un paseo invernal por el Retiro."
+        "content": "Abierta desde 1894 en la esquina de la Puerta del Sol, La Mallorquina encarna el sabor del roscón madrileño de toda la vida: bollo tierno, generoso de azúcar perlado y fruta escarchada brillante, y una nata montada muy golosa.\n\nSu gran ventaja práctica es que **hornean y rellenan tandas de forma continua durante todo el día**, convirtiéndose en la mejor opción si te pilla el 5 de enero sin encargo previo. Para evitar las mayores colas de Sol, acércate a primera hora de la mañana o prueba en sus locales de Velázquez (39) o Quevedo (2)."
       }
     ],
     "tips": [
-      "Reserva antes del 2 de enero en La Duquesita, Babette, Pan.Delirio y Moulin Chocolat: los cupos de recogida del día 5 suelen agotarse 72 horas antes.",
-      "Si compras el roscón el día 4 para desayunar el 6, cómpralo sin relleno (o con la nata aparte) y guárdalo bien cerrado en su caja a temperatura ambiente, nunca en la nevera porque el frío reseca la miga.",
-      "Para evitar esperas de más de 40 minutos en tienda el día 5, elige recogida entre las 9:00 y las 10:30 h o a primera hora de la tarde, antes de que empiecen los cortes de tráfico de la Cabalgata."
+      "Otros nombres muy bien valorados en el podio reciente del Campeonato de Madrid son La Crujiente (2.º puesto en 2026 y 2027), Panda Tokio (3.º en 2027), Madreamiga (2.º en 2025) y ganadores históricos como Pan.Delirio o Moulin Chocolat.",
+      "Si compras el roscón sin relleno el día antes, guárdalo bien cerrado en su caja a temperatura ambiente, nunca en la nevera porque el frío reseca la miga.",
+      "Para recoger tu roscón el 5 de enero sin toparte con cortes de tráfico de la Cabalgata, hazlo siempre por la mañana antes de las 14:00 h."
     ],
     "faq": [
       {
-        "q": "¿Cuánto cuesta un buen roscón de Reyes artesanal en Madrid en 2027?",
-        "a": "Un roscón artesanal de medio kilo (4–6 raciones) sin relleno cuesta entre 22 € y 30 € en los mejores obradores de Madrid, y entre 32 € y 46 € si es de 1 kg o va relleno de nata fresca o trufa."
+        "q": "¿Cuál es el Mejor Roscón de Reyes de Madrid 2027 según el concurso oficial?",
+        "a": "El ganador oficial del IX Campeonato al Mejor Roscón de Reyes Artesano de Madrid (Gastroactitud, fallado en diciembre de 2026 para Reyes 2027) es Marea Bread (C/ Oña, 125), seguido de La Crujiente y Panda Tokio."
       },
       {
-        "q": "¿Dónde comprar roscón de Reyes en Madrid sin reserva el 5 de enero?",
-        "a": "La Mallorquina (Puerta del Sol, Velázquez y Quevedo) saca horneados continuos durante todo el día sin reserva previa, aunque conviene acercarse antes de las 11:00 h para elegir tamaño y relleno."
+        "q": "¿Cuánto cuesta un roscón de Reyes premiado en Madrid?",
+        "a": "El formato estándar de 500 g sin relleno cuesta 28 € en Marea Bread, ~30 € en Doble Uve Obrador y desde 22–29,95 € en La Duquesita o El Horno de Babette."
       }
     ],
-    "cta": "¿Ya tienes fichado tu obrador? Enlaza la recogida del roscón con nuestra guía de la Cabalgata de Reyes 2027 en Madrid y las mejores churrerías de la ciudad."
+    "cta": "Enlaza la recogida de tu roscón con nuestra guía de la Cabalgata de Reyes 2027 en Madrid y las mejores churrerías de la ciudad."
   },
   {
     "id": "bcn-roscones-reyes-2027",
     "city": "Barcelona",
     "category": "Gastronomía",
     "slug": "mejores-roscones-de-reyes-barcelona-2027",
-    "title": "Los mejores tortells de Reis en Barcelona 2027: 5 obradores imprescindibles, precios y encargos",
-    "metaTitle": "Mejores tortells de Reis en Barcelona 2027: 5 pastelerías y precios | QuePlanHoy",
-    "metaDescription": "Dónde comprar el mejor tortell de Reis artesanal en Barcelona en 2027: Pastisseria Escribà, Oriol Balaguer, Hofmann, Pastisseria Canal y L'Atelier. Precios de mazapán y nata, horarios y reservas.",
+    "title": "Los mejores tortells de Reis en Barcelona 2027: ganadores oficiales de Catalunya, precios y obradores",
+    "metaTitle": "Mejores tortells de Reis en Barcelona 2027: ganadores oficiales y precios | QuePlanHoy",
+    "metaDescription": "Dónde comprar el mejor tortell de Reis en Barcelona en 2027 según el palmarés oficial (Panàtics): L'Atelier Barcelona, Forn Vallespir, Pastisseria Natcha, Canal y Escribà.",
     "keyword": "mejores tortells de reis barcelona 2027",
     "publishedAt": "2026-12-28",
     "readTime": "8 min",
-    "priceRange": "Desde 18 €",
+    "priceRange": "Desde 22 €",
     "neighborhoods": [
-      "El Born",
-      "Eixample",
-      "Sarrià-Sant Gervasi",
-      "Gran Via",
-      "Sant Gervasi"
+      "L'Eixample",
+      "Sants",
+      "Sarrià",
+      "Sant Gervasi",
+      "Gran Via"
     ],
-    "excerpt": "Los 5 obradores de referencia en Barcelona para encargar el tortell de Reis este 2027: del clásico de mazapán premiado a versiones de brioche con nata fresca, precios reales y cómo evitar colas.",
+    "excerpt": "Los ganadores oficiales del concurso Millor Tortell de Reis de Catalunya (Panàtics) y los obradores históricos de Barcelona: mazapán tradicional, versiones creativas y precios reales.",
     "image": "images/venues/bcn-roscon-hero.jpg",
     "imageAlt": "Tortell de Reis artesanal con fruta confitada y azúcar en Barcelona",
     "imageCredit": "Pastisseria Escribà",
-    "intro": "En Barcelona, el 6 de enero gira alrededor del **tortell de Reis**: a diferencia del resto de España, la receta tradicional catalana lleva en su interior un cordón de mazapán artesano de almendra horneado junto al brioche, coronado con fruta confitada brillante y piñones. Aun así, cada vez más barceloneses apuestan también por la nata montada al momento, la trufa o las versiones creativas de alta pastelería. Aquí tienes los cinco obradores imprescindibles de la ciudad para acertar en 2027, con precios orientativos, especialidades y consejos para no quedarte sin reserva.",
+    "intro": "En Barcelona, el referente oficial de cada campaña es el concurso **Millor Tortell de Reis de Catalunya** (organizado por la plataforma Panàtics), que premia tanto la categoría **Clàssic** (brioche tradicional con mazapán de almendra y fruta confitada) como la categoría **Creatiu**. Hemos actualizado nuestra selección con los **ganadores oficiales más recientes** y los obradores imprescindibles de la ciudad para acertar seguro este 6 de enero.",
     "sections": [
       {
-        "heading": "1. Pastisseria Escribà: más de un siglo de oficio en Gran Via y La Rambla",
-        "venue": "Pastisseria Escribà",
-        "location": "Gran Via de les Corts Catalanes, 546 (Eixample) y La Rambla, 83",
-        "price": "Desde ~25 € (pequeño) hasta ~45 € (familiar de 8–10 raciones)",
-        "lat": 41.3837,
-        "lng": 2.1592,
-        "image": "images/venues/bcn-roscon-sec1.jpg",
-        "imageAlt": "Elaboración tradicional de tortells de Reis en Pastisseria Escribà de Barcelona",
-        "imageCredit": "Pastisseria Escribà",
-        "content": "Hablar de Reyes en Barcelona es hablar de la familia Escribà. Su obrador centenario prepara uno de los tortells clásicos más reconocibles de la ciudad: brioche muy esponjoso, mazapán suave elaborado con almendra seleccionada —nunca reseco— y una decoración cuidada de cerezas, naranja y melón confitado.\n\nAdemás del tradicional de mazapán, despachan versiones de nata montada fresca, trufa de chocolate y cabello de ángel en varios tamaños (desde 4 hasta 10 raciones). **Consejo práctico:** su tienda online permite reservar con recogida rápida en Gran Via o La Rambla; hacerlo antes del 3 de enero te ahorra la gran cola del día 5 por la mañana."
-      },
-      {
-        "heading": "2. Oriol Balaguer: precisión de alta pastelería en Sarrià y Les Corts",
-        "venue": "Pastelería Oriol Balaguer",
-        "location": "Plaça de Sant Gregori Taumaturg, 2 / Travessera de les Corts, 340",
-        "price": "Pequeño desde ~18 € · Mediano 500 g desde ~28–34 € (mazapán o nata)",
-        "lat": 41.3945,
-        "lng": 2.1422,
-        "image": "images/venues/bcn-roscon-sec2.jpg",
-        "imageAlt": "Tortell de Reis artesanal de masa brioche con naranja confitada y almendra",
-        "imageCredit": "Oriol Balaguer",
-        "content": "Oriol Balaguer traslada la delicadeza de su pastelería de autor a un tortell sorprendentemente ligero, poco dulce y con un perfume cítrico y de azahar muy equilibrado. Es una apuesta segura si buscas una masa que no resulte pesada tras la comida de Reyes y un mazapán finísimo que se funde en boca.\n\nTambién ofrecen opción de nata montada al momento, crema quemada y trufa, siempre con figurita de cerámica y corona dorada. Las tiendas de Sant Gregori Taumaturg y Travessera de les Corts tienen mucha demanda vecinal, por lo que conviene llamar o encargar en web antes del 2 de enero."
-      },
-      {
-        "heading": "3. Pastelería Hofmann (El Born): el brioche más deseado de Barcelona",
-        "venue": "Pastelería Hofmann",
-        "location": "Carrer dels Flassaders, 44 (El Born · Metro: Jaume I L4)",
-        "price": "Desde ~39 € (clásico mazapán o nata) hasta ~52 € (ediciones limitadas)",
-        "lat": 41.3853,
-        "lng": 2.1823,
-        "image": "images/venues/bcn-roscon-sec3.jpg",
-        "imageAlt": "Tortell de Reis tradicional catalán relleno de mazapán con fruta escarchada",
-        "imageCredit": "Wikimedia Commons (CC BY-SA)",
-        "content": "Famosa por sus croissants de mascarpone, la escuela y pastelería Hofmann despliega cada enero uno de los tortells más fotografiados y buscados de Barcelona. Su masa brioche de fermentación prolongada con mantequilla de primera tiene una textura casi de nube y un equilibrio impecable entre el toque cítrico y el relleno.\n\nJunto al clásico de mazapán y el de nata fresca, cada temporada lanzan una edición especial limitada (habitualmente con gianduja, praliné de avellana o pistacho) que se agota días antes de Reyes. Al estar en una calle peatonal estrecha del Born, reserva tu franja online y recógelo el día 5 por la mañana antes de los cortes de la Cavalcada."
-      },
-      {
-        "heading": "4. Pastisseria Canal: el rey del tortell clásico en Sant Gervasi",
-        "venue": "Pastisseria Canal",
-        "location": "Carrer de Muntaner, 566 / Carrer de Calvet, 15 (Sant Gervasi)",
-        "price": "Desde ~28 € (pequeño) · ~38–48 € (mediano/grande de mazapán o nata)",
-        "lat": 41.4048,
-        "lng": 2.1387,
-        "image": "images/venues/bcn-roscon-sec4.jpg",
-        "imageAlt": "Tortell de Reis tradicional de mazapán y fruta confitada en obrador de Barcelona",
-        "imageCredit": "Obrador artesanal",
-        "content": "Elegida en varias ediciones como el **Mejor Tortell Clàssic de Catalunya**, Pastisseria Canal (con Toni Vera al frente del obrador) es la referencia absoluta si buscas la versión ortodoxa catalana llevada a la perfección. Su brioche se trabaja con fermentaciones lentas y mantequilla aromática, el mazapán es húmedo y generoso, y la fruta confitada está cortada y glaseada con mimo.\n\nSus dos locales en la zona alta (Muntaner y Calvet) funcionan como un reloj suizo los días 4 y 5 de enero, aunque el volumen de encargos es enorme. Si quieres asegurar el tamaño familiar de 8–10 personas, haz el pedido antes del 2 de enero."
-      },
-      {
-        "heading": "5. L'Atelier Barcelona: el tortell de autor y el célebre «Roscottone»",
+        "heading": "1. L'Atelier Barcelona (Ganador oficial Creatiu 2026): alta pastelería en el Eixample",
         "venue": "L'Atelier Barcelona",
         "location": "Carrer de Viladomat, 140 bis (L'Eixample · Metro: Rocafort / Hospital Clínic)",
-        "price": "Desde ~34 € (clásico) · ~42–48 € (versiones creativas y Roscottone)",
+        "price": "Desde ~34 € (clásico) · ~42–48 € (creativos y Roscottone)",
         "lat": 41.3845,
         "lng": 2.1541,
         "image": "images/venues/bcn-roscon-sec5.jpg",
         "imageAlt": "Tortells de Reis artesanales recién salidos del obrador en Barcelona",
         "imageCredit": "Obrador artesanal",
-        "content": "El obrador de Eric Ortuño y Ximena Pastor en el Eixample es el sitio perfecto para quienes buscan salir del guion sin perder un ápice de oficio pastelero. Además de su tortell tradicional de brioche ligero y mazapán, han ganado fama nacional por su **Roscottone** —un híbrido esponjoso entre panettone de masa madre y roscón de Reyes— y sus rellenos de crema de mascarpone o gianduja.\n\nLa tienda de Viladomat cuenta con zona de degustación si quieres probar antes una porción individual con café de especialidad. Como producen lotes diarios muy medidos, reserva en su web en cuanto pase Fin de Año."
+        "content": "El obrador de Èric Ortuño y Ximena Pastor se proclamó **Ganador oficial del Millor Tortell Creatiu de Catalunya (edición 2026)** gracias a una creación espectacular de masa suave al estilo *pandoro* impregnada de crema de vainilla, canela, naranja y limón con cobertura crujiente de yema quemada.\n\nJunto a sus ediciones creativas y su célebre *Roscottone* (híbrido entre panettone de masa madre y roscón), también elaboran un tortell clásico de mazapán y nata fresquísimo. Su tienda de Viladomat dispone además de barra para degustar una porción con café de especialidad."
+      },
+      {
+        "heading": "2. Forn Vallespir (Ganador oficial Clàssic 2026): tres fermentaciones y masa madre",
+        "venue": "Forn Vallespir",
+        "location": "Carrer de Vallespir, 47 (Sants · Metro: Plaça de Sants / Sants Estació)",
+        "price": "Desde ~24 € (pequeño) · ~34–42 € (mediano/grande de mazapán o nata)",
+        "lat": 41.3774,
+        "lng": 2.1372,
+        "image": "images/venues/bcn-roscon-sec3.jpg",
+        "imageAlt": "Tortell de Reis tradicional catalán relleno de mazapán con fruta escarchada",
+        "imageCredit": "Wikimedia Commons (CC BY-SA)",
+        "content": "El maestro panadero Lluís Casas llevó a **Forn Vallespir** a lo más alto del palmarés como **Ganador oficial del Millor Tortell Clàssic de Catalunya (edición 2026)**. El jurado destacó su fidelidad absoluta al oficio tradicional: masa madre natural, **tres fermentaciones largas**, mantequilla de calidad y un mazapán de almendra jugoso que equilibra a la perfección el punto de fruta confitada.\n\nEs la dirección perfecta en el barrio de Sants si buscas autenticidad panadera lejos de los circuitos más turísticos del centro."
+      },
+      {
+        "heading": "3. Pastisseria Natcha (Oro 2025 y Plata 2026 en Creatiu): joya de Sarrià",
+        "venue": "Pastisseria Natcha",
+        "location": "Avinguda de Sarrià, 45 (Sarrià / Les Corts · Metro: Hospital Clínic / Entença)",
+        "price": "Desde ~26 € (clásico mazapán/nata) · ~36–44 € (edición creativa)",
+        "lat": 41.3902,
+        "lng": 2.1427,
+        "image": "images/venues/bcn-roscon-sec2.jpg",
+        "imageAlt": "Tortell de Reis artesanal de masa brioche con naranja confitada y almendra",
+        "imageCredit": "Oriol Balaguer",
+        "content": "Esta histórica pastelería de Sarrià encadena dos años consecutivos en el podio del certamen de Panàtics: **1.º premio Creatiu en 2025** —con un celebrado tortell de masa hojaldrada de croissant relleno de ricotta y mandarina— y **medalla de plata en 2026** (por delante de Pastisseria Brunells, bronce).\n\nAdemás de sus creaciones premiadas, mantienen un mostrador impecable de tortell tradicional de mazapán, nata montada y trufa."
+      },
+      {
+        "heading": "4. Pastisseria Canal: referente histórico del tortell clásico en Sant Gervasi",
+        "venue": "Pastisseria Canal",
+        "location": "Carrer de Muntaner, 566 / Carrer de Calvet, 15 (Sant Gervasi)",
+        "price": "Desde ~28 € (pequeño) · ~38–48 € (mediano/grande)",
+        "lat": 41.4048,
+        "lng": 2.1387,
+        "image": "images/venues/bcn-roscon-sec4.jpg",
+        "imageAlt": "Tortell de Reis tradicional de mazapán y fruta confitada en obrador de Barcelona",
+        "imageCredit": "Obrador artesanal",
+        "content": "Ganadora histórica en varias ediciones del **Mejor Tortell Clàssic de Catalunya**, Pastisseria Canal (con Toni Vera al frente del obrador) sigue siendo garantía de regularidad absoluta. Su brioche aromático, el mazapán húmedo y la fruta confitada glaseada con mimo la convierten en un valor seguro año tras año.\n\nSus dos tiendas en Muntaner y Calvet despachan a gran ritmo los días 4 y 5 de enero."
+      },
+      {
+        "heading": "5. Pastisseria Escribà y Pastelería Hofmann: los grandes iconos del centro",
+        "venue": "Pastisseria Escribà (Gran Via, 546) y Pastelería Hofmann (El Born)",
+        "location": "Gran Via de les Corts Catalanes, 546 / Carrer dels Flassaders, 44",
+        "price": "Escribà desde ~25 € · Hofmann desde ~39 €",
+        "lat": 41.3837,
+        "lng": 2.1592,
+        "image": "images/venues/bcn-roscon-sec1.jpg",
+        "imageAlt": "Elaboración tradicional de tortells de Reis en Pastisseria Escribà de Barcelona",
+        "imageCredit": "Pastisseria Escribà",
+        "content": "Si prefieres dos iconos emblemáticos de Barcelona, la familia **Escribà** (Gran Via y La Rambla) lleva más de un siglo bordando el tortell de mazapán, nata y cabello de ángel con recogida muy bien organizada, mientras que **Hofmann** (El Born) firma uno de los brioches más esponjosos y cotizados de la ciudad con versiones de mazapán, nata y gianduja."
       }
     ],
     "tips": [
-      "En Cataluña el tortell tradicional lleva mazapán en el interior; si prefieres sin relleno o con nata montada, indícalo expresamente al hacer la reserva.",
-      "Si encargas en Hofmann (El Born) o Escribà (La Rambla), recógelo el 5 de enero por la mañana antes de que cierren el tráfico del centro para la Cavalcada.",
+      "En Cataluña el tortell tradicional lleva mazapán en el interior; si prefieres sin relleno o nata montada, indícalo al hacer el pedido.",
+      "Recoge tu tortell el 5 de enero por la mañana para evitar los cortes de tráfico de la Cavalcada de Reis por la tarde.",
       "Saca el tortell de mazapán de la caja 20 minutos antes de cortarlo para que la mantequilla del brioche recupere toda su esponjosidad."
     ],
     "faq": [
       {
-        "q": "¿Cuál es la diferencia entre el tortell de Reis catalán y el roscón tradicional?",
-        "a": "El tortell de Reis clásico en Barcelona suele ir relleno de mazapán de almendra horneado dentro de la masa y decorado con fruta confitada y piñones, aunque hoy todos los obradores ofrecen también nata y trufa."
+        "q": "¿Quién ha ganado el concurso al Millor Tortell de Reis de Catalunya?",
+        "a": "En la edición 2026 (Panàtics) ganaron Forn Vallespir en categoría Clàssic y L'Atelier Barcelona en categoría Creatiu (con Pastisseria Natcha 2.ª y Brunells 3.ª)."
       },
       {
         "q": "¿Cuánto cuesta un tortell de Reis artesanal en Barcelona?",
-        "a": "Entre 25 € y 44 € para un tamaño mediano de 6–8 raciones en pastelerías artesanas de referencia."
+        "a": "Entre 24 € y 44 € para un tamaño mediano de 6–8 raciones en pastelerías artesanas premiadas."
       }
     ],
     "cta": "Completa la semana de Reyes consultando nuestra guía de la Cavalcada de Reis 2027 en Barcelona y los planes del finde de Año Nuevo."
@@ -210,28 +210,40 @@
     "city": "Valencia",
     "category": "Gastronomía",
     "slug": "mejores-roscones-de-reyes-valencia-2027",
-    "title": "Los mejores roscones de Reyes en Valencia 2027: 5 pastelerías imprescindibles, precios y reservas",
-    "metaTitle": "Mejores roscones de Reyes en Valencia 2027: 5 obradores y precios | QuePlanHoy",
-    "metaDescription": "Dónde comprar los mejores roscones de Reyes artesanales en Valencia en 2027: Pastelería Monplá, Pana David, David Esteve, Horno San Bartolomé y Horno Alfonso Martínez. Precios y reservas.",
+    "title": "Los mejores roscones de Reyes en Valencia 2027: ganadores oficiales, precios y obradores",
+    "metaTitle": "Mejores roscones de Reyes en Valencia 2027: ganadores oficiales y precios | QuePlanHoy",
+    "metaDescription": "Dónde comprar los mejores roscones de Reyes en Valencia en 2027 según el concurso oficial del Gremio: Terra de Pa (Ganador 2026), Pastelería Monplá (2025), Pana David, David Esteve y San Bartolomé.",
     "keyword": "mejores roscones de reyes valencia 2027",
     "publishedAt": "2026-12-28",
     "readTime": "8 min",
     "priceRange": "Desde 22 €",
     "neighborhoods": [
+      "Patraix",
       "Extramurs",
-      "L'Eixample",
       "Meliana",
-      "Ruzafa",
-      "Ciutat Vella"
+      "L'Eixample",
+      "Ruzafa"
     ],
-    "excerpt": "Los 5 obradores valencianos donde el roscón huele a naranja natural, azahar y mantequilla de verdad: precios actualizados, rellenos, fechas de reserva y trucos locales.",
+    "excerpt": "Los ganadores oficiales del Concurso al Mejor Roscón Artesano organizado por el Gremio de Maestros Confiteros en Valencia: Terra de Pa, Monplá, Pana David y los mejores hornos locales.",
     "image": "images/venues/vlc-roscon-hero.jpg",
     "imageAlt": "Roscón de Reyes artesanal de Pastelería Monplá en Valencia",
     "imageCredit": "Pastelería Monplá",
-    "intro": "En Valencia, el roscón de Reyes juega con ventaja desde el minuto uno: el aroma inconfundible de las naranjas y mandarinas valencianas recién ralladas y confitadas en el propio obrador. Si quieres huir de los roscones secos de supermercado y acertar el 5 y 6 de enero de 2027, hemos reunido cinco direcciones clave —entre grandes premios de pastelería, panaderías de masa madre en l'Horta Nord y hornos de barrio de toda la vida— con precios reales, rellenos y trucos para no quedarte sin el tuyo.",
+    "intro": "Valencia se ha convertido en epicentro del roscón artesano gracias al **Concurso al Mejor Roscón Artesano de España**, impulsado por el **Gremio de Maestros Confiteros y el Gremio de Panaderos y Pasteleros de Valencia**. Aquí tienes el mapa definitivo actualizado con los **ganadores oficiales de las últimas ediciones** (categoría Clásica e Innovadora) y los mejores hornos valencianos donde el aroma a naranja natural marca la diferencia.",
     "sections": [
       {
-        "heading": "1. Pastelería Monplá: el gran templo dulce de Extramurs",
+        "heading": "1. Terra de Pa (Ganador oficial Clásico 2026): tradición cítrica en Patraix",
+        "venue": "Terra de Pa",
+        "location": "Barrio de Patraix (Valencia · Metro: Patraix L1/L2/L7)",
+        "price": "Desde ~26–32 € según tamaño y relleno",
+        "lat": 39.4622,
+        "lng": -0.3915,
+        "image": "images/venues/vlc-roscon-sec5.jpg",
+        "imageAlt": "Roscón de Reyes artesanal dorado con corona y almendra laminada",
+        "imageCredit": "Obrador artesanal",
+        "content": "El obrador **Terra de Pa**, en el barrio de Patraix, se alzó con el **1.º Premio en la categoría Roscón Clásico de la II Edición del Concurso al Mejor Roscón Artesano de España (2026)**, imponiéndose frente a La Roja (2.º) y Crème Brûlée Valencia (3.º).\n\nEl jurado premió su masa 100 % tradicional, esponjosa y muy equilibrada, aromatizada con ralladura natural de naranja y limón valencianos y agua de azahar, y coronada con **naranjas confitadas al horno** que elevan cada bocado. Una joya de barrio que conviene reservar con margen."
+      },
+      {
+        "heading": "2. Pastelería Monplá (Ganador oficial Clásico 2025): el templo de Salvador Pla",
         "venue": "Pastelería Monplá",
         "location": "Calle de Pizarro, 32 (Extramurs · Metro: Colón / Xàtiva)",
         "price": "Desde ~30 € (sin relleno) · ~36–40 € (relleno de nata, trufa o crema)",
@@ -240,34 +252,34 @@
         "image": "images/venues/vlc-roscon-sec1.jpg",
         "imageAlt": "Roscón de Reyes artesanal de masa brioche en mostrador de pastelería",
         "imageCredit": "Obrador artesanal",
-        "content": "La pastelería de Salvador Pla —reconocido con el Premio Mundial de Pastelería— es parada obligatoria cada Reyes en Valencia. Su roscón destaca por una miga sedosa y elástica, un punto de azahar elegante y una nata fresca montada al momento que aguanta firme sin resultar pesada ni excesivamente azucarada.\n\nAdemás del clásico sin relleno y el de nata, trabajan versiones de trufa de chocolate, crema pastelera y cabello de ángel, todas coronadas con fruta confitada de gran calidad y almendra. **Muy importante:** la demanda en Pizarro es altísima y suelen cerrar encargos entre el 2 y el 3 de enero, así que reserva por teléfono o en tienda en cuanto acabe Nochevieja."
+        "content": "La pastelería de Salvador Pla —Premio Mundial de Pastelería— fue la **ganadora oficial de la categoría Roscón Clásico en 2025** (por delante de Sukar Pastry Shop y Pana David). Su roscón brilla por una miga sedosa y aireada, un horneado impecable y una nata fresca montada al momento que aguanta firme sin empalagar.\n\nTambién lo preparan con trufa de chocolate, crema pastelera y cabello de ángel, siempre con fruta confitada de gran calidad."
       },
       {
-        "heading": "2. Pana David (Meliana): la escapada gourmet de masa madre a 15 minutos",
+        "heading": "3. Pana David en Meliana (Ganador oficial Innovador 2025 y 3.º Clásico)",
         "venue": "Pana David",
         "location": "Avinguda de Santa Maria, 22, Meliana (Metro L3: Meliana)",
-        "price": "Formato artesanal desde ~34–40 € según tamaño y relleno",
+        "price": "Formato artesanal desde ~34–40 € según relleno",
         "lat": 39.5276,
         "lng": -0.3492,
         "image": "images/venues/vlc-roscon-sec2.jpg",
         "imageAlt": "Roscón de Reyes tradicional de la Comunitat Valenciana con fruta escarchada y azúcar",
         "imageCredit": "Wikimedia Commons (CC BY-SA)",
-        "content": "A apenas un cuarto de hora en metro (L3) o en coche desde el centro de Valencia, el obrador de David en Meliana se ha convertido en lugar de peregrinación para los amantes de las masas fermentadas con masa madre natural. Sus roscones se elaboran en tandas cortas con fermentaciones muy largas, mantequilla fresca y naranja confitada artesana que perfuma toda la miga.\n\nDestacan especialmente por su jugosidad —al día siguiente siguen igual de tiernos— y por el contraste crujiente de la almendra marcona tostada. Al ser un obrador pequeño con producción limitada, conviene reservar con varios días de margen y aprovechar el viaje para desayunar en la huerta."
+        "content": "A 15 minutos en Metro (L3) desde el centro de Valencia, el obrador de Meliana firmó un doblete histórico en el certamen de los gremios: **1.º Premio en Roscón Innovador** —gracias a un original relleno de **cacau del collaret**, el cacahuete autóctono valenciano— y **3.º Premio en Roscón Clásico**.\n\nTrabajan con masa madre natural, fermentaciones larguísimas y almendra marcona tostada, logrando roscones jugosos incluso al día siguiente."
       },
       {
-        "heading": "3. David Esteve Pastelería: elegancia pastelera en pleno Ensanche",
+        "heading": "4. David Esteve Pastelería: precisión pastelera en el Ensanche",
         "venue": "Pastelería David Esteve",
         "location": "Calle de Burriana, 17 (L'Eixample / Gran Via · Metro: Colón)",
-        "price": "Desde ~26 € (sin relleno) · ~34–40 € (relleno de nata, trufa o yema tostada)",
+        "price": "Desde ~26 € (sin relleno) · ~34–40 € (nata, trufa o yema tostada)",
         "lat": 39.4648,
         "lng": -0.3694,
         "image": "images/venues/vlc-roscon-sec3.jpg",
         "imageAlt": "Roscón de Reyes artesanal decorado con azúcar perlado y naranja confitada",
         "imageCredit": "Wikimedia Commons (CC BY-SA)",
-        "content": "En el corazón del Ensanche, David Esteve firma uno de los roscones más finos y equilibrados de Valencia. Su brioche tiene corteza fina, un punto cítrico muy natural y una miga ligera que funciona igual de bien sola (para mojar en chocolate caliente) o rellena de nata fresca, trufa o su popular crema de yema tostada.\n\nTambién suelen ofrecer la opción de pedirlo sin fruta escarchada (solo con almendra y azúcar perlado) si en casa prefieren evitarla. Recógelo el día 5 por la mañana para evitar el cierre de tráfico del centro por la Cabalgata."
+        "content": "En pleno Ensanche, David Esteve elabora un brioche de corteza fina, muy aromático y ligero, ideal tanto solo como relleno de nata fresca, trufa o yema tostada. Además suelen ofrecer opción sin fruta escarchada (solo con almendra y azúcar perlado) bajo petición."
       },
       {
-        "heading": "4. Horno San Bartolomé (Ruzafa): el sabor clásico de barrio con calabazate",
+        "heading": "5. Horno San Bartolomé (Ruzafa): el clásico de barrio con calabazate",
         "venue": "Horno San Bartolomé",
         "location": "Calle del Duc de Calàbria, 14 (Ruzafa · Metro: Russafa L10)",
         "price": "Desde ~22 € (pequeño) · ~28–36 € (mediano/grande con nata o trufa)",
@@ -276,34 +288,22 @@
         "image": "images/venues/vlc-roscon-sec4.jpg",
         "imageAlt": "Porciones de roscón de Reyes artesanal relleno de nata fresca y trufa de chocolate",
         "imageCredit": "Obrador artesanal",
-        "content": "Si buscas el roscón valenciano de toda la vida —el que huele a horno tradicional de barrio desde la esquina—, el Horno San Bartolomé en Ruzafa es una apuesta segura. Mantienen una receta clásica muy esponjosa con naranja confitada, calabazate, azúcar humedecido con agua de azahar y rellenos generosos de nata fresca o trufa.\n\nSu relación calidad-precio es excelente y, además de los encargos previos, suelen sacar horneados durante la mañana del 5 de enero. Perfecto si vives por Ruzafa o el Ensanche y quieres resolver el roscón sin colas eternas."
-      },
-      {
-        "heading": "5. Horno Alfonso Martínez: tradición centenaria junto al Mercado Central",
-        "venue": "Horno Pastelería Alfonso Martínez",
-        "location": "Calle de Ercilla, 13 (Ciutat Vella · junto al Mercado Central)",
-        "price": "Desde ~22–26 € (sin relleno) · ~30–36 € (relleno de nata, crema o mazapán)",
-        "lat": 39.4733,
-        "lng": -0.3788,
-        "image": "images/venues/vlc-roscon-sec5.jpg",
-        "imageAlt": "Roscón de Reyes artesanal dorado con corona y almendra laminada",
-        "imageCredit": "Obrador artesanal",
-        "content": "A dos pasos del Mercado Central, este horno familiar con décadas de historia es uno de los favoritos de los vecinos de Ciutat Vella por la regularidad de sus masas navideñas. Trabajan un brioche tradicional muy tierno, con versiones sin relleno, de nata fresca, trufa, crema o el clásico relleno de mazapán suave.\n\nSi vas a hacer las últimas compras de Reyes al Mercado Central la mañana del 4 o el 5 de enero, es la parada más práctica para salir con el roscón recién hecho bajo el brazo."
+        "content": "Si buscas el sabor tradicional de horno valenciano de barrio con excelente relación calidad-precio, San Bartolomé en Ruzafa mantiene la receta clásica con naranja confitada, calabazate, agua de azahar y rellenos generosos de nata o trufa, con horneados continuos la mañana del 5 de enero."
       }
     ],
     "tips": [
-      "Pide tu roscón con naranja confitada casera o sin fruta escarchada si en casa suelen apartarla: en Monplá y David Esteve suelen ofrecer ambas terminaciones.",
+      "Otros obradores valencianos premiados recientemente en el certamen del Gremio son Crème Brûlée Valencia (3.º Clásico 2026) y Sukar Pastry Shop (2.º Clásico 2025).",
       "El 5 de enero por la tarde el centro se corta desde las 16:30 h por la Cabalgata: recoge tu roscón siempre por la mañana.",
-      "Acompaña el desayuno de Reyes con chocolate a la taza espeso: recuerda que tienes nuestra ruta de mejores churrerías de Valencia ya publicada."
+      "Acompaña el desayuno de Reyes con chocolate caliente espeso: recuerda que tienes nuestra ruta de mejores churrerías de Valencia ya publicada."
     ],
     "faq": [
       {
-        "q": "¿Hasta qué día se puede encargar el roscón de Reyes en Valencia?",
-        "a": "En obradores de alta demanda como Monplá o Pana David los encargos para el 5 de enero suelen cerrarse entre el 2 y el 3 de enero."
+        "q": "¿Cuál es el Mejor Roscón de Reyes de Valencia según el concurso oficial?",
+        "a": "Terra de Pa (Patraix) ganó el 1.º Premio en categoría Clásica en la II Edición (2026), tomando el relevo de Pastelería Monplá (1.º Clásico 2025) y Pana David (1.º Innovador 2025)."
       },
       {
-        "q": "¿Qué precio tiene un roscón artesanal en Valencia en 2027?",
-        "a": "Entre 22 € y 30 € sin relleno (tamaño mediano) y entre 32 € y 40 € relleno de nata fresca, trufa o crema."
+        "q": "¿Qué precio tiene un roscón artesanal en Valencia?",
+        "a": "Entre 22 € y 32 € sin relleno (tamaño mediano) y entre 32 € y 40 € relleno de nata fresca, trufa o crema."
       }
     ],
     "cta": "Prepara también la tarde del 5 de enero con nuestra guía de la Cabalgata de Reyes 2027 en Valencia y los mejores planes del finde de Año Nuevo."
@@ -313,28 +313,39 @@
     "city": "Sevilla",
     "category": "Gastronomía",
     "slug": "mejores-roscones-de-reyes-sevilla-2027",
-    "title": "Los mejores roscones de Reyes en Sevilla 2027: 5 confiterías imprescindibles, precios y encargos",
-    "metaTitle": "Mejores roscones de Reyes en Sevilla 2027: 5 confiterías y precios | QuePlanHoy",
-    "metaDescription": "Dónde comprar los mejores roscones de Reyes artesanales en Sevilla en 2027: Manu Jara, Confitería La Campana, Ochoa, Horno San Buenaventura y Ofelia Bakery. Precios y reservas.",
+    "title": "Los mejores roscones de Reyes en Sevilla 2027: ganadores oficiales, precios y confiterías históricas",
+    "metaTitle": "Mejores roscones de Reyes en Sevilla 2027: ganadores oficiales y precios | QuePlanHoy",
+    "metaDescription": "Los mejores roscones de Reyes en Sevilla en 2027 según el concurso oficial (Gastromiun / Cámara de Comercio): Volar en la Cocina (Ganador 2026), Manu Jara, Flor de la Pasión, La Campana y Ochoa.",
     "keyword": "mejores roscones de reyes sevilla 2027",
     "publishedAt": "2026-12-28",
     "readTime": "8 min",
     "priceRange": "Desde 22 €",
     "neighborhoods": [
+      "Sevilla Este",
       "Triana",
       "Centro",
-      "Sierpes",
-      "Avenida de la Constitución",
-      "Alfalfa"
+      "Sierpes"
     ],
-    "excerpt": "Los 5 obradores y confiterías históricas donde acertar con el roscón de Reyes en Sevilla este 2027: de Manu Jara en Triana a La Campana y Ochoa en Sierpes, con precios y trucos.",
+    "excerpt": "Los ganadores oficiales del Concurso al Mejor Roscón de Reyes de Sevilla (Gastromiun / Cámara de Comercio) junto a las confiterías centenarias de Sierpes: precios y trucos.",
     "image": "images/venues/sev-roscon-hero.jpg",
     "imageAlt": "Roscón de Reyes artesanal de la dulcería Manu Jara en Sevilla",
     "imageCredit": "Dulcería Manu Jara",
-    "intro": "En Sevilla, el 5 de enero es una jornada doble marcada en rojo en el calendario: recoger el roscón de Reyes antes de comer y buscar sitio a primera hora de la tarde para la Cabalgata del Ateneo. Para que el desayuno del día 6 sea inolvidable, hemos reunido cinco confiterías y obradores sevillanos donde el brioche se fermenta despacio con mantequilla, auténtico azahar sevillano y rellenos hechos al día, desde templos centenarios de la calle Sierpes hasta propuestas de autor en Triana y la Alfalfa.",
+    "intro": "En Sevilla el listón oficial lo marca cada temporada el **Concurso al Mejor Roscón de Reyes de la Provincia de Sevilla**, organizado por la Escuela Internacional de Gastronomía **Gastromiun** (Cámara de Comercio de Sevilla) junto a Fundación Cruzcampo y CAPCHA. Hemos combinado a los **últimos campeones oficiales en modalidad Clásica y Creativa** con las confiterías centenarias de la calle Sierpes para que aciertes el 5 y 6 de enero.",
     "sections": [
       {
-        "heading": "1. Dulcería Manu Jara (Triana): el roscón de autor más deseado de Sevilla",
+        "heading": "1. Volar en la Cocina (Ganador oficial Clásico 2026): la revelación de Sevilla Este",
+        "venue": "Volar en la Cocina",
+        "location": "Sevilla Este (obrador artesanal de Inmaculada Casado Carretero)",
+        "price": "Desde ~26–34 € según tamaño y relleno",
+        "lat": 37.4055,
+        "lng": -5.9218,
+        "image": "images/venues/sev-roscon-sec5.jpg",
+        "imageAlt": "Roscón de Reyes artesanal mixto relleno de nata y trufa con corona de Reyes",
+        "imageCredit": "Obrador artesanal",
+        "content": "El obrador **Volar en la Cocina**, liderado por Inmaculada Casado Carretero en Sevilla Este, se alzó con el **1.º Premio en la Modalidad Clásica del IV Concurso al Mejor Roscón de Reyes de Sevilla (2026)** —una edición en la que Factoría Cruzcampo ganó en categoría Creativa.\n\nSu roscón conquistó al jurado por la fidelidad al brioche tradicional, el equilibrio de azahar sevillano, la suavidad de la miga y una elaboración 100 % artesana en lotes cuidados. Conviene encargar con antelación porque la demanda se ha disparado tras el galardón."
+      },
+      {
+        "heading": "2. Dulcería Manu Jara (Ganador oficial Creativo 2025): alta pastelería en Triana",
         "venue": "Dulcería Manu Jara",
         "location": "Calle Pureza, 5 (Triana) y Gourmet Experience Nervión",
         "price": "Desde ~30 € (clásico sin relleno) hasta ~42 € (nata, trufa o gianduja)",
@@ -343,10 +354,22 @@
         "image": "images/venues/sev-roscon-sec1.jpg",
         "imageAlt": "Roscón de Reyes artesanal dorado con almendra y azúcar perlado",
         "imageCredit": "Wikimedia Commons (CC BY-SA)",
-        "content": "Manu Jara lleva años marcando el listón de la alta pastelería en Sevilla y su roscón de Reyes es la prueba más buscada cada enero. Elaborado con mantequilla francesa, fermentación lenta y un perfume cítrico muy reconocible, logra una miga abriochada, elástica y muy poco empalagosa.\n\nAdemás del clásico y el relleno de nata fresca montada, cada año sorprenden con ediciones de trufa o crema de avellana/gianduja que suelen agotarse en cuestión de horas. **Consejo local:** haz la reserva en su web o directamente en la tienda de la calle Pureza antes del 2 de enero y recógelo el día 5 por la mañana antes de que empiecen los cortes de tráfico por el puente de Triana."
+        "content": "Premiado con el **1.º puesto en Modalidad Creativa en el III Concurso de Sevilla (2025)**, Manu Jara es el gran nombre de la pastelería de autor en la ciudad. Su roscón de mantequilla francesa y fermentación pausada tiene una miga sedosa y un perfume cítrico inconfundible.\n\nAdemás del clásico y el de nata montada al momento, sus ediciones de trufa o crema de avellana vuelan cada campaña. Su tienda de la calle Pureza en Triana está a cinco minutos del puente de Isabel II."
       },
       {
-        "heading": "2. Confitería La Campana: más de 140 años de tradición en el centro",
+        "heading": "3. Pastelería Flor de la Pasión (Ganador oficial Clásico 2025)",
+        "venue": "Pastelería Flor de la Pasión",
+        "location": "Sevilla (obrador artesano premiado en Modalidad Clásica)",
+        "price": "Desde ~24–34 € según tamaño y relleno",
+        "lat": 37.3881,
+        "lng": -5.9823,
+        "image": "images/venues/sev-roscon-sec4.jpg",
+        "imageAlt": "Tres roscones de Reyes artesanales rellenos de nata, trufa y crema pastelera",
+        "imageCredit": "Obrador artesanal",
+        "content": "Vencedora de la **Modalidad Clásica en el III Concurso al Mejor Roscón de Reyes de Sevilla (2025)**, Pastelería Flor de la Pasión se ha consolidado como una de las apuestas más fiables para quienes quieren un roscón tradicional esponjoso, aromático y con rellenos clásicos de nata, trufa o crema hechos al día."
+      },
+      {
+        "heading": "4. Confitería La Campana: más de 140 años de tradición en Sierpes",
         "venue": "Confitería La Campana",
         "location": "Calle Sierpes, 1-3 (Plaza de la Campana · Centro)",
         "price": "Desde ~22 € (pequeño) hasta ~36 € (grande relleno de nata, crema o cidra)",
@@ -355,58 +378,34 @@
         "image": "images/venues/sev-roscon-sec2.jpg",
         "imageAlt": "Roscón de Reyes tradicional de confitería con fruta escarchada y azúcar",
         "imageCredit": "Wikimedia Commons (CC BY-SA)",
-        "content": "Fundada en 1885, La Campana es parte viva de la memoria navideña sevillana. Sus roscones respetan a rajatabla el recetario clásico de confitería: masa tierna, generosa capa de azúcar perlado y fruta escarchada brillante, y una oferta amplísima de rellenos que incluye nata fresca, trufa, crema pastelera y el tradicional cabello de ángel (cidra).\n\nLos días 4 y 5 de enero el mostrador de Sierpes despacha sin descanso desde las 9:00 h. Aunque suele haber unidades sin reserva, encargar con 48 horas de margen te asegura el tamaño exacto y te evita esperar en la cola general."
+        "content": "Fundada en 1885, La Campana es parte viva de la Navidad sevillana. Sus roscones respetan el recetario clásico de confitería: masa tierna, abundante azúcar perlado y fruta escarchada, y rellenos de nata fresca, trufa, crema pastelera o cabello de ángel (cidra), con tandas continuas el 4 y 5 de enero."
       },
       {
-        "heading": "3. Confitería Ochoa: nata clásica y recetario de 1910 en calle Sierpes",
+        "heading": "5. Confitería Ochoa: recetario de 1910 en el corazón del centro",
         "venue": "Confitería Ochoa",
         "location": "Calle Sierpes, 45 (Centro Histórico)",
-        "price": "Desde ~24 € (mediano sin relleno) · ~32–38 € (relleno de nata o trufa)",
+        "price": "Desde ~24 € (mediano sin relleno) · ~32–38 € (nata o trufa)",
         "lat": 37.3897,
         "lng": -5.9949,
         "image": "images/venues/sev-roscon-sec3.jpg",
         "imageAlt": "Roscón de Reyes recién horneado con fruta confitada y azúcar",
         "imageCredit": "Wikimedia Commons (CC BY-SA)",
-        "content": "A pocos pasos de La Campana, Confitería Ochoa (abierta desde 1910) mantiene una legión de fieles que cada Reyes repiten por su nata montada de confitería —firme, fresca y con sabor lácteo de verdad— y un brioche esponjoso que aguanta perfectamente hasta el desayuno del día 6.\n\nTambién ofrecen formato pequeño para 2–4 personas y versiones mitad nata mitad trufa bajo encargo, una solución genial cuando en la mesa hay división de opiniones."
-      },
-      {
-        "heading": "4. Horno San Buenaventura: recogida rápida frente a la Catedral",
-        "venue": "Horno San Buenaventura",
-        "location": "Avenida de la Constitución, 16 / Plaza de la Alfalfa, 1 (Centro)",
-        "price": "Desde ~22–26 € (sin relleno) · ~30–36 € (relleno de nata, trufa o crema)",
-        "lat": 37.3872,
-        "lng": -5.9942,
-        "image": "images/venues/sev-roscon-sec4.jpg",
-        "imageAlt": "Tres roscones de Reyes artesanales rellenos de nata, trufa y crema pastelera",
-        "imageCredit": "Obrador artesanal",
-        "content": "Uno de los grandes clásicos cotidianos de Sevilla, con varios locales céntricos que facilitan muchísimo la logística el 4 y 5 de enero. Sus roscones combinan masa tierna de buen aroma a azahar con rellenos generosos de nata, trufa y crema pastelera a un precio muy contenido para el nivel del obrador.\n\nEs además una parada comodísima para desayunar un café con churros o tostada el 5 por la mañana mientras recoges el encargo antes de que se corte la Avenida."
-      },
-      {
-        "heading": "5. Ofelia Bakery: brioche artesano y versiones creativas en la Alfalfa",
-        "venue": "Ofelia Bakery",
-        "location": "Calle Huelva, 5 (Plaza del Salvador / Alfalfa · Centro)",
-        "price": "Desde ~28 € (clásico) · ~34–38 € (rellenos especiales de pistacho, nata o trufa)",
-        "lat": 37.3905,
-        "lng": -5.9918,
-        "image": "images/venues/sev-roscon-sec5.jpg",
-        "imageAlt": "Roscón de Reyes artesanal mixto relleno de nata y trufa con corona de Reyes",
-        "imageCredit": "Obrador artesanal",
-        "content": "Si te apetece probar una interpretación más moderna del roscón sin renunciar a la mantequilla y la fermentación artesana, Ofelia Bakery en la calle Huelva es uno de los obradores más comentados de Sevilla. Sus roscones destacan por una miga muy jugosa y por combinar el clásico de nata o sin relleno con opciones creativas —como crema de pistacho, Kinder o mixto nata/trufa— que vuelan entre el público más joven.\n\nAl trabajar con producción diaria muy medida, conviene encargar por WhatsApp o en tienda antes del 2 de enero."
+        "content": "Abierta desde 1910 en la misma calle Sierpes, Ochoa es el refugio clásico de los amantes de la nata montada de confitería —firme y con auténtico sabor lácteo— y ofrece también opciones mitad nata mitad trufa para poner de acuerdo a toda la mesa."
       }
     ],
     "tips": [
-      "El 5 de enero la Cabalgata del Ateneo sale en torno a las 16:00–16:15 h y corta todo el centro y Triana: recoge tu roscón siempre antes de las 13:30 h.",
-      "Si prefieres evitar el coche en el centro, la tienda de Manu Jara en Triana está a 5 minutos andando del Puente de Isabel II y del Metro Plaza de Cuba.",
-      "Guarda los roscones de nata en frío, pero sácalos 15–20 minutos antes de servirlos el día 6 para que el brioche recupere su textura tierna."
+      "Otros premiados históricos de la provincia de Sevilla son Rustikal (Los Palacios y Villafranca, ganador clásico 2024) y Heladería Bolas (ganador creativo 2024).",
+      "El 5 de enero la Cabalgata del Ateneo sale hacia las 16:00–16:15 h y corta el centro y Triana: recoge tu roscón siempre antes de las 13:30 h.",
+      "Guarda los roscones de nata en frío, pero sácalos 15–20 minutos antes de servirlos el día 6 para que el brioche esté tierno."
     ],
     "faq": [
       {
-        "q": "¿Cuánto cuesta un roscón de Reyes artesanal en Sevilla en 2027?",
-        "a": "Entre 22 € y 30 € para un tamaño mediano sin relleno, y entre 30 € y 42 € si lleva nata fresca, trufa, crema o rellenos especiales."
+        "q": "¿Quién ganó el último Concurso al Mejor Roscón de Reyes de Sevilla?",
+        "a": "En la IV edición (2026, organizada por Gastromiun / Cámara de Comercio) ganó Volar en la Cocina (Sevilla Este) en Modalidad Clásica y Factoría Cruzcampo en Modalidad Creativa; en 2025 ganaron Flor de la Pasión y Manu Jara."
       },
       {
-        "q": "¿Dónde comprar roscón en Sevilla sin encargo previo?",
-        "a": "Confitería La Campana, Ochoa y Horno San Buenaventura hornean tandas continuas el 4 y el 5 de enero, aunque a partir de mediodía del día 5 suelen quedar solo formatos grandes o sin relleno."
+        "q": "¿Cuánto cuesta un roscón de Reyes artesanal en Sevilla?",
+        "a": "Entre 22 € y 30 € sin relleno (tamaño mediano) y entre 30 € y 42 € relleno de nata fresca, trufa o crema."
       }
     ],
     "cta": "Organiza la tarde del 5 con nuestra guía de la Cabalgata de Reyes del Ateneo de Sevilla 2027 y los mejores planes del finde del 1 al 3 de enero."
@@ -418,7 +417,7 @@
     "slug": "mejores-roscones-de-reyes-toledo-2027",
     "title": "Los mejores roscones de Reyes en Toledo 2027: 4 obradores históricos, precios y opción sin gluten",
     "metaTitle": "Mejores roscones de Reyes en Toledo 2027: 4 obradores y precios | QuePlanHoy",
-    "metaDescription": "Dónde comprar los mejores roscones de Reyes artesanales en Toledo en 2027: Obrador Santo Tomé (también sin gluten), San Telesforo, Pastelería El Foro y Mazapanes Conde. Precios y reservas.",
+    "metaDescription": "Dónde comprar los mejores roscones de Reyes artesanales en Toledo en 2027: Obrador Santo Tomé (también sin gluten), San Telesforo, Pastelería El Foro y Mazapanes Conde. Precios y consejos.",
     "keyword": "mejores roscones de reyes toledo 2027",
     "publishedAt": "2026-12-28",
     "readTime": "7 min",
@@ -429,11 +428,11 @@
       "Santo Tomé",
       "Santa Teresa"
     ],
-    "excerpt": "Los 4 obradores de referencia en Toledo para encargar el roscón de Reyes en 2027: tradición centenaria desde 1806, opción sin gluten certificada, precios reales y dónde recogerlo sin atascos.",
+    "excerpt": "A diferencia de Madrid o Sevilla, en Toledo no existe un certamen provincial anual de roscones: el listón lo marcan sus obradores centenarios de mazapán (desde 1806) y las pastelerías de barrio.",
     "image": "images/venues/tol-roscon-hero.jpg",
     "imageAlt": "Roscón de Reyes artesanal recién horneado con fruta confitada y azúcar perlado",
     "imageCredit": "Wikimedia Commons (CC BY-SA)",
-    "intro": "En la capital del mazapán, el roscón de Reyes hereda dos siglos de saber hacer confitero. Los obradores históricos del Casco trabajan masas brioche de fermentación pausada, almendra marcona tostada y rellenos de nata o trufa hechos al día, mientras que las pastelerías de la zona moderna ofrecen la alternativa perfecta para recoger tu encargo en coche sin sufrir los cortes del centro. Aquí tienes los cuatro sitios donde acertar en Toledo este 2027.",
+    "intro": "A diferencia de Madrid, Barcelona, Valencia o Sevilla, en **Toledo no se celebra un campeonato provincial institucionalizado al Mejor Roscón de Reyes**: aquí el verdadero sello de garantía son **dos siglos de oficio confitero** en los obradores históricos del Casco (algunos en activo desde 1806 y 1856, referentes de la IGP Mazapán de Toledo) y las pastelerías de barrio de la zona moderna. Aquí tienes los cuatro obradores más fiables de la ciudad para este 2027.",
     "sections": [
       {
         "heading": "1. Obrador Santo Tomé: tradición desde 1856 y referencia en roscón sin gluten",
@@ -445,7 +444,7 @@
         "image": "images/venues/tol-roscon-sec1.jpg",
         "imageAlt": "Presentación artesanal de dulces navideños del Obrador Santo Tomé en Toledo",
         "imageCredit": "Obrador Santo Tomé",
-        "content": "Hablar de dulces navideños en Toledo es hablar de Santo Tomé. Desde 1856, este obrador familiar elabora roscones de Reyes muy aromáticos, de miga jugosa y coronados con almendra y fruta escarchada de primera calidad. Los ofrecen en varios tamaños —desde pequeño para 3–4 personas hasta familiar— tanto sin relleno como con nata fresca, trufa, crema tostada o cabello de ángel.\n\nSu gran valor diferencial es su **línea cuidada de roscón de Reyes sin gluten**, elaborada con protocolo específico para celíacos y con una esponjosidad sorprendente. Para el formato sin gluten o recogida el día 5, conviene reservar por teléfono o en tienda con 4–5 días de margen."
+        "content": "Hablar de dulces navideños en Toledo es hablar de Santo Tomé. Desde 1856, este obrador familiar elabora roscones de Reyes muy aromáticos, de miga jugosa y coronados con almendra y fruta escarchada de primera calidad. Los ofrecen en varios tamaños —desde pequeño para 3–4 personas hasta familiar— tanto sin relleno como con nata fresca, trufa, crema tostada o cabello de ángel.\n\nSu gran valor diferencial es su **línea cuidada de roscón de Reyes sin gluten**, elaborada con protocolo específico para celíacos y con una esponjosidad difícil de igualar."
       },
       {
         "heading": "2. Confitería San Telesforo: el obrador en activo más antiguo de Toledo",
@@ -457,7 +456,7 @@
         "image": "images/venues/tol-roscon-sec2.jpg",
         "imageAlt": "Corte interior de un roscón de Reyes artesanal esponjoso con crema",
         "imageCredit": "Wikimedia Commons (CC BY-SA)",
-        "content": "Fundado en 1806, San Telesforo es el obrador de mazapán más antiguo de España y aplica exactamente la misma exigencia a sus roscones de Reyes: mantequilla fresca, agua de azahar natural y una nata montada al momento que nunca resulta pesada. Su ubicación en plena Plaza de Zocodover lo convierte en la parada más cómoda si dejas el coche en el aparcamiento gratuito de Safont y subes en 5 minutos por las escaleras mecánicas del Miradero.\n\nSi quieres redondear el desayuno del 6 de enero, llévate también una cajita de figuritas de mazapán recién horneado: en enero siguen saliendo calientes del obrador."
+        "content": "Fundado en 1806, San Telesforo es el obrador de mazapán más antiguo de España y aplica exactamente la misma exigencia a sus roscones de Reyes: mantequilla fresca, agua de azahar natural y una nata montada al momento que nunca resulta pesada. Su ubicación en plena Plaza de Zocodover lo convierte en la parada más cómoda si aparcas gratis en Safont y subes en 5 minutos por las escaleras mecánicas del Miradero.\n\nSi quieres redondear el desayuno del 6 de enero, llévate también una cajita de figuritas de mazapán recién horneado: en enero siguen saliendo calientes del obrador."
       },
       {
         "heading": "3. Pastelería El Foro (Santa Teresa): calidad artesana con fácil aparcamiento",
@@ -469,25 +468,25 @@
         "image": "images/venues/tol-roscon-sec3.jpg",
         "imageAlt": "Roscón de Reyes artesanal pequeño decorado con almendra fileteada y azúcar",
         "imageCredit": "Obrador artesanal",
-        "content": "Si el 4 o el 5 de enero prefieres no subir al Casco Histórico, el barrio de Santa Teresa y el entorno de la Avenida de la Reconquista concentran pastelerías de barrio con horneado diario muy apreciadas por los propios toledanos. Sus roscones de nata, trufa y crema destacan por la frescura de la masa y por precios algo más ajustados que en las calles más turísticas.\n\nAdemás, recogerlo en esta zona te deja a dos pasos del recorrido de la Cabalgata de Reyes (que baja por Barber y la Reconquista a partir de las 18:00 h), aunque recuerda pasar siempre por la mañana antes de los cortes de tráfico."
+        "content": "Si el 4 o el 5 de enero prefieres no subir al Casco Histórico, el barrio de Santa Teresa y el entorno de la Avenida de la Reconquista concentran pastelerías de barrio con horneado diario muy apreciadas por los toledanos. Sus roscones de nata, trufa y crema destacan por la frescura de la masa y por precios más ajustados.\n\nAdemás, queda a dos pasos del recorrido de la Cabalgata de Reyes (recuerda pasar siempre por la mañana antes de los cortes de tráfico)."
       },
       {
         "heading": "4. Mazapanes Conde: obrador familiar con alma tradicional",
         "venue": "Mazapanes Conde",
-        "location": "Calle de Santo Tomé / Obrador en zona de Toledo",
+        "location": "Calle de Santo Tomé / Obrador en Toledo",
         "price": "Desde ~19–24 € (sin relleno) · ~28–34 € (relleno de nata o trufa)",
         "lat": 39.8576,
         "lng": -4.0278,
         "image": "images/venues/tol-roscon-sec4.jpg",
         "imageAlt": "Roscón de Reyes tradicional artesanal decorado con fruta confitada y azúcar",
         "imageCredit": "Wikimedia Commons (CC BY-SA)",
-        "content": "Otro de los apellidos históricos de la repostería toledana que en enero alterna el mazapán con unos roscones de Reyes de corte clásico, bien horneados, esponjosos y con abundante azúcar perlado y fruta escarchada. Es una alternativa estupenda si los cupos de Zocodover ya están completos y buscas un obrador familiar donde el producto se elabora sin atajos industriales.\n\nConviene encargar por teléfono antes del 3 de enero si buscas formato grande relleno de nata o trufa para el día de Reyes."
+        "content": "Otro de los apellidos históricos de la repostería toledana que en enero alterna el mazapán con unos roscones de Reyes de corte clásico, bien horneados, esponjosos y con abundante azúcar perlado y fruta escarchada. Una alternativa estupenda si buscas un obrador familiar donde el producto se elabora sin atajos industriales."
       }
     ],
     "tips": [
-      "Si necesitas roscón sin gluten en Santo Tomé, resérvalo con al menos 4–5 días de antelación.",
-      "Para recoger tu encargo en Zocodover sin estrés el día 5, aparca gratis en Safont y sube por las escaleras mecánicas del Miradero en 5 minutos.",
-      "Acompaña el roscón con unas figuritas de mazapán recién horneado del mismo obrador: en enero siguen saliendo calientes."
+      "Si necesitas roscón sin gluten en Santo Tomé, consúltalo con varios días de antelación porque la producción es limitada.",
+      "Para recoger tu roscón en Zocodover sin estrés el día 5, aparca gratis en Safont y sube por las escaleras mecánicas del Miradero en 5 minutos.",
+      "Acompaña el roscón con figuritas de mazapán recién horneado del mismo obrador: en enero siguen saliendo calientes."
     ],
     "faq": [
       {
