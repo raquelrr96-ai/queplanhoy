@@ -1,440 +1,5 @@
 [
   {
-    "id": "mad-churrerias-2026",
-    "city": "Madrid",
-    "category": "Gastronomía",
-    "slug": "mejores-churrerias-chocolate-con-churros-madrid",
-    "title": "Las mejores churrerías y sitios de chocolate con churros en Madrid",
-    "metaTitle": "Mejores churrerías y chocolate con churros en Madrid (guía local)",
-    "metaDescription": "Dónde tomar el mejor chocolate con churros y porras en Madrid: San Ginés, Chocolatería 1902 y Maestro Churrero, con precios, direcciones y trucos sin cola.",
-    "keyword": "mejores churrerias chocolate con churros madrid",
-    "publishedAt": "2026-12-23",
-    "readTime": "6 min de lectura",
-    "priceRange": "5 € – 8 € por persona",
-    "neighborhoods": [
-      "Sol y Ópera",
-      "Callao y Arenal",
-      "Tirso de Molina / Benavente"
-    ],
-    "excerpt": "De la histórica Chocolatería San Ginés (1894) a los chocolates a la carta de Chocolatería 1902 y las porras de Maestro Churrero: guía con direcciones, precios y trucos para evitar colas.",
-    "image": "images/venues/mad-churros-hero.jpg",
-    "imageAlt": "Fachada histórica verde con faroles encendidos de la Chocolatería San Ginés en Madrid",
-    "imageCredit": "Wikimedia Commons · Chocolatería San Ginés",
-    "intro": "Pocas meriendas saben tanto a invierno y a Navidad en Madrid como una taza humeante de **chocolate espeso con churros de lazo o porras crujientes recién salidas de la freidora**. Entre los clásicos centenarios del centro y las chocolaterías artesanas que ofrecen opciones sin gluten o chocolates de origen, hemos reunido las paradas imprescindibles en Madrid con sus direcciones exactas, precios orientativos y el mejor horario para sentarte sin esperar media hora en la puerta.",
-    "sections": [
-      {
-        "heading": "Chocolatería San Ginés: el templo centenario abierto desde 1894",
-        "venue": "Chocolatería San Ginés",
-        "location": "Pasadizo de San Ginés, 5 · Metro Sol (L1, L2, L3) u Ópera (L2, L5)",
-        "price": "Chocolate con 6 churros o 2 porras: ~6 €",
-        "lat": 40.4167,
-        "lng": -3.707,
-        "image": "images/venues/mad-churros-sec1.jpg",
-        "imageAlt": "Taza de chocolate espeso derramándose junto a churros recién hechos en Chocolatería San Ginés",
-        "imageCredit": "Wikimedia Commons · Chocolate con churros en San Ginés",
-        "content": "Hablar de chocolate con churros en Madrid es hablar de **Chocolatería San Ginés**, escondida en el evocador pasadizo junto a la calle Arenal desde **1894**. Sus mesas de mármol blanco, sus paredes de madera verde y el aroma a masa recién frita forman parte del ADN madrileño desde hace más de un siglo. Aquí el chocolate sale denso, brillante y nada empalagoso, y puedes elegir entre la ración clásica de **6 churros** o **2 porras** bien crujientes.\n\n**Truco local anti-cola:** en Navidad entre las 17:30 y las 20:30 h la cola da la vuelta al pasadizo. Si quieres entrar directo, acude entre las **08:30 y las 10:30 h** para desayunar, o recuerda que tienen varios salones repartidos en el propio pasadizo y servicio rápido para llevar si prefieres tomarlos paseando hacia la Plaza Mayor."
-      },
-      {
-        "heading": "Chocolatería 1902: cinco generaciones y chocolates a la carta",
-        "venue": "Chocolatería 1902",
-        "location": "C/ de San Martín, 2 · Metro Callao (L3, L5) u Ópera (L2, L5)",
-        "price": "Chocolate con churros o porras: ~6 € – 7,50 €",
-        "lat": 40.4181,
-        "lng": -3.7064,
-        "image": "images/venues/mad-churros-sec2.jpg",
-        "imageAlt": "Tazas de chocolate caliente artesanal y granos de cacao de Chocolatería 1902",
-        "imageCredit": "Chocolatería 1902 · Web oficial",
-        "content": "A apenas cuatro minutos a pie de San Ginés, en la calle de San Martín, **Chocolatería 1902** reúne cinco generaciones de maestros chocolateros y churreros con un diferencial clarísimo: aquí puedes elegir el **tipo de chocolate a la carta** (tradicional, 70 % cacao, con naranja, con canela, sin azúcar o con leche vegetal) y además disponen de **churros sin gluten** elaborados en freidora independiente para celíacos.\n\nEs la alternativa perfecta cuando San Ginés está hasta arriba o cuando en tu grupo hay distintas preferencias de cacao o intolerancias. Sus porras salen ligeras y nada aceitosas, y el salón interior es cálido y luminoso para descansar tras ver las luces de Callao y Preciados."
-      },
-      {
-        "heading": "Maestro Churrero: tradición artesana en Plaza de Jacinto Benavente",
-        "venue": "Maestro Churrero",
-        "location": "Plaza de Jacinto Benavente, 2 · Metro Sol (L1, L2, L3) o Tirso de Molina (L1)",
-        "price": "Chocolate con churros: ~5,50 € – 7,50 € (churros rellenos aparte)",
-        "lat": 40.4146,
-        "lng": -3.7037,
-        "image": "images/venues/mad-churros-sec3.jpg",
-        "imageAlt": "Porras doradas recién hechas acompañadas de taza caliente en Maestro Churrero",
-        "imageCredit": "Maestro Churrero · Web oficial",
-        "content": "Con más de un siglo de oficio familiar detrás, **Maestro Churrero** (en plena Plaza de Jacinto Benavente, a un paso de la Plaza Mayor y del Barrio de las Letras) combina la churrería madrileña de toda la vida con una carta muy golosa: además de sus **churros y porras clásicas**, preparan churros bañados en chocolate y versiones rellenas de crema, dulce de leche o cacao (*Churrogolosos*).\n\nTambién ofrecen opciones **sin gluten y veganas**, y cuentan con mesas amplias y formato *take away* muy práctico si vienes de recorrer el mercado navideño de la Plaza Mayor o el eje de la calle de Alcalá."
-      }
-    ],
-    "tips": [
-      "Para evitar las colas más largas en el centro (especialmente de 17:30 a 20:30 h en Navidad), ve a desayunar antes de las 10:30 h o a merendar justo a las 16:30 h.",
-      "Si alguien de tu grupo es celíaco o vegano, Chocolatería 1902 y Maestro Churrero tienen opciones específicas sin gluten.",
-      "En Madrid los churros finos suelen servirse en lazo y las porras son más gruesas y esponjosas: pide media de cada para compartir."
-    ],
-    "faq": [
-      {
-        "q": "¿Cuánto cuesta un chocolate con churros en Madrid?",
-        "a": "En las chocolaterías clásicas del centro (San Ginés, 1902 o Maestro Churrero) una taza de chocolate con ración de churros o porras cuesta entre 5,50 € y 7,50 € por persona."
-      },
-      {
-        "q": "¿Dónde tomar churros sin gluten en el centro de Madrid?",
-        "a": "Tanto Chocolatería 1902 (C/ San Martín, 2) como Maestro Churrero (Plaza de Jacinto Benavente, 2) ofrecen churros sin gluten preparados con protocolo específico."
-      },
-      {
-        "q": "¿Cuál es la mejor hora para ir a San Ginés sin cola?",
-        "a": "A primera hora de la mañana (entre las 08:30 y las 10:30 h) o a primera hora de la tarde (15:30–16:30 h), evitando el pico de merienda de las 18:00–20:30 h."
-      }
-    ],
-    "cta": {
-      "partner": "Chocolatería 1902",
-      "badge": "Carta oficial",
-      "title": "Ver carta de chocolates y churros artesanales en Madrid",
-      "description": "Consulta variedades de chocolate a la taza, horarios y opciones sin gluten en el centro.",
-      "url": "https://chocolateria1902.com/"
-    }
-  },
-  {
-    "id": "bcn-churrerias-2026",
-    "city": "Barcelona",
-    "category": "Gastronomía",
-    "slug": "mejores-churrerias-chocolate-con-churros-barcelona",
-    "title": "Las mejores churrerías y granjas de chocolate con churros en Barcelona",
-    "metaTitle": "Mejores churrerías y chocolate con churros en Barcelona",
-    "metaDescription": "Dónde tomar el mejor chocolate con churros y suís en Barcelona: Granja La Pallaresa y Dulcinea en Petritxol, Xurreria Trébol y Xurreria Laietana.",
-    "keyword": "mejores churrerias chocolate con churros barcelona",
-    "publishedAt": "2026-12-23",
-    "readTime": "6 min de lectura",
-    "priceRange": "4,50 € – 7,50 € por persona",
-    "neighborhoods": [
-      "Barri Gòtic (Carrer de Petritxol)",
-      "Gràcia / Eixample",
-      "Via Laietana / Born"
-    ],
-    "excerpt": "De las granjas centenarias del Carrer de Petritxol (La Pallaresa y Dulcinea) a la mítica Xurreria Trébol de Gràcia y Xurreria Laietana: guía con direcciones y precios.",
-    "image": "images/venues/bcn-churros-hero.jpg",
-    "imageAlt": "Churro recién hecho mojándose en una taza de chocolate espeso de Granja La Pallaresa en Barcelona",
-    "imageCredit": "Granja La Pallaresa · Web oficial",
-    "intro": "En Barcelona el ritual invernal del chocolate caliente tiene nombre propio: **las granjas históricas del Barri Gòtic**, donde el chocolate espeso se corona con una montaña de nata montada casera (*suís*) junto a churros crujientes o *melindros*. A esas instituciones de la calle Petritxol se suman churrerías míticas de barrio abiertas desde hace décadas. Aquí tienes las paradas imprescindibles en Barcelona con sus direcciones, precios orientativos y cuándo ir.",
-    "sections": [
-      {
-        "heading": "Carrer de Petritxol: Granja La Pallaresa (1947) y Granja Dulcinea (1941)",
-        "venue": "Granja La Pallaresa y Granja Dulcinea",
-        "location": "C/ de Petritxol, 11 y C/ de Petritxol, 2 (Barri Gòtic) · Metro Liceu (L3) o Plaça Catalunya",
-        "price": "Chocolate o suís con churros: ~5,50 € – 7,50 €",
-        "lat": 41.3831,
-        "lng": 2.1735,
-        "image": "images/venues/bcn-churros-sec1.jpg",
-        "imageAlt": "Taza de chocolate a la taza con plato de churros dorados en una granja tradicional de Barcelona",
-        "imageCredit": "Wikimedia Commons · Chocolate con churros",
-        "content": "El estrecho y peatonal **Carrer de Petritxol**, a dos pasos de La Rambla y de la Basílica de Santa Maria del Pi, es literalmente la calle del chocolate de Barcelona. En el número 11 aguarda **Granja La Pallaresa** (abierta desde **1947**), famosa por sus camareros con pajarita, su chocolate espesísimo y su legendario **suís** coronado con nata montada artesana que se deshace lentamente sobre la taza.\n\nA pocos metros, en el número 2, **Granja Dulcinea** (fundada en **1941**) conserva intactas sus mesas de mármol y su ambiente de merienda literaria del siglo XX. En ambas conviene evitar las 18:30 h del sábado si no quieres esperar cola en la calle; llegar sobre las **16:15 h** o a media mañana te asegura mesa casi al momento."
-      },
-      {
-        "heading": "Xurreria Trébol: un mito en Gràcia / Eixample con churros clásicos y rellenos",
-        "venue": "Xurreria Trébol",
-        "location": "C/ de Còrsega, 341 · Metro Diagonal (L3, L5) / FGC Provença",
-        "price": "Raciones clásicas desde ~2,50 € · Rellenos 2,50 € – 3,50 €",
-        "lat": 41.3967,
-        "lng": 2.1592,
-        "image": "images/venues/bcn-churros-sec2.jpg",
-        "imageAlt": "Churros crujientes acompañados de chocolate negro fundido para mojar",
-        "imageCredit": "Wikimedia Commons · Churros y chocolate negro",
-        "content": "Si te mueves por la frontera entre el **Eixample y Gràcia**, **Xurreria Trébol** (Carrer de Còrsega, 341) es una institución local con décadas de historia y famosa en toda la ciudad por abrir de forma ininterrumpida los fines de semana. Sus churros tradicionales salen crujientes y recién espolvoreados con azúcar al instante.\n\nAdemás de la ración clásica con vaso de chocolate caliente para llevar, son conocidísimos por sus **churros rellenos** (crema de cacao, dulce de leche, vainilla o cremas especiales) y por ofrecer opciones veganas, lo que la convierte en una parada muy práctica si paseas por Passeig de Gràcia o las calles iluminadas de Vila de Gràcia."
-      },
-      {
-        "heading": "Xurreria Laietana: churros artesanos al peso desde 1962",
-        "venue": "Xurreria Laietana",
-        "location": "Via Laietana, 46 · Metro Urquinaona (L1, L4) o Jaume I (L4)",
-        "price": "Churros al peso y vaso de chocolate: ~4 € – 6 €",
-        "lat": 41.3863,
-        "lng": 2.1763,
-        "image": "images/venues/bcn-churros-sec3.jpg",
-        "imageAlt": "Plato de churros de lazo recién hechos junto a una taza de chocolate caliente",
-        "imageCredit": "Wikimedia Commons · Chocolate con churros de lazo",
-        "content": "En activo desde **1962**, **Xurreria Laietana** es una de las churrerías con más solera del centro de Barcelona, a medio camino entre el Born y la Catedral. Su formato tradicional permite pedir los **churros al peso** (100 g, 250 g o por unidades) recién salidos de la freidora frente a ti, acompañados de un vaso de chocolate caliente bien denso para mojar.\n\nAl estar pegada a la Catedral y a cinco minutos del Mercat de Santa Caterina, es una parada perfecta y económica para recargar energías mientras recorres las luces del Gòtic o bajas hacia Nadal al Port."
-      }
-    ],
-    "tips": [
-      "En las granjas de Petritxol pide un «suís» (chocolate a la taza con nata montada casera) si quieres vivir la merienda barcelonesa clásica.",
-      "Si vas en fin de semana navideño, acude a Petritxol a las 16:00–16:30 h o por la mañana para esquivar las colas de las 18:30 h.",
-      "También en el Raval (C/ d'en Xuclà, 4) tienes Granja Viader, abierta desde 1870 y cuna del Cacaolat, otra joya histórica para merendar."
-    ],
-    "faq": [
-      {
-        "q": "¿Cuál es la calle famosa del chocolate con churros en Barcelona?",
-        "a": "El Carrer de Petritxol, en el Barri Gòtic, donde conviven dos instituciones históricas: Granja La Pallaresa (1947) y Granja Dulcinea (1941)."
-      },
-      {
-        "q": "¿Cuánto cuesta merendar chocolate con churros en Barcelona?",
-        "a": "En las granjas históricas del Gòtic ronda los 5,50 € – 7,50 € por persona; en churrerías de mostrador como Laietana o Trébol puedes merendar por 4 € – 6 €."
-      },
-      {
-        "q": "¿Qué es un suís en las chocolaterías de Barcelona?",
-        "a": "Es la bebida icónica de las granjas catalanas: una taza de chocolate caliente espeso coronada con una generosa porción de nata montada fresca."
-      }
-    ],
-    "cta": {
-      "partner": "Granja La Pallaresa",
-      "badge": "Web oficial",
-      "title": "Consultar horarios de Granja La Pallaresa en Petritxol",
-      "description": "Revisa horarios de apertura en festivos navideños y su carta clásica de chocolate, suís y churros.",
-      "url": "https://www.granjaixocolaterialapallaresa.com/"
-    }
-  },
-  {
-    "id": "vlc-churrerias-2026",
-    "city": "Valencia",
-    "category": "Gastronomía",
-    "slug": "mejores-churrerias-chocolate-con-churros-valencia",
-    "title": "Las mejores churrerías y sitios de chocolate con churros en Valencia",
-    "metaTitle": "Mejores churrerías y chocolate con churros en Valencia",
-    "metaDescription": "Dónde tomar el mejor chocolate con churros y buñuelos de calabaza en Valencia: Santa Catalina, Horchatería Fabián, El Collado y El Contraste en Ruzafa.",
-    "keyword": "mejores churrerias chocolate con churros valencia",
-    "publishedAt": "2026-12-23",
-    "readTime": "6 min de lectura",
-    "priceRange": "5 € – 8 € por persona",
-    "neighborhoods": [
-      "Ciutat Vella (Santa Catalina)",
-      "Mercado Central / Lonja",
-      "Ruzafa"
-    ],
-    "excerpt": "En Valencia el invierno sabe a chocolate espeso con churros y buñuelos de calabaza: de los azulejos centenarios de Santa Catalina a Horchatería Fabián, El Collado y El Contraste.",
-    "image": "images/venues/vlc-churros-hero.jpg",
-    "imageAlt": "Churro crujiente mojándose en una taza de chocolate caliente de Horchatería Santa Catalina en Valencia",
-    "imageCredit": "Horchatería Santa Catalina · Web oficial",
-    "intro": "En verano son templos de la horchata y los fartons, pero en cuanto llega diciembre las horchaterías históricas de Valencia encienden sus calderos de **chocolate espeso** y empiezan a freír **churros crujientes y buñuelos de calabaza** recién hechos. Desde los azulejos de Manises de **Santa Catalina** hasta los obradores familiares de **Fabián**, **El Collado** y **Ruzafa**, esta es la ruta definitiva para merendar en Valencia.",
-    "sections": [
-      {
-        "heading": "Horchatería Santa Catalina: dos siglos de historia y azulejos de Manises",
-        "venue": "Horchatería Santa Catalina",
-        "location": "Plaça de Santa Caterina, 6 · Ciutat Vella (junto a Plaza de la Reina)",
-        "price": "Taza de chocolate + ración de churros o buñuelos: ~6 € – 8 €",
-        "lat": 39.4741,
-        "lng": -0.3764,
-        "image": "images/venues/vlc-churros-sec1.jpg",
-        "imageAlt": "Taza de chocolate a la taza de Santa Catalina acompañada de buñuelos recién hechos",
-        "imageCredit": "Horchatería Santa Catalina · Especialidades oficiales",
-        "content": "Situada a los pies del campanario barroco de Santa Catalina y a un paso de la Plaza de la Reina, **Horchatería Santa Catalina** es una de las paradas más bonitas de toda España para tomar un chocolate caliente: su interior está revestido de **cerámica tradicional de Manises** y mármoles clásicos que te transportan a otra época.\n\nSu chocolate a la taza es denso y aromático, y puedes acompañarlo tanto de **churros tradicionales** como de **buñuelos de calabaza** recién hechos. Si vas en fin de semana navideño, intenta acercarte antes de las 17:00 h o por la mañana tras pasear por la Plaza de la Virgen para conseguir mesa dentro sin espera."
-      },
-      {
-        "heading": "Horchatería Fabián y Horchatería El Collado: los favoritos de los locales",
-        "venue": "Horchatería Fabián (C/ Moratín) y Horchatería El Collado (C/ Ercilla)",
-        "location": "C/ de Moratín, 1 y C/ d'Ercilla, 13 · Ciutat Vella (junto al Ayuntamiento y Mercado Central)",
-        "price": "Chocolate con churros o buñuelos: ~5 € – 7 €",
-        "lat": 39.4713,
-        "lng": -0.3762,
-        "image": "images/venues/vlc-churros-sec2.jpg",
-        "imageAlt": "Chocolate espeso recién vertido en taza blanca junto a un churro crujiente",
-        "imageCredit": "Horchatería Santa Catalina · Chocolate a la taza",
-        "content": "Si preguntas a un valenciano dónde comer los mejores buñuelos y churros sin postureo, casi siempre salen estos dos nombres históricos del centro. **Horchatería Fabián** (actualmente en Carrer de Moratín, 1, junto a la Plaza del Ayuntamiento) es famosa por su trato cercano y sus **buñuelos de calabaza caseros** ligeros y nada grasientos, perfectos para mojar en chocolate bien caliente.\n\nA cinco minutos, pegada a la Lonja de la Seda y al Mercado Central, **Horchatería El Collado** (Carrer d'Ercilla, 13) lleva más de un siglo sirviendo chocolate espeso y masa recién frita a precios populares. Es el descanso ideal tras visitar el Belén del Ayuntamiento o el Mercado de Tapinería."
-      },
-      {
-        "heading": "Buñolería El Contraste en Ruzafa y Chocolatería Valor en Plaza de la Reina",
-        "venue": "Buñolería El Contraste (Ruzafa) y Chocolatería Valor",
-        "location": "C/ de Sant Valero, 12 (Ruzafa) · Plaza de la Reina, 20",
-        "price": "Merienda completa: ~5 € – 7,50 €",
-        "lat": 39.4631,
-        "lng": -0.3736,
-        "image": "images/venues/vlc-churros-sec3.jpg",
-        "imageAlt": "Churros crujientes azucarados servidos con taza de chocolate caliente",
-        "imageCredit": "Unsplash · Chocolate con churros",
-        "content": "Fuera de Ciutat Vella, el barrio de **Ruzafa** tiene su propio santuario en **Buñolería El Contraste** (Carrer de Sant Valero, 12), una dirección imprescindible para probar tanto **churros** como **buñuelos de calabaza y de viento** durante todo el invierno, en un ambiente de barrio auténtico y mucho más relajado que el eje de la Catedral.\n\nY si te apetece un chocolate alicantino de referencia con distintos porcentajes de cacao (incluido chocolate puro o con leche) y mesas amplias en pleno corazón peatonal, **Chocolatería Valor** en la renovada Plaza de la Reina es una apuesta segura para familias con niños."
-      }
-    ],
-    "tips": [
-      "En Valencia no te quedes solo con los churros: pide media ración de buñuelos de calabaza recién hechos para probar el clásico local.",
-      "Las horas punta en Ciutat Vella son entre las 17:30 y las 19:30 h; desayunar a media mañana o merendar a las 16:30 h te ahorra colas.",
-      "Si paseas por Ruzafa para ver sus calles iluminadas en Navidad, Buñolería El Contraste te pilla justo de paso."
-    ],
-    "faq": [
-      {
-        "q": "¿Cuál es la chocolatería más emblemática de Valencia?",
-        "a": "Horchatería Santa Catalina (Plaça de Santa Caterina, 6), famosa por sus más de dos siglos de historia, su decoración de cerámica de Manises y su chocolate con churros y buñuelos."
-      },
-      {
-        "q": "¿Cuánto cuesta un chocolate con churros o buñuelos en Valencia?",
-        "a": "Entre 5 € y 8 € por persona sumando taza de chocolate a la taza y ración de churros o buñuelos de calabaza."
-      },
-      {
-        "q": "¿Dónde tomar buenos buñuelos con chocolate en Ruzafa?",
-        "a": "En Buñolería El Contraste (Carrer de Sant Valero, 12), uno de los locales más queridos por los vecinos del barrio."
-      }
-    ],
-    "cta": {
-      "partner": "Horchatería Santa Catalina",
-      "badge": "Web oficial",
-      "title": "Consultar carta y horarios de Horchatería Santa Catalina",
-      "description": "Descubre las especialidades de invierno, chocolate a la taza, churros y buñuelos en pleno centro de Valencia.",
-      "url": "https://www.horchateriasantacatalina.com/"
-    }
-  },
-  {
-    "id": "sev-churrerias-2026",
-    "city": "Sevilla",
-    "category": "Gastronomía",
-    "slug": "mejores-churrerias-chocolate-con-churros-sevilla",
-    "title": "Las mejores churrerías y sitios de chocolate con churros en Sevilla",
-    "metaTitle": "Mejores churrerías y calentitos con chocolate en Sevilla",
-    "metaDescription": "Dónde tomar los mejores calentitos y chocolate con churros en Sevilla: Bar El Comercio (1904), Kukuchurro en Triana y Kiosko de la Macarena.",
-    "keyword": "mejores churrerias chocolate con churros calentitos sevilla",
-    "publishedAt": "2026-12-23",
-    "readTime": "6 min de lectura",
-    "priceRange": "3,50 € – 7 € por persona",
-    "neighborhoods": [
-      "Centro (Salvador / Setas)",
-      "Triana (Altozano)",
-      "Macarena"
-    ],
-    "excerpt": "En Sevilla se llaman «calentitos» y se disfrutan de rueda o de papa: del legendario Bar El Comercio (1904) a Triana y el clásico kiosko frente al Arco de la Macarena.",
-    "image": "images/venues/sev-churros-hero.jpg",
-    "imageAlt": "Taza de chocolate espeso caliente con plato de churros recién hechos sobre mesa de mármol",
-    "imageCredit": "Unsplash · Chocolate con churros artesanal",
-    "intro": "En Sevilla el chocolate con churros tiene vocabulario y reglas propias: aquí se piden **«calentitos»** —ya sean **de rueda** (en espiral, gruesos y muy crujientes por fuera) o **de papa** (más finos y tiernos)— y casi siempre son un ritual sagrado de **mañana**, aunque algunas instituciones centenarias también encienden el perol por la tarde. Aquí tienes las mejores paradas de Sevilla con direcciones, precios y consejos locales.",
-    "sections": [
-      {
-        "heading": "Bar El Comercio: institución sevillana desde 1904 (mañana y tarde)",
-        "venue": "Bar El Comercio",
-        "location": "C/ Lineros, 9 · Centro (entre Plaza del Salvador y Las Setas)",
-        "price": "Ración de churros con taza de chocolate: ~5 € – 7 €",
-        "lat": 37.3902,
-        "lng": -5.9936,
-        "image": "images/venues/sev-churros-sec1.jpg",
-        "imageAlt": "Churro recién mojado en taza de chocolate caliente espeso",
-        "imageCredit": "Wikimedia Commons · Churros con chocolate",
-        "content": "Si solo pudieras elegir una churrería en Sevilla, el consenso local es abrumador: **Bar El Comercio** (Calle Lineros, 9), abierto desde **1904** con su barra clásica de madera y azulejos. Sus **churros de rueda** salen ligeros, crujientes y nada grasientos, y el chocolate a la taza tiene el punto exacto de espesor para mojar sin resultar pesado.\n\nSu gran ventaja frente a la mayoría de puestos sevillanos es que **sirven churros tanto por la mañana como por la tarde**, así que es la parada perfecta para merendar justo antes o después de ver Las Setas iluminadas o el videomapping de la Plaza de San Francisco. Las raciones son generosas y cunden mucho para compartir."
-      },
-      {
-        "heading": "Triana: Kukuchurro junto al Altozano y las calenterías del barrio",
-        "venue": "Kukuchurro y calenterías de Triana",
-        "location": "C/ San Jacinto, 6 (junto a Plaza del Altozano y Puente de Triana)",
-        "price": "Ración de churros ~2,30–2,50 € · Chocolate ~2,50 €",
-        "lat": 37.3849,
-        "lng": -6.0044,
-        "image": "images/venues/sev-churros-sec2.jpg",
-        "imageAlt": "Taza de chocolate espeso con churros crujientes servidos en mesa tradicional",
-        "imageCredit": "Wikimedia Commons · Chocolate a la taza y churros",
-        "content": "Cruzar el **Puente de Triana** por la mañana con olor a masa recién frita es otro de los grandes placeres de Sevilla. Nada más pisar la peatonal calle San Jacinto, **Kukuchurro** (San Jacinto, 6) ofrece calentitos recién hechos y chocolate caliente en formato ágil, tanto para desayunar al sol como para merendar tras pasear por la calle Betis.\n\nEn el entorno de Triana y Los Remedios también mantienen enorme fama puestos de barrio como *Calentería El Barba*, donde por menos de cinco euros combinas una buena bolsa de calentitos (de rueda o de papa) con vaso de chocolate caliente."
-      },
-      {
-        "heading": "Kiosko de Calentitos de la Macarena: el puesto callejero más querido",
-        "venue": "Kiosko de Calentitos Macarena",
-        "location": "C/ Don Fadrique, 1 (frente al Arco y la Basílica de la Macarena)",
-        "price": "Medias raciones y raciones de 1,30 € a 2,50 €",
-        "lat": 37.4027,
-        "lng": -5.9896,
-        "image": "images/venues/sev-churros-sec3.jpg",
-        "imageAlt": "Churros crujientes recién hechos servidos en vaso de papel para llevar",
-        "imageCredit": "Wikimedia Commons · Churros para llevar",
-        "content": "Frente al histórico **Arco de la Macarena** y el Parlamento de Andalucía, este pequeño quiosco familiar lleva décadas despachando algunos de los calentitos más baratos y auténticos de Sevilla. Aquí puedes elegir entre **calentitos de rueda** o **de papa** recién cortados en cartucho de papel a precios imbatibles (desde 1,30 €).\n\n**Cómo lo hacen los sevillanos:** compras tu cartucho de calentitos en el kiosko y te sientas en las terrazas de los bares vecinos —como el clásico Bar Plata— a pedir tu café o tu taza de chocolate. Recuerda madrugar porque funciona en horario de mañana (aprox. 07:30 a 12:30 h)."
-      }
-    ],
-    "tips": [
-      "En Sevilla pide «calentitos»: los de rueda son gruesos y crujientes; los de papa son más finos y blanditos.",
-      "La mayoría de quioscos callejeros solo abren por la mañana (hasta las 12:00–12:30 h); para merendar por la tarde ve a Bar El Comercio o Kukuchurro.",
-      "Los domingos y festivos de Navidad ve antes de las 10:00 h a Bar El Comercio si quieres evitar espera en la puerta."
-    ],
-    "faq": [
-      {
-        "q": "¿Cuál es la churrería más famosa del centro de Sevilla?",
-        "a": "Bar El Comercio (C/ Lineros, 9), abierto desde 1904 y uno de los pocos clásicos donde sirven churros de rueda y chocolate caliente tanto de mañana como de tarde."
-      },
-      {
-        "q": "¿Qué diferencia hay entre churros de rueda y de papa en Sevilla?",
-        "a": "Los de rueda se fríen en espiral grande y quedan gruesos y crujientes por fuera (similares a la porra); los de papa son más finos, suaves y tiernos."
-      },
-      {
-        "q": "¿Cuánto cuesta desayunar calentitos con chocolate en Sevilla?",
-        "a": "En quioscos tradicionales como la Macarena o Triana entre 3,50 € y 5 €; en mesa en Bar El Comercio entre 5 € y 7 € por persona."
-      }
-    ],
-    "cta": {
-      "partner": "Kukuchurro Sevilla",
-      "badge": "Web oficial",
-      "title": "Ver ubicación y horarios de Kukuchurro en Triana",
-      "description": "Consulta su carta de calentitos, chocolate a la taza y horario festivo en el corazón de Triana.",
-      "url": "https://kukuchurro.com/"
-    }
-  },
-  {
-    "id": "tol-churrerias-2026",
-    "city": "Toledo",
-    "category": "Gastronomía",
-    "slug": "mejores-churrerias-chocolate-con-churros-toledo",
-    "title": "Las mejores churrerías y sitios de chocolate con churros en Toledo",
-    "metaTitle": "Mejores churrerías y chocolate con churros en Toledo",
-    "metaDescription": "Dónde tomar el mejor chocolate con churros en Toledo: el histórico Kiosco Catalino en La Vega, obradores con chocolate en Zocodover y consejos para entrar en calor.",
-    "keyword": "mejores churrerias chocolate con churros toledo",
-    "publishedAt": "2026-12-23",
-    "readTime": "6 min de lectura",
-    "priceRange": "4 € – 7 € por persona",
-    "neighborhoods": [
-      "Parque de la Vega (Puerta de Bisagra)",
-      "Plaza de Zocodover",
-      "Casco Histórico"
-    ],
-    "excerpt": "Del mítico Kiosco Catalino en el Parque de la Vega a las cafeterías y obradores de Zocodover donde acompañar el chocolate caliente con churros o mazapán recién horneado.",
-    "image": "images/venues/tol-churros-hero.jpg",
-    "imageAlt": "Ruedas recién fritas de churros y porras artesanales en bandeja de churrería tradicional",
-    "imageCredit": "Wikimedia Commons · Churros y porras artesanales",
-    "intro": "Con el frío seco de la meseta en diciembre, pocas cosas reconfortan tanto tras subir las cuestas del Casco Histórico de Toledo como un **tazón de chocolate caliente con churros o porras crujientes**. Desde el legendario **Kiosco Catalino** junto a la Puerta de Bisagra hasta las cafeterías con vistas en **Plaza de Zocodover** —donde puedes combinar el chocolate con auténtico mazapán toledano—, aquí tienes las mejores paradas para desayunar o merendar en Toledo.",
-    "sections": [
-      {
-        "heading": "Kiosco Catalino (Parque de la Vega): el gran icono churrero de Toledo",
-        "venue": "Kiosco Catalino",
-        "location": "Parque de la Vega, C/ Cardenal Tavera, s/n · Junto a la Puerta de Bisagra",
-        "price": "Chocolate con churros o porras: ~4 € – 6 €",
-        "lat": 39.8634,
-        "lng": -4.0252,
-        "image": "images/venues/tol-churros-sec1.jpg",
-        "imageAlt": "Plato de churros dorados crujientes junto a una taza blanca de chocolate espeso",
-        "imageCredit": "Wikimedia Commons · Chocolate con churros tradicional",
-        "content": "Si preguntas a cualquier toledano dónde ir a por churros, la primera respuesta es siempre la misma: **Kiosco Catalino**, en el histórico **Parque de la Vega**, a un paso de la Puerta de Bisagra y a unos 10 minutos a pie bajando desde Zocodover por el Miradero. Es el referente intergeneracional de la ciudad tanto para desayunos de domingo como para meriendas de invierno.\n\nSirven **churros crujientes y porras esponjosas** recién hechos junto a un chocolate tradicional espeso pero fácil de tomar, con una amplia terraza exterior rodeada de árboles y vistas a las murallas. Se pide directamente en barra y conviene ir antes de las **10:30 h** en fin de semana para evitar las colas del desayuno."
-      },
-      {
-        "heading": "Plaza de Zocodover y Casco Histórico: chocolate caliente entre luces y mazapán",
-        "venue": "Obradores y cafeterías de Plaza de Zocodover (entorno Santo Tomé)",
-        "location": "Plaza de Zocodover y Calle del Comercio · Casco Histórico de Toledo",
-        "price": "Chocolate con churros o dulces artesanales: ~5 € – 7 €",
-        "lat": 39.8595,
-        "lng": -4.0213,
-        "image": "images/venues/tol-churros-sec2.jpg",
-        "imageAlt": "Porras artesanas recién hechas acompañadas de taza de chocolate caliente",
-        "imageCredit": "Wikimedia Commons · Porras y chocolate a la taza",
-        "content": "Si estás ya arriba en el Casco Histórico viendo el espectáculo de luz y sonido de **Zocodover** o el mercado de la Plaza del Ayuntamiento, no hace falta bajar de la muralla para entrar en calor. En la propia **Plaza de Zocodover** y las calles aledañas (como la Calle del Comercio) encontrarás cafeterías clásicas que sirven chocolate a la taza con churros durante toda la tarde.\n\nAdemás, los obradores históricos de **Mazapán Santo Tomé** permiten rematar la merienda con el maridaje más toledano posible: una taza de chocolate espeso acompañada de figuritas de mazapán o delicias recién horneadas."
-      },
-      {
-        "heading": "Chocolaterías clásicas del centro y truco para enlazar con tu ruta navideña",
-        "venue": "Chocolaterías del Casco Antiguo (eje Zocodover–Catedral)",
-        "location": "Eje Calle del Comercio – Hombre de Palo – Plaza del Ayuntamiento",
-        "price": "Merienda completa: ~4,50 € – 7 €",
-        "lat": 39.8577,
-        "lng": -4.0235,
-        "image": "images/venues/tol-churros-sec3.jpg",
-        "imageAlt": "Taza humeante de chocolate caliente denso de invierno",
-        "imageCredit": "Unsplash · Chocolate caliente artesanal",
-        "content": "Para cuadrar una jornada redonda en Toledo durante las vacaciones navideñas, la estrategia que mejor funciona es **desayunar en Kiosco Catalino** en el Parque de la Vega nada más aparcar junto a Safont o Bisagra, subir descansado en las escaleras mecánicas al Casco Histórico y reservar la tarde para merendar un **chocolate caliente en el entorno de Zocodover** justo antes del primer pase de luces de las 19:00 h.\n\nSi vas en sábado o domingo con niños, evita apurar hasta las 18:30 h para buscar mesa cubierta en el centro: entrar a merendar a las **17:15 h** te garantiza sitio caliente y te deja libre a tiempo para ver iluminarse la plaza."
-      }
-    ],
-    "tips": [
-      "Kiosco Catalino está en el Parque de la Vega (junto a Puerta de Bisagra), perfecto para desayunar antes de subir al Casco Histórico.",
-      "Los fines de semana y festivos de 10:00 a 12:00 h se forma cola en Kiosco Catalino: madruga un poco o ve a primera hora de la tarde.",
-      "Combina el chocolate caliente del centro con un par de piezas de mazapán artesano recién hecho en los obradores de Zocodover."
-    ],
-    "faq": [
-      {
-        "q": "¿Cuál es la churrería más famosa de Toledo?",
-        "a": "Kiosco Catalino, en el Parque de la Vega (junto a la Puerta de Bisagra), todo un clásico local para tomar chocolate con churros y porras."
-      },
-      {
-        "q": "¿Cuánto cuesta un chocolate con churros en Toledo?",
-        "a": "Entre 4 € y 6 € en Kiosco Catalino y entre 5 € y 7 € en cafeterías del entorno de Plaza de Zocodover."
-      },
-      {
-        "q": "¿Cómo llegar a Kiosco Catalino desde Plaza de Zocodover?",
-        "a": "Está a unos 10–15 minutos caminando cuesta abajo pasando por el Paseo del Miradero y la Puerta de Bisagra."
-      }
-    ],
-    "cta": {
-      "partner": "Turismo de Toledo",
-      "badge": "Guía oficial",
-      "title": "Planificar tu ruta navideña y gastronómica por Toledo",
-      "description": "Descubre horarios de monumentos, mercados de Navidad y rutas por el Casco Histórico de Toledo.",
-      "url": "https://turismo.toledo.es/"
-    }
-  },
-  {
     "id": "mad-nochevieja-2026-guia",
     "city": "Madrid",
     "category": "Planes Diferentes",
@@ -910,6 +475,831 @@
     }
   },
   {
+    "id": "mad-roscones-reyes-2027",
+    "city": "Madrid",
+    "category": "Gastronomía",
+    "slug": "mejores-roscones-de-reyes-madrid-2027",
+    "title": "Los mejores roscones de Reyes en Madrid 2027: obradores, precios y cuándo encargar",
+    "metaTitle": "Mejores roscones de Reyes en Madrid 2027: precios y reservas | QuePlanHoy",
+    "metaDescription": "Dónde comprar los mejores roscones de Reyes artesanales en Madrid en 2027: La Duquesita, El Horno de Babette y Pan.Delirio. Precios reales, direcciones y cómo evitar colas.",
+    "keyword": "mejores roscones de reyes madrid 2027",
+    "publishedAt": "2026-12-28",
+    "readTime": "6 min",
+    "priceRange": "Desde 22 €",
+    "neighborhoods": [
+      "Justicia",
+      "Salamanca",
+      "Chamberí",
+      "Sol"
+    ],
+    "excerpt": "Guía verificada para acertar con el roscón de Reyes en Madrid este 2027: masa madre, agua de azahar natural, precios por tamaño y hasta qué día admiten encargos.",
+    "image": "images/venues/mad-roscon-hero.jpg",
+    "imageAlt": "Roscón de Reyes artesanal recién horneado con naranja confitada y azúcar perlado en Madrid",
+    "imageCredit": "El Horno de Babette",
+    "intro": "En Madrid, la carrera por el mejor roscón de Reyes arranca justo después de Nochebuena y alcanza su pico los días 4 y 5 de enero. Si buscas una miga tierna, fermentación lenta con mantequilla de verdad y agua de azahar natural —lejos de los bollos industriales de supermercado—, conviene tener fichados los obradores que agotan existencias cada año y saber cuánto cuesta cada formato y si aceptan reserva previa.",
+    "sections": [
+      {
+        "heading": "1. La Duquesita (Oriol Balaguer): el equilibrio clásico en Justicia",
+        "venue": "La Duquesita",
+        "location": "Calle de Fernando VI, 2 (Metro: Alonso Martínez / Chueca)",
+        "price": "Sin relleno desde ~22 € (pequeño) · Con nata, trufa o crema tostada desde ~32 €",
+        "lat": 40.4254,
+        "lng": -3.6974,
+        "image": "images/venues/mad-roscon-sec1.jpg",
+        "imageAlt": "Roscón de Reyes tradicional de La Duquesita en la calle Fernando VI de Madrid",
+        "imageCredit": "La Duquesita",
+        "content": "La pastelería centenaria dirigida por Oriol Balaguer firma uno de los roscones más equilibrados de Madrid: masa brioche de fermentación prolongada, aroma muy limpio a azahar y fruta escarchada de calidad que se come de verdad. Lo elaboran tanto sin relleno como con nata montada al momento, trufa o crema tostada. El 4 y el 5 de enero se forman colas desde primera hora en Fernando VI, así que merece la pena encargarlo online o en tienda antes del 2 de enero para pasar solo a recoger."
+      },
+      {
+        "heading": "2. El Horno de Babette: la miga más aireada con fermentación natural",
+        "venue": "El Horno de Babette",
+        "location": "Calle de Ayala, 79 / Joaquín Costa, 27 / Orellana, 16 (varias tiendas en Madrid)",
+        "price": "Formato 530 g sin relleno ~29,95 € (nata aparte para rellenar en casa)",
+        "lat": 40.4278,
+        "lng": -3.6799,
+        "image": "images/venues/mad-roscon-sec2.jpg",
+        "imageAlt": "Corte esponjoso del roscón de Reyes de masa madre de El Horno de Babette en Madrid",
+        "imageCredit": "El Horno de Babette",
+        "content": "El obrador de Beatriz Echeverría es referencia absoluta para quienes priorizan la textura de la masa por encima del relleno. Su roscón destaca por el alveolado ligero, el sabor a mantequilla fresca, ralladura natural de cítricos y almendra fileteada sin fruta escarchada pesada. Puedes reservarlo por adelantado en su web seleccionando tienda y franja de recogida; además suelen ofrecer tarrina de nata fresca aparte para montarlo justo antes de servir y que la miga no se humedezca."
+      },
+      {
+        "heading": "3. Pan.Delirio y La Mallorquina: del roscón premiado al clásico de Sol",
+        "venue": "Pan.Delirio (Juan Bravo, 21) y La Mallorquina (Puerta del Sol, 8)",
+        "location": "Calle de Juan Bravo, 21 (Salamanca) y Puerta del Sol, 8 (Centro)",
+        "price": "Pan.Delirio: 1/2 kg ~26 € · 1 kg ~46 € | La Mallorquina: desde ~24 €",
+        "lat": 40.4326,
+        "lng": -3.6845,
+        "image": "images/venues/mad-roscon-sec3.jpg",
+        "imageAlt": "Roscón de Reyes artesanal de fermentación lenta de Pan.Delirio en el barrio de Salamanca",
+        "imageCredit": "Pan.Delirio",
+        "content": "En Pan.Delirio elaboran uno de los roscones más premiados de la capital con más de 72 horas de proceso, harina molida a la piedra, aceite de oliva virgen extra, mantequilla y miel ecológica, disponible en medio kilo y kilo (también envían a domicilio en Madrid). Si prefieres un bocado castizo de toda la vida sin encargo previo, La Mallorquina en la Puerta del Sol despacha roscones sin relleno y con nata recién montada durante todo el día, ideal si te pilla el 5 de enero sin reserva."
+      }
+    ],
+    "tips": [
+      "Reserva antes del 2 de enero en La Duquesita, Babette y Pan.Delirio: los cupos de recogida del día 5 suelen agotarse 72 horas antes.",
+      "Si compras el roscón el día 4 para desayunar el 6, cómpralo sin relleno (o con la nata aparte) y guárdalo bien cerrado en su caja a temperatura ambiente, nunca en la nevera.",
+      "Para evitar esperas de más de 40 minutos en tienda el día 5, elige recogida entre las 9:00 y las 10:30 h o a primera hora de la tarde."
+    ],
+    "faq": [
+      {
+        "q": "¿Cuánto cuesta un buen roscón de Reyes artesanal en Madrid en 2027?",
+        "a": "Un roscón artesanal de medio kilo (4–6 raciones) sin relleno cuesta entre 22 € y 30 € en los mejores obradores de Madrid, y entre 32 € y 46 € si es de 1 kg o va relleno de nata fresca o trufa."
+      },
+      {
+        "q": "¿Dónde comprar roscón de Reyes en Madrid sin reserva el 5 de enero?",
+        "a": "La Mallorquina (Puerta del Sol, 8) y las tiendas de Panod o Moulin Chocolat suelen sacar horneados continuos sin reserva, aunque conviene ir antes de las 11:00 h."
+      }
+    ],
+    "cta": "¿Ya tienes fichado tu obrador? Enlaza la recogida del roscón con nuestra guía de la Cabalgata de Reyes 2027 en Madrid y las mejores churrerías de la ciudad."
+  },
+  {
+    "id": "bcn-roscones-reyes-2027",
+    "city": "Barcelona",
+    "category": "Gastronomía",
+    "slug": "mejores-roscones-de-reyes-barcelona-2027",
+    "title": "Los mejores tortells de Reis en Barcelona 2027: obradores, precios y encargos",
+    "metaTitle": "Mejores tortells de Reis en Barcelona 2027: precios y pastelerías | QuePlanHoy",
+    "metaDescription": "Dónde comprar el mejor tortell de Reis artesanal en Barcelona en 2027: Pastelería Hofmann, Oriol Balaguer y Escribà. Precios de mazapán y nata, horarios y reservas.",
+    "keyword": "mejores tortells de reis barcelona 2027",
+    "publishedAt": "2026-12-28",
+    "readTime": "6 min",
+    "priceRange": "Desde 18 €",
+    "neighborhoods": [
+      "El Born",
+      "Eixample",
+      "Sarrià-Sant Gervasi",
+      "Gran Via"
+    ],
+    "excerpt": "Del clásico tortell de mazapán a los brioches de alta pastelería con nata fresca: guía práctica con precios y tiendas para encargar el mejor tortell de Reis en Barcelona.",
+    "image": "images/venues/bcn-roscon-hero.jpg",
+    "imageAlt": "Tortell de Reis artesanal con fruta confitada y azúcar en Barcelona",
+    "imageCredit": "Pastisseria Escribà",
+    "intro": "En Barcelona el 6 de enero gira alrededor del tortell de Reis: tradicionalmente relleno de mazapán artesano de almendra, aunque cada año ganan terreno las versiones de nata montada, trufa y crema quemada. Los grandes obradores de la ciudad abren reservas a finales de diciembre y el día 5 las colas dan la vuelta a la manzana, por lo que conviene saber exactamente qué formato encargar y en qué tienda recogerlo.",
+    "sections": [
+      {
+        "heading": "1. Pastisseria Escribà: el clásico de Gran Via y La Rambla",
+        "venue": "Pastisseria Escribà",
+        "location": "Gran Via de les Corts Catalanes, 546 (Eixample) y La Rambla, 83",
+        "price": "Desde ~25 € (pequeño) hasta ~45 € (familiar de 8–10 raciones)",
+        "lat": 41.3837,
+        "lng": 2.1592,
+        "image": "images/venues/bcn-roscon-sec1.jpg",
+        "imageAlt": "Elaboración tradicional de tortells de Reis en Pastisseria Escribà de Barcelona",
+        "imageCredit": "Pastisseria Escribà",
+        "content": "Más de un siglo de oficio avalan los tortells de la familia Escribà. Su versión más buscada es la clásica de brioche con mazapán suave y fruta escarchada brillante, aunque también preparan opciones de nata fresca, trufa y cabello de ángel. Permiten reserva online con recogida en cualquiera de sus tiendas de Barcelona para saltarte la cola general el 5 de enero."
+      },
+      {
+        "heading": "2. Oriol Balaguer: brioche de alta pastelería en Sarrià y Eixample",
+        "venue": "Pastelería Oriol Balaguer",
+        "location": "Plaça de Sant Gregori Taumaturg, 2 / Travessera de les Corts, 340",
+        "price": "Pequeño desde ~18 € · Mediano 500 g desde ~28 € (nata o mazapán)",
+        "lat": 41.3945,
+        "lng": 2.1422,
+        "image": "images/venues/bcn-roscon-sec2.jpg",
+        "imageAlt": "Tortell de Reis artesanal de masa brioche con naranja confitada y almendra",
+        "imageCredit": "Oriol Balaguer",
+        "content": "Oriol Balaguer traslada la precisión de su escuela de pastelería a un tortell ligerísimo, aromático y muy poco empalagoso. Destaca tanto el de mazapán fino como el de nata montada al momento, con figurita de cerámica y corona incluida. Conviene reservarlo por teléfono o web antes del 3 de enero porque las unidades sin reserva vuelan a media mañana."
+      },
+      {
+        "heading": "3. Pastelería Hofmann (El Born): el tortell más buscado de Barcelona",
+        "venue": "Pastelería Hofmann",
+        "location": "Carrer dels Flassaders, 44 (El Born · Metro: Jaume I)",
+        "price": "Desde ~39 € (clásico mazapán o nata) hasta ~52 € (ediciones especiales)",
+        "lat": 41.3853,
+        "lng": 2.1823,
+        "image": "images/venues/bcn-roscon-sec3.jpg",
+        "imageAlt": "Tortell de Reis tradicional catalán relleno de mazapán con fruta escarchada",
+        "imageCredit": "Wikimedia Commons (CC BY-SA)",
+        "content": "Conocida por su célebre croissant de mascarpone, Hofmann despliega cada Reyes un tortell de brioche mantecoso de fermentación lenta que figura en todos los rankings de la ciudad. Además del clásico de mazapán y el de nata, cada año lanzan una edición limitada con praliné o gianduja. En El Born la tienda es pequeña: reserva online con franja horaria y acércate paseando desde Jaume I."
+      }
+    ],
+    "tips": [
+      "En Cataluña el tortell tradicional lleva mazapán en el interior; si prefieres sin relleno o nata, indícalo expresamente al hacer la reserva.",
+      "Si encargas en Hofmann (El Born), aprovecha para recogerlo el 5 por la mañana antes de que cierren el tráfico del centro para la Cavalcada.",
+      "Saca el tortell de mazapán de la caja 20 minutos antes de cortarlo para que la mantequilla del brioche recupere toda su esponjosidad."
+    ],
+    "faq": [
+      {
+        "q": "¿Cuál es la diferencia entre el tortell de Reis catalán y el roscón tradicional?",
+        "a": "El tortell de Reis clásico en Barcelona suele ir relleno de mazapán de almendra horneado dentro de la masa y decorado con fruta confitada y piñones, aunque hoy todos los obradores ofrecen también nata y trufa."
+      },
+      {
+        "q": "¿Cuánto cuesta un tortell de Reis artesanal en Barcelona?",
+        "a": "Entre 24 € y 42 € para un tamaño mediano de 6–8 raciones en pastelerías artesanas de referencia."
+      }
+    ],
+    "cta": "Completa la semana de Reyes consultando nuestra guía de la Cavalcada de Reis 2027 en Barcelona y los planes del finde de Año Nuevo."
+  },
+  {
+    "id": "vlc-roscones-reyes-2027",
+    "city": "Valencia",
+    "category": "Gastronomía",
+    "slug": "mejores-roscones-de-reyes-valencia-2027",
+    "title": "Los mejores roscones de Reyes en Valencia 2027: pastelerías, precios y reservas",
+    "metaTitle": "Mejores roscones de Reyes en Valencia 2027: precios y obradores | QuePlanHoy",
+    "metaDescription": "Dónde comprar los mejores roscones de Reyes artesanales en Valencia en 2027: Pastelería Monplá, Pana David y David Esteve. Precios, rellenos y cuándo reservar.",
+    "keyword": "mejores roscones de reyes valencia 2027",
+    "publishedAt": "2026-12-28",
+    "readTime": "6 min",
+    "priceRange": "Desde 24 €",
+    "neighborhoods": [
+      "Extramurs",
+      "L'Eixample",
+      "Meliana",
+      "Ruzafa"
+    ],
+    "excerpt": "Los obradores valencianos donde el roscón sabe a naranja natural, mantequilla y masa madre: precios actualizados, especialidades y trucos para no quedarte sin el tuyo.",
+    "image": "images/venues/vlc-roscon-hero.jpg",
+    "imageAlt": "Roscón de Reyes artesanal de Pastelería Monplá en Valencia",
+    "imageCredit": "Pastelería Monplá",
+    "intro": "En Valencia, el roscón de Reyes tiene una ventaja difícil de igualar: el aroma natural de las naranjas y mandarinas valencianas confitadas en el propio obrador. Si quieres huir de los roscones resecos de gran superficie, estas tres direcciones concentran el mejor oficio pastelero de la ciudad y l'Horta Nord para el 5 y 6 de enero de 2027.",
+    "sections": [
+      {
+        "heading": "1. Pastelería Monplá: el gran templo dulce de Extramurs",
+        "venue": "Pastelería Monplá",
+        "location": "Calle de Pizarro, 32 (Extramurs · Metro: Colón / Xàtiva)",
+        "price": "Desde ~30 € (sin relleno) · ~36–38 € (relleno de nata, trufa o crema)",
+        "lat": 39.4673,
+        "lng": -0.3712,
+        "image": "images/venues/vlc-roscon-sec1.jpg",
+        "imageAlt": "Roscón de Reyes artesanal de masa brioche en mostrador de pastelería",
+        "imageCredit": "Obrador artesanal",
+        "content": "La pastelería de Salvador Pla —Premio Mundial de Pastelería— es parada obligatoria cada Reyes en Valencia. Su roscón destaca por una miga sedosa, el equilibrio exacto de azahar y una nata montada al momento que aguanta firme sin resultar pesada. También preparan versiones con cabello de ángel y trufa. Es imprescindible encargar con antelación por teléfono o en tienda antes del 2 de enero."
+      },
+      {
+        "heading": "2. Pana David (Meliana): la escapada gourmet a 15 minutos del centro",
+        "venue": "Pana David",
+        "location": "Avinguda de Santa Maria, 22, Meliana (Metro L3: Meliana)",
+        "price": "Formato artesanal desde ~35–40 € según relleno",
+        "lat": 39.5276,
+        "lng": -0.3492,
+        "image": "images/venues/vlc-roscon-sec2.jpg",
+        "imageAlt": "Roscón de Reyes tradicional de la Comunitat Valenciana con fruta escarchada y azúcar",
+        "imageCredit": "Wikimedia Commons (CC BY-SA)",
+        "content": "A apenas un cuarto de hora en metro o coche desde el centro de Valencia, el obrador de David en Meliana se ha ganado legión de seguidores por sus fermentaciones larguísimas de masa madre natural. Sus roscones son jugosos incluso al día siguiente y destacan por la calidad de la naranja confitada y la almendra marcona tostada. Aceptan encargos previos con cupo limitado."
+      },
+      {
+        "heading": "3. David Esteve y Horno San Bartolomé: sabor clásico en el corazón de Valencia",
+        "venue": "Pastelería David Esteve (C/ Burriana, 17) y Horno San Bartolomé (C/ Duc de Calàbria, 14)",
+        "location": "L'Eixample / Gran Via y Ruzafa (Metro: Colón / Russafa)",
+        "price": "Desde ~24 € (pequeño) hasta ~38 € (grande relleno)",
+        "lat": 39.4648,
+        "lng": -0.3694,
+        "image": "images/venues/vlc-roscon-sec3.jpg",
+        "imageAlt": "Roscón de Reyes artesanal decorado con azúcar perlado y naranja confitada",
+        "imageCredit": "Wikimedia Commons (CC BY-SA)",
+        "content": "En el Ensanche, David Esteve firma un roscón elegante, de corteza fina y muy aromático, disponible tanto solo como con nata o yema tostada. Muy cerca, en Ruzafa, los hornos tradicionales como San Bartolomé mantienen la receta clásica valenciana con calabazate, naranja confitada y azúcar humedecido con azahar, perfecta si buscas recogerlo a última hora sin salir del barrio."
+      }
+    ],
+    "tips": [
+      "Pide tu roscón con naranja confitada casera o sin fruta escarchada si en casa suelen apartarla: en Monplá y David Esteve suelen ofrecer ambas terminaciones.",
+      "El 5 de enero por la tarde el centro se corta desde las 16:30 h por la Cabalgata: recoge tu roscón siempre por la mañana.",
+      "Acompaña el desayuno de Reyes con chocolate a la taza espeso: recuerda que tienes nuestra ruta de mejores churrerías de Valencia ya publicada."
+    ],
+    "faq": [
+      {
+        "q": "¿Hasta qué día se puede encargar el roscón de Reyes en Valencia?",
+        "a": "En obradores de alta demanda como Monplá o Pana David los encargos para el 5 de enero suelen cerrarse entre el 2 y el 3 de enero."
+      },
+      {
+        "q": "¿Qué precio tiene un roscón artesanal en Valencia en 2027?",
+        "a": "Entre 24 € y 32 € sin relleno (tamaño mediano) y entre 34 € y 42 € relleno de nata fresca, trufa o crema."
+      }
+    ],
+    "cta": "Prepara también la tarde del 5 de enero con nuestra guía de la Cabalgata de Reyes 2027 en Valencia y los mejores planes del finde de Año Nuevo."
+  },
+  {
+    "id": "sev-roscones-reyes-2027",
+    "city": "Sevilla",
+    "category": "Gastronomía",
+    "slug": "mejores-roscones-de-reyes-sevilla-2027",
+    "title": "Los mejores roscones de Reyes en Sevilla 2027: confiterías, precios y encargos",
+    "metaTitle": "Mejores roscones de Reyes en Sevilla 2027: precios y confiterías | QuePlanHoy",
+    "metaDescription": "Dónde comprar los mejores roscones de Reyes artesanales en Sevilla en 2027: Manu Jara, Confitería La Campana y Confitería Ochoa. Precios, rellenos y cómo reservar.",
+    "keyword": "mejores roscones de reyes sevilla 2027",
+    "publishedAt": "2026-12-28",
+    "readTime": "6 min",
+    "priceRange": "Desde 22 €",
+    "neighborhoods": [
+      "Triana",
+      "Centro",
+      "Sierpes",
+      "Nervión"
+    ],
+    "excerpt": "De la alta pastelería de Manu Jara en Triana a las confiterías centenarias de Sierpes y La Campana: precios, rellenos y horarios clave para acertar con tu roscón en Sevilla.",
+    "image": "images/venues/sev-roscon-hero.jpg",
+    "imageAlt": "Roscón de Reyes artesanal de la dulcería Manu Jara en Sevilla",
+    "imageCredit": "Dulcería Manu Jara",
+    "intro": "En Sevilla, la mañana del 5 de enero es un ritual doble: recoger el roscón de Reyes antes de comer y coger sitio para la Cabalgata del Ateneo a las 16:00 h. Para que el desayuno del día 6 esté a la altura, hemos reunido los obradores y confiterías históricas donde el brioche se trabaja con mantequilla, azahar sevillano y rellenos hechos al día.",
+    "sections": [
+      {
+        "heading": "1. Dulcería Manu Jara (Triana): el roscón de autor más deseado",
+        "venue": "Dulcería Manu Jara",
+        "location": "Calle Pureza, 5 (Triana) y Gourmet Experience Nervión",
+        "price": "Desde ~30 € (clásico sin relleno) hasta ~42 € (nata, trufa o gianduja)",
+        "lat": 37.3842,
+        "lng": -6.0019,
+        "image": "images/venues/sev-roscon-sec1.jpg",
+        "imageAlt": "Roscón de Reyes artesanal dorado con almendra y azúcar perlado",
+        "imageCredit": "Wikimedia Commons (CC BY-SA)",
+        "content": "Manu Jara lleva años elevando el roscón en Sevilla con una masa abriochada de fermentación lenta, mantequilla francesa y un punto cítrico muy reconocible. Además del clásico y el de nata montada, suele lanzar versiones de trufa o crema de avellana que se agotan en horas. Conviene hacer la reserva en su web o tienda de Triana antes del 2 de enero."
+      },
+      {
+        "heading": "2. Confitería La Campana: más de 140 años de tradición en el centro",
+        "venue": "Confitería La Campana",
+        "location": "Calle Sierpes, 1-3 (Plaza de la Campana · Centro)",
+        "price": "Desde ~22 € (pequeño) hasta ~36 € (grande relleno de nata o cidra)",
+        "lat": 37.3924,
+        "lng": -5.9957,
+        "image": "images/venues/sev-roscon-sec2.jpg",
+        "imageAlt": "Roscón de Reyes tradicional de confitería con fruta escarchada y azúcar",
+        "imageCredit": "Wikimedia Commons (CC BY-SA)",
+        "content": "Fundada en 1885, La Campana es sinónimo de Navidad sevillana. Sus roscones mantienen el recetario clásico: esponjosos, generosos de azúcar perlado y fruta escarchada, y con opción de relleno de nata fresca, trufa, crema o cabello de ángel. El 5 de enero despachan sin parar desde las 9:00 h, aunque encargar con 48 horas de margen te ahorra una cola importante."
+      },
+      {
+        "heading": "3. Confitería Ochoa y Horno San Buenaventura: garantía clásica en Sierpes",
+        "venue": "Confitería Ochoa (C/ Sierpes, 45) y Horno San Buenaventura (Av. de la Constitución)",
+        "location": "Calle Sierpes, 45 / Avenida de la Constitución, 16 (Centro)",
+        "price": "Desde ~24 € (mediano sin relleno) · ~32–38 € (relleno de nata o trufa)",
+        "lat": 37.3897,
+        "lng": -5.9949,
+        "image": "images/venues/sev-roscon-sec3.jpg",
+        "imageAlt": "Roscón de Reyes recién horneado con fruta confitada y azúcar",
+        "imageCredit": "Wikimedia Commons (CC BY-SA)",
+        "content": "Si buscas un roscón tradicional sevillano con nata de pastelería de toda la vida, Ochoa (desde 1910 en Sierpes) y el Horno San Buenaventura son dos apuestas seguras. Sus tiendas céntricas te permiten recoger el roscón a media mañana y desayunar unos churros antes de que el centro se llene para la Cabalgata."
+      }
+    ],
+    "tips": [
+      "El 5 de enero la Cabalgata del Ateneo sale en torno a las 16:00 h y corta todo el centro y Triana: recoge tu roscón antes de las 13:30 h.",
+      "Si prefieres evitar el coche en el centro, la tienda de Manu Jara en Triana está a 5 minutos andando del Puente de Isabel II y del Metro Plaza de Cuba.",
+      "Guarda los roscones de nata en frío, pero sácalos 15 minutos antes de servirlos el día 6 para que el brioche esté tierno."
+    ],
+    "faq": [
+      {
+        "q": "¿Cuánto cuesta un roscón de Reyes artesanal en Sevilla en 2027?",
+        "a": "Entre 22 € y 30 € para un tamaño mediano sin relleno, y entre 32 € y 42 € si lleva nata fresca, trufa o crema de confitería."
+      },
+      {
+        "q": "¿Dónde comprar roscón en Sevilla sin encargo previo?",
+        "a": "Confitería La Campana y Confitería Ochoa hornean tandas continuas el 4 y el 5 de enero, aunque a partir de mediodía del día 5 suelen quedar solo formatos grandes o sin relleno."
+      }
+    ],
+    "cta": "Organiza la tarde del 5 con nuestra guía de la Cabalgata de Reyes del Ateneo de Sevilla 2027 y los mejores planes del finde del 1 al 3 de enero."
+  },
+  {
+    "id": "tol-roscones-reyes-2027",
+    "city": "Toledo",
+    "category": "Gastronomía",
+    "slug": "mejores-roscones-de-reyes-toledo-2027",
+    "title": "Los mejores roscones de Reyes en Toledo 2027: obradores históricos y precios",
+    "metaTitle": "Mejores roscones de Reyes en Toledo 2027: Santo Tomé y San Telesforo | QuePlanHoy",
+    "metaDescription": "Dónde comprar los mejores roscones de Reyes artesanales en Toledo en 2027: Obrador Santo Tomé (también sin gluten) y San Telesforo. Precios, tiendas y reservas.",
+    "keyword": "mejores roscones de reyes toledo 2027",
+    "publishedAt": "2026-12-28",
+    "readTime": "5 min",
+    "priceRange": "Desde 18 €",
+    "neighborhoods": [
+      "Casco Histórico",
+      "Plaza de Zocodover",
+      "Santo Tomé",
+      "Santa Teresa"
+    ],
+    "excerpt": "Los obradores centenarios de Toledo aplican su maestría del mazapán al roscón de Reyes: opciones tradicionales, rellenas y sin gluten con precios y horarios de recogida.",
+    "image": "images/venues/tol-roscon-hero.jpg",
+    "imageAlt": "Roscón de Reyes artesanal recién horneado con fruta confitada y azúcar perlado",
+    "imageCredit": "Wikimedia Commons (CC BY-SA)",
+    "intro": "En la capital del mazapán, el roscón de Reyes se toma muy en serio. Los obradores centenarios del Casco Histórico combinan la masa brioche de fermentación lenta con almendra marcona tostada y rellenos elaborados al día, ofreciendo además formatos individuales y opciones sin gluten muy difíciles de encontrar con esta calidad.",
+    "sections": [
+      {
+        "heading": "1. Obrador Santo Tomé: tradición desde 1856 (y opción sin gluten)",
+        "venue": "Obrador Santo Tomé",
+        "location": "Plaza de Zocodover, 7 y Calle de Santo Tomé, 3 (Casco Histórico)",
+        "price": "Desde ~18 € (pequeño) hasta ~34 € (grande relleno de nata, trufa o crema)",
+        "lat": 39.8595,
+        "lng": -4.0214,
+        "image": "images/venues/tol-roscon-sec1.jpg",
+        "imageAlt": "Presentación artesanal de dulces navideños del Obrador Santo Tomé en Toledo",
+        "imageCredit": "Obrador Santo Tomé",
+        "content": "Santo Tomé es una institución en Toledo desde 1856 y cada enero despacha roscones esponjosos, muy aromáticos y coronados con almendra y fruta escarchada de primera. Además de los clásicos sin relleno, con nata fresca, trufa o cabello de ángel, cuentan con una línea muy cuidada de roscón sin gluten bajo encargo. Conviene reservar en tienda o por teléfono antes del 3 de enero."
+      },
+      {
+        "heading": "2. Confitería San Telesforo: el obrador más antiguo de Toledo",
+        "venue": "Confitería San Telesforo",
+        "location": "Plaza de Zocodover, 17 (Casco Histórico)",
+        "price": "Desde ~20 € (mediano sin relleno) · ~28–36 € (relleno de nata o trufa)",
+        "lat": 39.8593,
+        "lng": -4.0218,
+        "image": "images/venues/tol-roscon-sec2.jpg",
+        "imageAlt": "Corte interior de un roscón de Reyes artesanal esponjoso con crema",
+        "imageCredit": "Wikimedia Commons (CC BY-SA)",
+        "content": "Fundado en 1806, San Telesforo combina su histórica trayectoria en el mazapán toledano con unos roscones de Reyes de miga suave, mantequilla fresca y nata montada al momento. Su ubicación en plena Plaza de Zocodover lo convierte en la parada más cómoda si subes por las escaleras mecánicas del Miradero a recoger el encargo el día 5 por la mañana."
+      },
+      {
+        "heading": "3. Pastelería El Foro y obradores de barrio en Santa Teresa",
+        "venue": "Pastelerías artesanales de Santa Teresa y Buenavista",
+        "location": "Barrio de Santa Teresa / Avenida de la Reconquista",
+        "price": "Desde ~18 € – 30 € según tamaño y relleno",
+        "lat": 39.8655,
+        "lng": -4.0315,
+        "image": "images/venues/tol-roscon-sec3.jpg",
+        "imageAlt": "Roscón de Reyes artesanal pequeño decorado con almendra fileteada y azúcar",
+        "imageCredit": "Obrador artesanal",
+        "content": "Si quieres evitar subir al Casco Histórico en coche los días 4 y 5 de enero, las pastelerías de barrio del eje Santa Teresa – Avenida de la Reconquista hornean roscones artesanos por encargo con aparcamiento mucho más sencillo y a pocos pasos del recorrido de la Cabalgata de Reyes."
+      }
+    ],
+    "tips": [
+      "Si necesitas roscón sin gluten en Santo Tomé, resérvalo con al menos 4–5 días de antelación.",
+      "Para recoger tu encargo en Zocodover sin estrés el día 5, aparca en Safont y sube por las escaleras mecánicas del Miradero en 5 minutos.",
+      "Acompaña el roscón con unas figuritas de mazapán recién horneado del mismo obrador: en enero siguen saliendo calientes."
+    ],
+    "faq": [
+      {
+        "q": "¿Dónde comprar roscón de Reyes sin gluten en Toledo?",
+        "a": "El Obrador Santo Tomé ofrece roscón de Reyes sin gluten elaborado con protocolo específico bajo encargo previo."
+      },
+      {
+        "q": "¿Cuánto cuesta un roscón de Reyes artesanal en Toledo?",
+        "a": "Entre 18 € y 26 € sin relleno, y entre 28 € y 36 € en formatos familiares rellenos de nata fresca o trufa."
+      }
+    ],
+    "cta": "Enlaza el roscón con nuestra guía de la Cabalgata de Reyes 2027 en Toledo (horarios de Buenavista a Puerta de Bisagra) y los planes del finde de Año Nuevo."
+  },
+  {
+    "id": "mad-churrerias-2026",
+    "city": "Madrid",
+    "category": "Gastronomía",
+    "slug": "mejores-churrerias-chocolate-con-churros-madrid",
+    "title": "Las mejores churrerías y sitios de chocolate con churros en Madrid",
+    "metaTitle": "Mejores churrerías y chocolate con churros en Madrid (guía local)",
+    "metaDescription": "Dónde tomar el mejor chocolate con churros y porras en Madrid: San Ginés, Chocolatería 1902 y Maestro Churrero, con precios, direcciones y trucos sin cola.",
+    "keyword": "mejores churrerias chocolate con churros madrid",
+    "publishedAt": "2026-12-23",
+    "readTime": "6 min de lectura",
+    "priceRange": "5 € – 8 € por persona",
+    "neighborhoods": [
+      "Sol y Ópera",
+      "Callao y Arenal",
+      "Tirso de Molina / Benavente"
+    ],
+    "excerpt": "De la histórica Chocolatería San Ginés (1894) a los chocolates a la carta de Chocolatería 1902 y las porras de Maestro Churrero: guía con direcciones, precios y trucos para evitar colas.",
+    "image": "images/venues/mad-churros-hero.jpg",
+    "imageAlt": "Fachada histórica verde con faroles encendidos de la Chocolatería San Ginés en Madrid",
+    "imageCredit": "Wikimedia Commons · Chocolatería San Ginés",
+    "intro": "Pocas meriendas saben tanto a invierno y a Navidad en Madrid como una taza humeante de **chocolate espeso con churros de lazo o porras crujientes recién salidas de la freidora**. Entre los clásicos centenarios del centro y las chocolaterías artesanas que ofrecen opciones sin gluten o chocolates de origen, hemos reunido las paradas imprescindibles en Madrid con sus direcciones exactas, precios orientativos y el mejor horario para sentarte sin esperar media hora en la puerta.",
+    "sections": [
+      {
+        "heading": "Chocolatería San Ginés: el templo centenario abierto desde 1894",
+        "venue": "Chocolatería San Ginés",
+        "location": "Pasadizo de San Ginés, 5 · Metro Sol (L1, L2, L3) u Ópera (L2, L5)",
+        "price": "Chocolate con 6 churros o 2 porras: ~6 €",
+        "lat": 40.4167,
+        "lng": -3.707,
+        "image": "images/venues/mad-churros-sec1.jpg",
+        "imageAlt": "Taza de chocolate espeso derramándose junto a churros recién hechos en Chocolatería San Ginés",
+        "imageCredit": "Wikimedia Commons · Chocolate con churros en San Ginés",
+        "content": "Hablar de chocolate con churros en Madrid es hablar de **Chocolatería San Ginés**, escondida en el evocador pasadizo junto a la calle Arenal desde **1894**. Sus mesas de mármol blanco, sus paredes de madera verde y el aroma a masa recién frita forman parte del ADN madrileño desde hace más de un siglo. Aquí el chocolate sale denso, brillante y nada empalagoso, y puedes elegir entre la ración clásica de **6 churros** o **2 porras** bien crujientes.\n\n**Truco local anti-cola:** en Navidad entre las 17:30 y las 20:30 h la cola da la vuelta al pasadizo. Si quieres entrar directo, acude entre las **08:30 y las 10:30 h** para desayunar, o recuerda que tienen varios salones repartidos en el propio pasadizo y servicio rápido para llevar si prefieres tomarlos paseando hacia la Plaza Mayor."
+      },
+      {
+        "heading": "Chocolatería 1902: cinco generaciones y chocolates a la carta",
+        "venue": "Chocolatería 1902",
+        "location": "C/ de San Martín, 2 · Metro Callao (L3, L5) u Ópera (L2, L5)",
+        "price": "Chocolate con churros o porras: ~6 € – 7,50 €",
+        "lat": 40.4181,
+        "lng": -3.7064,
+        "image": "images/venues/mad-churros-sec2.jpg",
+        "imageAlt": "Tazas de chocolate caliente artesanal y granos de cacao de Chocolatería 1902",
+        "imageCredit": "Chocolatería 1902 · Web oficial",
+        "content": "A apenas cuatro minutos a pie de San Ginés, en la calle de San Martín, **Chocolatería 1902** reúne cinco generaciones de maestros chocolateros y churreros con un diferencial clarísimo: aquí puedes elegir el **tipo de chocolate a la carta** (tradicional, 70 % cacao, con naranja, con canela, sin azúcar o con leche vegetal) y además disponen de **churros sin gluten** elaborados en freidora independiente para celíacos.\n\nEs la alternativa perfecta cuando San Ginés está hasta arriba o cuando en tu grupo hay distintas preferencias de cacao o intolerancias. Sus porras salen ligeras y nada aceitosas, y el salón interior es cálido y luminoso para descansar tras ver las luces de Callao y Preciados."
+      },
+      {
+        "heading": "Maestro Churrero: tradición artesana en Plaza de Jacinto Benavente",
+        "venue": "Maestro Churrero",
+        "location": "Plaza de Jacinto Benavente, 2 · Metro Sol (L1, L2, L3) o Tirso de Molina (L1)",
+        "price": "Chocolate con churros: ~5,50 € – 7,50 € (churros rellenos aparte)",
+        "lat": 40.4146,
+        "lng": -3.7037,
+        "image": "images/venues/mad-churros-sec3.jpg",
+        "imageAlt": "Porras doradas recién hechas acompañadas de taza caliente en Maestro Churrero",
+        "imageCredit": "Maestro Churrero · Web oficial",
+        "content": "Con más de un siglo de oficio familiar detrás, **Maestro Churrero** (en plena Plaza de Jacinto Benavente, a un paso de la Plaza Mayor y del Barrio de las Letras) combina la churrería madrileña de toda la vida con una carta muy golosa: además de sus **churros y porras clásicas**, preparan churros bañados en chocolate y versiones rellenas de crema, dulce de leche o cacao (*Churrogolosos*).\n\nTambién ofrecen opciones **sin gluten y veganas**, y cuentan con mesas amplias y formato *take away* muy práctico si vienes de recorrer el mercado navideño de la Plaza Mayor o el eje de la calle de Alcalá."
+      }
+    ],
+    "tips": [
+      "Para evitar las colas más largas en el centro (especialmente de 17:30 a 20:30 h en Navidad), ve a desayunar antes de las 10:30 h o a merendar justo a las 16:30 h.",
+      "Si alguien de tu grupo es celíaco o vegano, Chocolatería 1902 y Maestro Churrero tienen opciones específicas sin gluten.",
+      "En Madrid los churros finos suelen servirse en lazo y las porras son más gruesas y esponjosas: pide media de cada para compartir."
+    ],
+    "faq": [
+      {
+        "q": "¿Cuánto cuesta un chocolate con churros en Madrid?",
+        "a": "En las chocolaterías clásicas del centro (San Ginés, 1902 o Maestro Churrero) una taza de chocolate con ración de churros o porras cuesta entre 5,50 € y 7,50 € por persona."
+      },
+      {
+        "q": "¿Dónde tomar churros sin gluten en el centro de Madrid?",
+        "a": "Tanto Chocolatería 1902 (C/ San Martín, 2) como Maestro Churrero (Plaza de Jacinto Benavente, 2) ofrecen churros sin gluten preparados con protocolo específico."
+      },
+      {
+        "q": "¿Cuál es la mejor hora para ir a San Ginés sin cola?",
+        "a": "A primera hora de la mañana (entre las 08:30 y las 10:30 h) o a primera hora de la tarde (15:30–16:30 h), evitando el pico de merienda de las 18:00–20:30 h."
+      }
+    ],
+    "cta": {
+      "partner": "Chocolatería 1902",
+      "badge": "Carta oficial",
+      "title": "Ver carta de chocolates y churros artesanales en Madrid",
+      "description": "Consulta variedades de chocolate a la taza, horarios y opciones sin gluten en el centro.",
+      "url": "https://chocolateria1902.com/"
+    }
+  },
+  {
+    "id": "bcn-churrerias-2026",
+    "city": "Barcelona",
+    "category": "Gastronomía",
+    "slug": "mejores-churrerias-chocolate-con-churros-barcelona",
+    "title": "Las mejores churrerías y granjas de chocolate con churros en Barcelona",
+    "metaTitle": "Mejores churrerías y chocolate con churros en Barcelona",
+    "metaDescription": "Dónde tomar el mejor chocolate con churros y suís en Barcelona: Granja La Pallaresa y Dulcinea en Petritxol, Xurreria Trébol y Xurreria Laietana.",
+    "keyword": "mejores churrerias chocolate con churros barcelona",
+    "publishedAt": "2026-12-23",
+    "readTime": "6 min de lectura",
+    "priceRange": "4,50 € – 7,50 € por persona",
+    "neighborhoods": [
+      "Barri Gòtic (Carrer de Petritxol)",
+      "Gràcia / Eixample",
+      "Via Laietana / Born"
+    ],
+    "excerpt": "De las granjas centenarias del Carrer de Petritxol (La Pallaresa y Dulcinea) a la mítica Xurreria Trébol de Gràcia y Xurreria Laietana: guía con direcciones y precios.",
+    "image": "images/venues/bcn-churros-hero.jpg",
+    "imageAlt": "Churro recién hecho mojándose en una taza de chocolate espeso de Granja La Pallaresa en Barcelona",
+    "imageCredit": "Granja La Pallaresa · Web oficial",
+    "intro": "En Barcelona el ritual invernal del chocolate caliente tiene nombre propio: **las granjas históricas del Barri Gòtic**, donde el chocolate espeso se corona con una montaña de nata montada casera (*suís*) junto a churros crujientes o *melindros*. A esas instituciones de la calle Petritxol se suman churrerías míticas de barrio abiertas desde hace décadas. Aquí tienes las paradas imprescindibles en Barcelona con sus direcciones, precios orientativos y cuándo ir.",
+    "sections": [
+      {
+        "heading": "Carrer de Petritxol: Granja La Pallaresa (1947) y Granja Dulcinea (1941)",
+        "venue": "Granja La Pallaresa y Granja Dulcinea",
+        "location": "C/ de Petritxol, 11 y C/ de Petritxol, 2 (Barri Gòtic) · Metro Liceu (L3) o Plaça Catalunya",
+        "price": "Chocolate o suís con churros: ~5,50 € – 7,50 €",
+        "lat": 41.3831,
+        "lng": 2.1735,
+        "image": "images/venues/bcn-churros-sec1.jpg",
+        "imageAlt": "Taza de chocolate a la taza con plato de churros dorados en una granja tradicional de Barcelona",
+        "imageCredit": "Wikimedia Commons · Chocolate con churros",
+        "content": "El estrecho y peatonal **Carrer de Petritxol**, a dos pasos de La Rambla y de la Basílica de Santa Maria del Pi, es literalmente la calle del chocolate de Barcelona. En el número 11 aguarda **Granja La Pallaresa** (abierta desde **1947**), famosa por sus camareros con pajarita, su chocolate espesísimo y su legendario **suís** coronado con nata montada artesana que se deshace lentamente sobre la taza.\n\nA pocos metros, en el número 2, **Granja Dulcinea** (fundada en **1941**) conserva intactas sus mesas de mármol y su ambiente de merienda literaria del siglo XX. En ambas conviene evitar las 18:30 h del sábado si no quieres esperar cola en la calle; llegar sobre las **16:15 h** o a media mañana te asegura mesa casi al momento."
+      },
+      {
+        "heading": "Xurreria Trébol: un mito en Gràcia / Eixample con churros clásicos y rellenos",
+        "venue": "Xurreria Trébol",
+        "location": "C/ de Còrsega, 341 · Metro Diagonal (L3, L5) / FGC Provença",
+        "price": "Raciones clásicas desde ~2,50 € · Rellenos 2,50 € – 3,50 €",
+        "lat": 41.3967,
+        "lng": 2.1592,
+        "image": "images/venues/bcn-churros-sec2.jpg",
+        "imageAlt": "Churros crujientes acompañados de chocolate negro fundido para mojar",
+        "imageCredit": "Wikimedia Commons · Churros y chocolate negro",
+        "content": "Si te mueves por la frontera entre el **Eixample y Gràcia**, **Xurreria Trébol** (Carrer de Còrsega, 341) es una institución local con décadas de historia y famosa en toda la ciudad por abrir de forma ininterrumpida los fines de semana. Sus churros tradicionales salen crujientes y recién espolvoreados con azúcar al instante.\n\nAdemás de la ración clásica con vaso de chocolate caliente para llevar, son conocidísimos por sus **churros rellenos** (crema de cacao, dulce de leche, vainilla o cremas especiales) y por ofrecer opciones veganas, lo que la convierte en una parada muy práctica si paseas por Passeig de Gràcia o las calles iluminadas de Vila de Gràcia."
+      },
+      {
+        "heading": "Xurreria Laietana: churros artesanos al peso desde 1962",
+        "venue": "Xurreria Laietana",
+        "location": "Via Laietana, 46 · Metro Urquinaona (L1, L4) o Jaume I (L4)",
+        "price": "Churros al peso y vaso de chocolate: ~4 € – 6 €",
+        "lat": 41.3863,
+        "lng": 2.1763,
+        "image": "images/venues/bcn-churros-sec3.jpg",
+        "imageAlt": "Plato de churros de lazo recién hechos junto a una taza de chocolate caliente",
+        "imageCredit": "Wikimedia Commons · Chocolate con churros de lazo",
+        "content": "En activo desde **1962**, **Xurreria Laietana** es una de las churrerías con más solera del centro de Barcelona, a medio camino entre el Born y la Catedral. Su formato tradicional permite pedir los **churros al peso** (100 g, 250 g o por unidades) recién salidos de la freidora frente a ti, acompañados de un vaso de chocolate caliente bien denso para mojar.\n\nAl estar pegada a la Catedral y a cinco minutos del Mercat de Santa Caterina, es una parada perfecta y económica para recargar energías mientras recorres las luces del Gòtic o bajas hacia Nadal al Port."
+      }
+    ],
+    "tips": [
+      "En las granjas de Petritxol pide un «suís» (chocolate a la taza con nata montada casera) si quieres vivir la merienda barcelonesa clásica.",
+      "Si vas en fin de semana navideño, acude a Petritxol a las 16:00–16:30 h o por la mañana para esquivar las colas de las 18:30 h.",
+      "También en el Raval (C/ d'en Xuclà, 4) tienes Granja Viader, abierta desde 1870 y cuna del Cacaolat, otra joya histórica para merendar."
+    ],
+    "faq": [
+      {
+        "q": "¿Cuál es la calle famosa del chocolate con churros en Barcelona?",
+        "a": "El Carrer de Petritxol, en el Barri Gòtic, donde conviven dos instituciones históricas: Granja La Pallaresa (1947) y Granja Dulcinea (1941)."
+      },
+      {
+        "q": "¿Cuánto cuesta merendar chocolate con churros en Barcelona?",
+        "a": "En las granjas históricas del Gòtic ronda los 5,50 € – 7,50 € por persona; en churrerías de mostrador como Laietana o Trébol puedes merendar por 4 € – 6 €."
+      },
+      {
+        "q": "¿Qué es un suís en las chocolaterías de Barcelona?",
+        "a": "Es la bebida icónica de las granjas catalanas: una taza de chocolate caliente espeso coronada con una generosa porción de nata montada fresca."
+      }
+    ],
+    "cta": {
+      "partner": "Granja La Pallaresa",
+      "badge": "Web oficial",
+      "title": "Consultar horarios de Granja La Pallaresa en Petritxol",
+      "description": "Revisa horarios de apertura en festivos navideños y su carta clásica de chocolate, suís y churros.",
+      "url": "https://www.granjaixocolaterialapallaresa.com/"
+    }
+  },
+  {
+    "id": "vlc-churrerias-2026",
+    "city": "Valencia",
+    "category": "Gastronomía",
+    "slug": "mejores-churrerias-chocolate-con-churros-valencia",
+    "title": "Las mejores churrerías y sitios de chocolate con churros en Valencia",
+    "metaTitle": "Mejores churrerías y chocolate con churros en Valencia",
+    "metaDescription": "Dónde tomar el mejor chocolate con churros y buñuelos de calabaza en Valencia: Santa Catalina, Horchatería Fabián, El Collado y El Contraste en Ruzafa.",
+    "keyword": "mejores churrerias chocolate con churros valencia",
+    "publishedAt": "2026-12-23",
+    "readTime": "6 min de lectura",
+    "priceRange": "5 € – 8 € por persona",
+    "neighborhoods": [
+      "Ciutat Vella (Santa Catalina)",
+      "Mercado Central / Lonja",
+      "Ruzafa"
+    ],
+    "excerpt": "En Valencia el invierno sabe a chocolate espeso con churros y buñuelos de calabaza: de los azulejos centenarios de Santa Catalina a Horchatería Fabián, El Collado y El Contraste.",
+    "image": "images/venues/vlc-churros-hero.jpg",
+    "imageAlt": "Churro crujiente mojándose en una taza de chocolate caliente de Horchatería Santa Catalina en Valencia",
+    "imageCredit": "Horchatería Santa Catalina · Web oficial",
+    "intro": "En verano son templos de la horchata y los fartons, pero en cuanto llega diciembre las horchaterías históricas de Valencia encienden sus calderos de **chocolate espeso** y empiezan a freír **churros crujientes y buñuelos de calabaza** recién hechos. Desde los azulejos de Manises de **Santa Catalina** hasta los obradores familiares de **Fabián**, **El Collado** y **Ruzafa**, esta es la ruta definitiva para merendar en Valencia.",
+    "sections": [
+      {
+        "heading": "Horchatería Santa Catalina: dos siglos de historia y azulejos de Manises",
+        "venue": "Horchatería Santa Catalina",
+        "location": "Plaça de Santa Caterina, 6 · Ciutat Vella (junto a Plaza de la Reina)",
+        "price": "Taza de chocolate + ración de churros o buñuelos: ~6 € – 8 €",
+        "lat": 39.4741,
+        "lng": -0.3764,
+        "image": "images/venues/vlc-churros-sec1.jpg",
+        "imageAlt": "Taza de chocolate a la taza de Santa Catalina acompañada de buñuelos recién hechos",
+        "imageCredit": "Horchatería Santa Catalina · Especialidades oficiales",
+        "content": "Situada a los pies del campanario barroco de Santa Catalina y a un paso de la Plaza de la Reina, **Horchatería Santa Catalina** es una de las paradas más bonitas de toda España para tomar un chocolate caliente: su interior está revestido de **cerámica tradicional de Manises** y mármoles clásicos que te transportan a otra época.\n\nSu chocolate a la taza es denso y aromático, y puedes acompañarlo tanto de **churros tradicionales** como de **buñuelos de calabaza** recién hechos. Si vas en fin de semana navideño, intenta acercarte antes de las 17:00 h o por la mañana tras pasear por la Plaza de la Virgen para conseguir mesa dentro sin espera."
+      },
+      {
+        "heading": "Horchatería Fabián y Horchatería El Collado: los favoritos de los locales",
+        "venue": "Horchatería Fabián (C/ Moratín) y Horchatería El Collado (C/ Ercilla)",
+        "location": "C/ de Moratín, 1 y C/ d'Ercilla, 13 · Ciutat Vella (junto al Ayuntamiento y Mercado Central)",
+        "price": "Chocolate con churros o buñuelos: ~5 € – 7 €",
+        "lat": 39.4713,
+        "lng": -0.3762,
+        "image": "images/venues/vlc-churros-sec2.jpg",
+        "imageAlt": "Chocolate espeso recién vertido en taza blanca junto a un churro crujiente",
+        "imageCredit": "Horchatería Santa Catalina · Chocolate a la taza",
+        "content": "Si preguntas a un valenciano dónde comer los mejores buñuelos y churros sin postureo, casi siempre salen estos dos nombres históricos del centro. **Horchatería Fabián** (actualmente en Carrer de Moratín, 1, junto a la Plaza del Ayuntamiento) es famosa por su trato cercano y sus **buñuelos de calabaza caseros** ligeros y nada grasientos, perfectos para mojar en chocolate bien caliente.\n\nA cinco minutos, pegada a la Lonja de la Seda y al Mercado Central, **Horchatería El Collado** (Carrer d'Ercilla, 13) lleva más de un siglo sirviendo chocolate espeso y masa recién frita a precios populares. Es el descanso ideal tras visitar el Belén del Ayuntamiento o el Mercado de Tapinería."
+      },
+      {
+        "heading": "Buñolería El Contraste en Ruzafa y Chocolatería Valor en Plaza de la Reina",
+        "venue": "Buñolería El Contraste (Ruzafa) y Chocolatería Valor",
+        "location": "C/ de Sant Valero, 12 (Ruzafa) · Plaza de la Reina, 20",
+        "price": "Merienda completa: ~5 € – 7,50 €",
+        "lat": 39.4631,
+        "lng": -0.3736,
+        "image": "images/venues/vlc-churros-sec3.jpg",
+        "imageAlt": "Churros crujientes azucarados servidos con taza de chocolate caliente",
+        "imageCredit": "Unsplash · Chocolate con churros",
+        "content": "Fuera de Ciutat Vella, el barrio de **Ruzafa** tiene su propio santuario en **Buñolería El Contraste** (Carrer de Sant Valero, 12), una dirección imprescindible para probar tanto **churros** como **buñuelos de calabaza y de viento** durante todo el invierno, en un ambiente de barrio auténtico y mucho más relajado que el eje de la Catedral.\n\nY si te apetece un chocolate alicantino de referencia con distintos porcentajes de cacao (incluido chocolate puro o con leche) y mesas amplias en pleno corazón peatonal, **Chocolatería Valor** en la renovada Plaza de la Reina es una apuesta segura para familias con niños."
+      }
+    ],
+    "tips": [
+      "En Valencia no te quedes solo con los churros: pide media ración de buñuelos de calabaza recién hechos para probar el clásico local.",
+      "Las horas punta en Ciutat Vella son entre las 17:30 y las 19:30 h; desayunar a media mañana o merendar a las 16:30 h te ahorra colas.",
+      "Si paseas por Ruzafa para ver sus calles iluminadas en Navidad, Buñolería El Contraste te pilla justo de paso."
+    ],
+    "faq": [
+      {
+        "q": "¿Cuál es la chocolatería más emblemática de Valencia?",
+        "a": "Horchatería Santa Catalina (Plaça de Santa Caterina, 6), famosa por sus más de dos siglos de historia, su decoración de cerámica de Manises y su chocolate con churros y buñuelos."
+      },
+      {
+        "q": "¿Cuánto cuesta un chocolate con churros o buñuelos en Valencia?",
+        "a": "Entre 5 € y 8 € por persona sumando taza de chocolate a la taza y ración de churros o buñuelos de calabaza."
+      },
+      {
+        "q": "¿Dónde tomar buenos buñuelos con chocolate en Ruzafa?",
+        "a": "En Buñolería El Contraste (Carrer de Sant Valero, 12), uno de los locales más queridos por los vecinos del barrio."
+      }
+    ],
+    "cta": {
+      "partner": "Horchatería Santa Catalina",
+      "badge": "Web oficial",
+      "title": "Consultar carta y horarios de Horchatería Santa Catalina",
+      "description": "Descubre las especialidades de invierno, chocolate a la taza, churros y buñuelos en pleno centro de Valencia.",
+      "url": "https://www.horchateriasantacatalina.com/"
+    }
+  },
+  {
+    "id": "sev-churrerias-2026",
+    "city": "Sevilla",
+    "category": "Gastronomía",
+    "slug": "mejores-churrerias-chocolate-con-churros-sevilla",
+    "title": "Las mejores churrerías y sitios de chocolate con churros en Sevilla",
+    "metaTitle": "Mejores churrerías y calentitos con chocolate en Sevilla",
+    "metaDescription": "Dónde tomar los mejores calentitos y chocolate con churros en Sevilla: Bar El Comercio (1904), Kukuchurro en Triana y Kiosko de la Macarena.",
+    "keyword": "mejores churrerias chocolate con churros calentitos sevilla",
+    "publishedAt": "2026-12-23",
+    "readTime": "6 min de lectura",
+    "priceRange": "3,50 € – 7 € por persona",
+    "neighborhoods": [
+      "Centro (Salvador / Setas)",
+      "Triana (Altozano)",
+      "Macarena"
+    ],
+    "excerpt": "En Sevilla se llaman «calentitos» y se disfrutan de rueda o de papa: del legendario Bar El Comercio (1904) a Triana y el clásico kiosko frente al Arco de la Macarena.",
+    "image": "images/venues/sev-churros-hero.jpg",
+    "imageAlt": "Taza de chocolate espeso caliente con plato de churros recién hechos sobre mesa de mármol",
+    "imageCredit": "Unsplash · Chocolate con churros artesanal",
+    "intro": "En Sevilla el chocolate con churros tiene vocabulario y reglas propias: aquí se piden **«calentitos»** —ya sean **de rueda** (en espiral, gruesos y muy crujientes por fuera) o **de papa** (más finos y tiernos)— y casi siempre son un ritual sagrado de **mañana**, aunque algunas instituciones centenarias también encienden el perol por la tarde. Aquí tienes las mejores paradas de Sevilla con direcciones, precios y consejos locales.",
+    "sections": [
+      {
+        "heading": "Bar El Comercio: institución sevillana desde 1904 (mañana y tarde)",
+        "venue": "Bar El Comercio",
+        "location": "C/ Lineros, 9 · Centro (entre Plaza del Salvador y Las Setas)",
+        "price": "Ración de churros con taza de chocolate: ~5 € – 7 €",
+        "lat": 37.3902,
+        "lng": -5.9936,
+        "image": "images/venues/sev-churros-sec1.jpg",
+        "imageAlt": "Churro recién mojado en taza de chocolate caliente espeso",
+        "imageCredit": "Wikimedia Commons · Churros con chocolate",
+        "content": "Si solo pudieras elegir una churrería en Sevilla, el consenso local es abrumador: **Bar El Comercio** (Calle Lineros, 9), abierto desde **1904** con su barra clásica de madera y azulejos. Sus **churros de rueda** salen ligeros, crujientes y nada grasientos, y el chocolate a la taza tiene el punto exacto de espesor para mojar sin resultar pesado.\n\nSu gran ventaja frente a la mayoría de puestos sevillanos es que **sirven churros tanto por la mañana como por la tarde**, así que es la parada perfecta para merendar justo antes o después de ver Las Setas iluminadas o el videomapping de la Plaza de San Francisco. Las raciones son generosas y cunden mucho para compartir."
+      },
+      {
+        "heading": "Triana: Kukuchurro junto al Altozano y las calenterías del barrio",
+        "venue": "Kukuchurro y calenterías de Triana",
+        "location": "C/ San Jacinto, 6 (junto a Plaza del Altozano y Puente de Triana)",
+        "price": "Ración de churros ~2,30–2,50 € · Chocolate ~2,50 €",
+        "lat": 37.3849,
+        "lng": -6.0044,
+        "image": "images/venues/sev-churros-sec2.jpg",
+        "imageAlt": "Taza de chocolate espeso con churros crujientes servidos en mesa tradicional",
+        "imageCredit": "Wikimedia Commons · Chocolate a la taza y churros",
+        "content": "Cruzar el **Puente de Triana** por la mañana con olor a masa recién frita es otro de los grandes placeres de Sevilla. Nada más pisar la peatonal calle San Jacinto, **Kukuchurro** (San Jacinto, 6) ofrece calentitos recién hechos y chocolate caliente en formato ágil, tanto para desayunar al sol como para merendar tras pasear por la calle Betis.\n\nEn el entorno de Triana y Los Remedios también mantienen enorme fama puestos de barrio como *Calentería El Barba*, donde por menos de cinco euros combinas una buena bolsa de calentitos (de rueda o de papa) con vaso de chocolate caliente."
+      },
+      {
+        "heading": "Kiosko de Calentitos de la Macarena: el puesto callejero más querido",
+        "venue": "Kiosko de Calentitos Macarena",
+        "location": "C/ Don Fadrique, 1 (frente al Arco y la Basílica de la Macarena)",
+        "price": "Medias raciones y raciones de 1,30 € a 2,50 €",
+        "lat": 37.4027,
+        "lng": -5.9896,
+        "image": "images/venues/sev-churros-sec3.jpg",
+        "imageAlt": "Churros crujientes recién hechos servidos en vaso de papel para llevar",
+        "imageCredit": "Wikimedia Commons · Churros para llevar",
+        "content": "Frente al histórico **Arco de la Macarena** y el Parlamento de Andalucía, este pequeño quiosco familiar lleva décadas despachando algunos de los calentitos más baratos y auténticos de Sevilla. Aquí puedes elegir entre **calentitos de rueda** o **de papa** recién cortados en cartucho de papel a precios imbatibles (desde 1,30 €).\n\n**Cómo lo hacen los sevillanos:** compras tu cartucho de calentitos en el kiosko y te sientas en las terrazas de los bares vecinos —como el clásico Bar Plata— a pedir tu café o tu taza de chocolate. Recuerda madrugar porque funciona en horario de mañana (aprox. 07:30 a 12:30 h)."
+      }
+    ],
+    "tips": [
+      "En Sevilla pide «calentitos»: los de rueda son gruesos y crujientes; los de papa son más finos y blanditos.",
+      "La mayoría de quioscos callejeros solo abren por la mañana (hasta las 12:00–12:30 h); para merendar por la tarde ve a Bar El Comercio o Kukuchurro.",
+      "Los domingos y festivos de Navidad ve antes de las 10:00 h a Bar El Comercio si quieres evitar espera en la puerta."
+    ],
+    "faq": [
+      {
+        "q": "¿Cuál es la churrería más famosa del centro de Sevilla?",
+        "a": "Bar El Comercio (C/ Lineros, 9), abierto desde 1904 y uno de los pocos clásicos donde sirven churros de rueda y chocolate caliente tanto de mañana como de tarde."
+      },
+      {
+        "q": "¿Qué diferencia hay entre churros de rueda y de papa en Sevilla?",
+        "a": "Los de rueda se fríen en espiral grande y quedan gruesos y crujientes por fuera (similares a la porra); los de papa son más finos, suaves y tiernos."
+      },
+      {
+        "q": "¿Cuánto cuesta desayunar calentitos con chocolate en Sevilla?",
+        "a": "En quioscos tradicionales como la Macarena o Triana entre 3,50 € y 5 €; en mesa en Bar El Comercio entre 5 € y 7 € por persona."
+      }
+    ],
+    "cta": {
+      "partner": "Kukuchurro Sevilla",
+      "badge": "Web oficial",
+      "title": "Ver ubicación y horarios de Kukuchurro en Triana",
+      "description": "Consulta su carta de calentitos, chocolate a la taza y horario festivo en el corazón de Triana.",
+      "url": "https://kukuchurro.com/"
+    }
+  },
+  {
+    "id": "tol-churrerias-2026",
+    "city": "Toledo",
+    "category": "Gastronomía",
+    "slug": "mejores-churrerias-chocolate-con-churros-toledo",
+    "title": "Las mejores churrerías y sitios de chocolate con churros en Toledo",
+    "metaTitle": "Mejores churrerías y chocolate con churros en Toledo",
+    "metaDescription": "Dónde tomar el mejor chocolate con churros en Toledo: el histórico Kiosco Catalino en La Vega, obradores con chocolate en Zocodover y consejos para entrar en calor.",
+    "keyword": "mejores churrerias chocolate con churros toledo",
+    "publishedAt": "2026-12-23",
+    "readTime": "6 min de lectura",
+    "priceRange": "4 € – 7 € por persona",
+    "neighborhoods": [
+      "Parque de la Vega (Puerta de Bisagra)",
+      "Plaza de Zocodover",
+      "Casco Histórico"
+    ],
+    "excerpt": "Del mítico Kiosco Catalino en el Parque de la Vega a las cafeterías y obradores de Zocodover donde acompañar el chocolate caliente con churros o mazapán recién horneado.",
+    "image": "images/venues/tol-churros-hero.jpg",
+    "imageAlt": "Ruedas recién fritas de churros y porras artesanales en bandeja de churrería tradicional",
+    "imageCredit": "Wikimedia Commons · Churros y porras artesanales",
+    "intro": "Con el frío seco de la meseta en diciembre, pocas cosas reconfortan tanto tras subir las cuestas del Casco Histórico de Toledo como un **tazón de chocolate caliente con churros o porras crujientes**. Desde el legendario **Kiosco Catalino** junto a la Puerta de Bisagra hasta las cafeterías con vistas en **Plaza de Zocodover** —donde puedes combinar el chocolate con auténtico mazapán toledano—, aquí tienes las mejores paradas para desayunar o merendar en Toledo.",
+    "sections": [
+      {
+        "heading": "Kiosco Catalino (Parque de la Vega): el gran icono churrero de Toledo",
+        "venue": "Kiosco Catalino",
+        "location": "Parque de la Vega, C/ Cardenal Tavera, s/n · Junto a la Puerta de Bisagra",
+        "price": "Chocolate con churros o porras: ~4 € – 6 €",
+        "lat": 39.8634,
+        "lng": -4.0252,
+        "image": "images/venues/tol-churros-sec1.jpg",
+        "imageAlt": "Plato de churros dorados crujientes junto a una taza blanca de chocolate espeso",
+        "imageCredit": "Wikimedia Commons · Chocolate con churros tradicional",
+        "content": "Si preguntas a cualquier toledano dónde ir a por churros, la primera respuesta es siempre la misma: **Kiosco Catalino**, en el histórico **Parque de la Vega**, a un paso de la Puerta de Bisagra y a unos 10 minutos a pie bajando desde Zocodover por el Miradero. Es el referente intergeneracional de la ciudad tanto para desayunos de domingo como para meriendas de invierno.\n\nSirven **churros crujientes y porras esponjosas** recién hechos junto a un chocolate tradicional espeso pero fácil de tomar, con una amplia terraza exterior rodeada de árboles y vistas a las murallas. Se pide directamente en barra y conviene ir antes de las **10:30 h** en fin de semana para evitar las colas del desayuno."
+      },
+      {
+        "heading": "Plaza de Zocodover y Casco Histórico: chocolate caliente entre luces y mazapán",
+        "venue": "Obradores y cafeterías de Plaza de Zocodover (entorno Santo Tomé)",
+        "location": "Plaza de Zocodover y Calle del Comercio · Casco Histórico de Toledo",
+        "price": "Chocolate con churros o dulces artesanales: ~5 € – 7 €",
+        "lat": 39.8595,
+        "lng": -4.0213,
+        "image": "images/venues/tol-churros-sec2.jpg",
+        "imageAlt": "Porras artesanas recién hechas acompañadas de taza de chocolate caliente",
+        "imageCredit": "Wikimedia Commons · Porras y chocolate a la taza",
+        "content": "Si estás ya arriba en el Casco Histórico viendo el espectáculo de luz y sonido de **Zocodover** o el mercado de la Plaza del Ayuntamiento, no hace falta bajar de la muralla para entrar en calor. En la propia **Plaza de Zocodover** y las calles aledañas (como la Calle del Comercio) encontrarás cafeterías clásicas que sirven chocolate a la taza con churros durante toda la tarde.\n\nAdemás, los obradores históricos de **Mazapán Santo Tomé** permiten rematar la merienda con el maridaje más toledano posible: una taza de chocolate espeso acompañada de figuritas de mazapán o delicias recién horneadas."
+      },
+      {
+        "heading": "Chocolaterías clásicas del centro y truco para enlazar con tu ruta navideña",
+        "venue": "Chocolaterías del Casco Antiguo (eje Zocodover–Catedral)",
+        "location": "Eje Calle del Comercio – Hombre de Palo – Plaza del Ayuntamiento",
+        "price": "Merienda completa: ~4,50 € – 7 €",
+        "lat": 39.8577,
+        "lng": -4.0235,
+        "image": "images/venues/tol-churros-sec3.jpg",
+        "imageAlt": "Taza humeante de chocolate caliente denso de invierno",
+        "imageCredit": "Unsplash · Chocolate caliente artesanal",
+        "content": "Para cuadrar una jornada redonda en Toledo durante las vacaciones navideñas, la estrategia que mejor funciona es **desayunar en Kiosco Catalino** en el Parque de la Vega nada más aparcar junto a Safont o Bisagra, subir descansado en las escaleras mecánicas al Casco Histórico y reservar la tarde para merendar un **chocolate caliente en el entorno de Zocodover** justo antes del primer pase de luces de las 19:00 h.\n\nSi vas en sábado o domingo con niños, evita apurar hasta las 18:30 h para buscar mesa cubierta en el centro: entrar a merendar a las **17:15 h** te garantiza sitio caliente y te deja libre a tiempo para ver iluminarse la plaza."
+      }
+    ],
+    "tips": [
+      "Kiosco Catalino está en el Parque de la Vega (junto a Puerta de Bisagra), perfecto para desayunar antes de subir al Casco Histórico.",
+      "Los fines de semana y festivos de 10:00 a 12:00 h se forma cola en Kiosco Catalino: madruga un poco o ve a primera hora de la tarde.",
+      "Combina el chocolate caliente del centro con un par de piezas de mazapán artesano recién hecho en los obradores de Zocodover."
+    ],
+    "faq": [
+      {
+        "q": "¿Cuál es la churrería más famosa de Toledo?",
+        "a": "Kiosco Catalino, en el Parque de la Vega (junto a la Puerta de Bisagra), todo un clásico local para tomar chocolate con churros y porras."
+      },
+      {
+        "q": "¿Cuánto cuesta un chocolate con churros en Toledo?",
+        "a": "Entre 4 € y 6 € en Kiosco Catalino y entre 5 € y 7 € en cafeterías del entorno de Plaza de Zocodover."
+      },
+      {
+        "q": "¿Cómo llegar a Kiosco Catalino desde Plaza de Zocodover?",
+        "a": "Está a unos 10–15 minutos caminando cuesta abajo pasando por el Paseo del Miradero y la Puerta de Bisagra."
+      }
+    ],
+    "cta": {
+      "partner": "Turismo de Toledo",
+      "badge": "Guía oficial",
+      "title": "Planificar tu ruta navideña y gastronómica por Toledo",
+      "description": "Descubre horarios de monumentos, mercados de Navidad y rutas por el Casco Histórico de Toledo.",
+      "url": "https://turismo.toledo.es/"
+    }
+  },
+  {
     "id": "mad-turrones-raros-2026",
     "city": "Madrid",
     "category": "Planes Diferentes",
@@ -1333,6 +1723,433 @@
         "q": "¿Cuánto cuesta entrar a Nadal al Port en el Moll de la Fusta?",
         "a": "El acceso al recinto, los conciertos del escenario, los barcos iluminados y el ambiente navideño son gratuitos; solo se pagan atracciones concretas como la noria o la pista de hielo."
       }
+    ]
+  },
+  {
+    "id": "vlc-navidad-gratis-ninos-2026",
+    "city": "Valencia",
+    "category": "Navidad en Familia",
+    "slug": "planes-navidad-gratis-con-ninos-valencia-2026-ciudad-artes-papa-noel-talleres",
+    "title": "Planes de Navidad gratis con niños en Valencia 2026",
+    "metaTitle": "Planes de Navidad gratis con niños en Valencia 2026",
+    "metaDescription": "Guía 2026 de planes de Navidad gratis con niños en Valencia: caseta de Papá Noel y talleres en la Ciudad de las Artes, Belén del Ayuntamiento, Nuevo Centro y Parc Central.",
+    "keyword": "planes navidad gratis con niños valencia 2026",
+    "publishedAt": "2026-12-09",
+    "readTime": "7 min de lectura",
+    "priceRange": "Gratis (0 €)",
+    "neighborhoods": [
+      "Ciudad de las Artes y las Ciencias",
+      "Ciutat Vella (Ayuntamiento)",
+      "Campanar (Nuevo Centro)",
+      "Ruzafa / Parc Central"
+    ],
+    "excerpt": "La caseta de Papá Noel y talleres creativos en el Paseo de los Arbotantes de la Ciudad de las Artes, el Belén del Ayuntamiento, Nuevo Centro y La Central en Parc Central sin gastar un euro.",
+    "image": "images/venues/vlc-navidad-ninos-hero.jpg",
+    "imageAlt": "Carrusel navideño iluminado y gran árbol de luces en la Plaza del Ayuntamiento de Valencia durante las fiestas infantiles de Navidad",
+    "imageCredit": "Visit València · Navidad en la Plaza del Ayuntamiento",
+    "intro": "El invierno suave del Mediterráneo hace que **Valencia en Navidad con niños** se disfrute muchísimo al aire libre y sin rascarse el bolsillo. Entre el gran mercado navideño gratuito de la **Ciudad de las Artes y las Ciencias** —con **caseta de Papá Noel**, oficios tradicionales y talleres diarios—, el ambiente mágico de la **Plaza del Ayuntamiento**, las visitas gratuitas a Papá Noel en **Nuevo Centro** y el programa familiar de **La Central en Parc Central**, aquí tienes todos los planes gratis de **2026** con horarios, transporte y trucos para ir en familia.",
+    "sections": [
+      {
+        "heading": "Mercado de Navidad de la Ciudad de las Artes: talleres creativos y Caseta de Papá Noel",
+        "venue": "Paseo de los Arbotantes (junto a L'Umbracle, Ciudad de las Artes y las Ciencias)",
+        "location": "Av. del Professor López Piñero, 7 · Metro L10 (Ciutat Arts i Ciències - Justícia) o EMT 35/95",
+        "price": "Gratis (del 12 dic al 6 ene, 11:00–23:00 h · acceso libre a talleres y caseta)",
+        "lat": 39.4549,
+        "lng": -0.3504,
+        "image": "images/venues/vlc-navidad-ninos-cac.jpg",
+        "imageAlt": "Hemisfèric y láminas de agua de la Ciudad de las Artes y las Ciencias iluminadas de noche en Valencia",
+        "imageCredit": "Wikimedia Commons (CC BY 2.0) · Ciudad de las Artes y las Ciencias, Valencia",
+        "content": "A partir del **sábado 12 de diciembre** y hasta el **6 de enero** (en horario amplio de **11:00 a 23:00 h**), el **Paseo de los Arbotantes** junto a L'Umbracle despliega el plan gratuito más completo de toda Valencia para ir con niños. A diferencia de un mercadillo convencional, aquí hay un calendario continuo de **talleres infantiles gratuitos** (pintacaras, manualidades navideñas, creación de velas y adornos), teatro de títeres, cuentacuentos y demostraciones en vivo de oficios artesanos como el vidrio soplado o la cerámica.\n\nEl rincón favorito de los más pequeños es la **Caseta oficial de Papá Noel** (que a partir del 26 de diciembre cede el testigo al emisario de los Reyes Magos), donde pueden entregar sus cartas y hacerse fotos gratis. Al estar pegado a los jardines del **Antiguo Cauce del Río Turia** y a diez minutos a pie del **Parque Gulliver** (también gratuito y recién renovado), puedes montar un día completo de toboganes gigantes por la mañana y talleres navideños con luces al caer la tarde."
+      },
+      {
+        "heading": "Plaza del Ayuntamiento, Belén del Salón de Cristal y Feria de Artesanía",
+        "venue": "Plaza del Ayuntamiento y Plaza de la Reina (Ciutat Vella)",
+        "location": "Metro Xàtiva (L3/L5/L9) o Colón · 5 min a pie entre ambas plazas",
+        "price": "Gratis (Belén del Salón de Cristal, árbol, luces y Feria de Artesanía)",
+        "lat": 39.4698,
+        "lng": -0.3763,
+        "image": "images/venues/vlc-navidad-ninos-centro.jpg",
+        "imageAlt": "Luces navideñas y atracciones infantiles iluminadas de noche en el centro de Valencia",
+        "imageCredit": "Wikimedia Commons (CC BY-SA 4.0) · Navidad en Valencia",
+        "content": "En el centro histórico, el recorrido gratuito infalible enlaza dos plazas peatonales en apenas cinco minutos. Empieza en la **Plaza del Ayuntamiento** para ver de cerca el árbol gigante iluminado, el nacimiento exterior de figuras a tamaño real y el espectacular **Belén del Salón de Cristal** dentro del edificio consistorial (entrada gratuita, con escenas artesanales llenas de guiños valencianos que encantan a los niños). Si bien la pista de hielo y el tiovivo clásico de la plaza son de pago, el paseo y el espectáculo de luces al anochecer son 100 % libres.\n\nDesde allí camina hacia la **Plaza de la Reina** para recorrer la **25ª Feria de Artesanía de Navidad** junto al Miguelete y el belén monumental exterior. A dos pasos tienes la histórica **Plaza de Santa Catalina**, perfecta para premiar a los peques con unos buñuelos de calabaza con chocolate caliente o una horchata artesana antes de volver a casa."
+      },
+      {
+        "heading": "Papá Noel gratis en Nuevo Centro, talleres en museos y La Central en Parc Central",
+        "venue": "Nuevo Centro (Campanar), Museos Municipales y Parc Central (Ruzafa)",
+        "location": "Metro Túria (L1/L2) · Metro Bailén / Alacant (L7/L10)",
+        "price": "Gratis (Papá Noel hasta 24 dic · La Central desde 26 dic · museos con inscripción)",
+        "lat": 39.4622,
+        "lng": -0.3745,
+        "image": "images/venues/vlc-navidad-ninos-parccentral.jpg",
+        "imageAlt": "Jardines y naves ferroviarias de Parc Central en Valencia, escenario de La Central navideña",
+        "imageCredit": "Wikimedia Commons (CC BY-SA 4.0) · Parc Central de València",
+        "content": "Si buscas ver a **Papá Noel gratis** con menos espera al aire libre, la plaza exterior de **Nuevo Centro** (Metro Túria) combina dos clásicos infalibles: su gran **Belén Monumental** bajo carpa y la visita gratuita de Papá Noel hasta el **24 de diciembre** (especialmente activa en fines de semana y vísperas). Además, la red de **museos municipales de Valencia** —como el Museo de Ciencias Naturales en Viveros o el Museu d'Història— organiza durante diciembre talleres infantiles y visitas teatralizadas gratuitas con reserva previa online.\n\nY guarda un hueco especial a partir del **26 de diciembre**: las naves históricas de **Parc Central** (junto a Ruzafa) se transforman en **La Central**, el gran espacio navideño gratuito del Ayuntamiento donde los niños descubren el almacén de los pajes reales, espectáculos familiares, música y talleres rodeados de zonas verdes y juegos infantiles donde desahogarse al sol."
+      }
+    ],
+    "tips": [
+      "Combina la mañana en el Parque Gulliver (gratuito en el Jardín del Turia) con la tarde en el Mercado de Navidad y la Caseta de Papá Noel de la Ciudad de las Artes (a 10 min a pie).",
+      "Para llegar a la Ciudad de las Artes sin buscar aparcamiento, usa el tranvía L10 (parada Ciutat Arts i Ciències - Justícia) o los autobuses EMT 35 y 95.",
+      "Visita el Belén del Salón de Cristal del Ayuntamiento de Valencia entre las 09:30 y las 11:00 h de un día laborable para entrar sin colas.",
+      "Si vas a los talleres gratuitos de los museos municipales o a La Central en Parc Central (desde el 26 dic), revisa la agenda municipal de Valencia una semana antes por si piden inscripción.",
+      "En diciembre el sol valenciano engaña al mediodía, pero junto a los estanques de la Ciudad de las Artes refresca rápido al caer la tarde: lleva abrigo para los niños."
+    ],
+    "faq": [
+      {
+        "q": "¿Cuándo abre el Mercado de Navidad y la Caseta de Papá Noel de la Ciudad de las Artes?",
+        "a": "Del 12 de diciembre de 2026 al 6 de enero de 2027 en el Paseo de los Arbotantes (junto a L'Umbracle), de 11:00 a 23:00 h, con entrada libre y talleres infantiles gratuitos."
+      },
+      {
+        "q": "¿Dónde se puede ver a Papá Noel gratis en Valencia en 2026?",
+        "a": "Tanto en la Caseta oficial de la Ciudad de las Artes y las Ciencias (desde el 12 de diciembre) como en la plaza exterior de Nuevo Centro hasta el 24 de diciembre."
+      },
+      {
+        "q": "¿Qué es La Central de Parc Central en Valencia?",
+        "a": "Es el espacio familiar gratuito que el Ayuntamiento monta a partir del 26 de diciembre en las naves de Parc Central con talleres, espectáculos y el almacén mágico de los Reyes Magos."
+      },
+      {
+        "q": "¿Hay planes navideños gratis para niños si llueve en Valencia?",
+        "a": "Sí: el Belén del Salón de Cristal del Ayuntamiento, la carpa cubierta del Belén Monumental de Nuevo Centro, el Mercado de Colón y los talleres cubiertos de los museos municipales."
+      }
+    ]
+  },
+  {
+    "id": "sev-navidad-gratis-ninos-2026",
+    "city": "Sevilla",
+    "category": "Navidad en Familia",
+    "slug": "planes-navidad-gratis-con-ninos-sevilla-2026-videomapping-setas-talleres",
+    "title": "Planes de Navidad gratis con niños en Sevilla 2026",
+    "metaTitle": "Planes de Navidad gratis con niños en Sevilla 2026",
+    "metaDescription": "Mejores planes de Navidad gratis con niños en Sevilla 2026: horarios del videomapping de Plaza de San Francisco, Setalandia en Las Setas, Feria del Belén, Alameda y talleres.",
+    "keyword": "planes navidad gratis con niños sevilla 2026",
+    "publishedAt": "2026-12-09",
+    "readTime": "7 min de lectura",
+    "priceRange": "Gratis (0 €)",
+    "neighborhoods": [
+      "Plaza de San Francisco",
+      "Las Setas (Encarnación)",
+      "Alameda de Hércules",
+      "Avenida de la Constitución"
+    ],
+    "excerpt": "Los seis pases diarios del videomapping en Plaza de San Francisco, el paseo por Setalandia bajo Las Setas, las zambombas y juegos en la Alameda de Hércules y la agenda de talleres infantiles gratis.",
+    "image": "images/venues/sev-navidad-ninos-hero.jpg",
+    "imageAlt": "Familia con niños de espaldas paseando frente al árbol de Navidad, el carrusel iluminado y los puestos navideños bajo Las Setas de Sevilla al atardecer",
+    "imageCredit": "Imagen editorial · Qué Plan Hoy",
+    "intro": "Sevilla vive la Navidad en la calle con una intensidad especial, y eso es una bendición para las familias: los mejores planes con niños en **2026** son al aire libre y **completamente gratuitos**. Desde los seis pases diarios del gran **videomapping en Plaza de San Francisco** hasta el ambiente navideño de **Setalandia bajo Las Setas**, las plazas peatonales de la **Alameda de Hércules**, la **Feria del Belén** y los cuentacuentos en bibliotecas y centros culturales, aquí tienes la ruta perfecta para disfrutar Sevilla en familia sin gastar un euro.",
+    "sections": [
+      {
+        "heading": "Videomapping gratis en Plaza de San Francisco y Feria del Belén junto a la Catedral",
+        "venue": "Plaza de San Francisco (Ayuntamiento) y Feria del Belén (Archivo de Indias)",
+        "location": "Plaza de San Francisco · Tranvía T1 Plaza Nueva / Archivo de Indias",
+        "price": "Gratis (pases diarios: 18:30, 19:15, 20:00, 20:40, 21:30 y 22:15 h)",
+        "lat": 37.3886,
+        "lng": -5.9953,
+        "image": "images/venues/sev-navidad-ninos-luces.jpg",
+        "imageAlt": "Detalle de la iluminación navideña azul y dorada en el centro histórico de Sevilla",
+        "imageCredit": "Wikimedia Commons (CC BY-SA 4.0) · Luces de Navidad, Sevilla",
+        "content": "El espectáculo que deja boquiabiertos a los niños cada tarde en Sevilla es totalmente gratuito: el **videomapping navideño** proyectado sobre la fachada monumental del Ayuntamiento en la **Plaza de San Francisco** (este año dedicado al 500 aniversario de la Casa Consistorial). Combina proyecciones 3D, música envolvente y juegos de luz con **seis pases diarios** habituales (**18:30, 19:15, 20:00, 20:40, 21:30 y 22:15 h**). Si vas con niños pequeños, el pase de las **18:30 h** entre semana es el más manejable; los fines de semana conviene situarse en el centro de la plaza al menos 15 minutos antes para tener buena perspectiva sin levantarlos en hombros todo el rato.\n\nAntes de que anochezca, enlaza a dos minutos a pie el **Belén Monumental de la Fundación Cajasol** (en la misma Plaza de San Francisco, gratis), el **Arquillo del Ayuntamiento** y la **Feria del Belén** junto al Archivo de Indias, donde a los peques les fascina curiosear las miniaturas de molinos, fuentes en movimiento y figuras de barro hechas a mano."
+      },
+      {
+        "heading": "Setalandia bajo Las Setas (Encarnación) y tardes familiares en la Alameda de Hércules",
+        "venue": "Plaza de la Encarnación (Setalandia) y Alameda de Hércules",
+        "location": "Centro de Sevilla · 10 min a pie llano entre Las Setas y la Alameda",
+        "price": "Acceso libre a Setalandia, mercadillo y plazas (atracciones de pago individual)",
+        "lat": 37.3933,
+        "lng": -5.9918,
+        "image": "images/venues/sev-navidad-ninos-alameda.jpg",
+        "imageAlt": "Familias y niños paseando por la amplia explanada peatonal de la Alameda de Hércules en Sevilla",
+        "imageCredit": "Wikimedia Commons (CC BY-SA 3.0) · Alameda de Hércules, Sevilla",
+        "content": "Bajo la espectacular estructura de madera de **Las Setas** (Plaza de la Encarnación), **Setalandia** despliega del 27 de noviembre al 3 de enero un espacio navideño pensado para familias con gran árbol luminoso, mercado artesanal y ambiente festivo durante todo el día. Entrar al recinto y pasear entre las casetas es **totalmente gratis** (solo si decides subir al carrusel, el trenecito o la mini noria se abona ticket individual), y la plaza inferior ofrece sombra de día y resguardo si chispea.\n\nCuando los niños necesiten espacio de verdad para correr, caminar diez minutos hacia la **Alameda de Hércules** es siempre un acierto: su bulevar peatonal gigante sin tráfico, sus parques infantiles y las terrazas familiares la convierten en el mejor punto para merendar churros o chocolate mientras disfrutas de las **zambombas flamencas y conciertos navideños gratuitos** que el Ayuntamiento reparte por plazas y barrios durante todo diciembre."
+      },
+      {
+        "heading": "Talleres infantiles, cuentacuentos y paseo bajo las luces de la Avenida de la Constitución",
+        "venue": "Bibliotecas Municipales, Antiquarium, Fundación Cajasol y Avenida de la Constitución",
+        "location": "Plaza de la Encarnación (Antiquarium) · Plaza de San Francisco · Puerta de Jerez",
+        "price": "Gratis en bibliotecas y actividades municipales · Los Gozos de Diciembre según taller",
+        "lat": 37.3861,
+        "lng": -5.9942,
+        "image": "images/venues/sev-navidad-ninos-avenida.jpg",
+        "imageAlt": "Familias caminando de noche bajo las luces navideñas hacia el árbol gigante en la Avenida de la Constitución",
+        "imageCredit": "Wikimedia Commons (CC BY-SA 4.0) · Avenida de la Constitución, Sevilla",
+        "content": "Para completar la semana con planes a cubierto y educativos, la red de **bibliotecas municipales de Sevilla** y los centros cívicos de distrito programan durante diciembre sesiones gratuitas de *La Hora del Cuento*, talleres de manualidades navideñas y teatro de títeres. También merece la pena revisar las visitas familiares del **Antiquarium** (justo debajo de Las Setas) y el programa ***Los Gozos de Diciembre*** de la **Fundación Cajasol**, que incluye conciertos de villancicos, espectáculos infantiles y talleres de repostería navideña (conviene reservar online nada más publicarse el calendario semanal).\n\nComo cierre perfecto de cualquier tarde, recorre a pie la **Avenida de la Constitución** desde Plaza Nueva hasta **Puerta de Jerez** bajo los grandes árboles iluminados y los arcos azules y dorados, viendo pasar el tranvía decorado. Es un paseo llano, seguro y mágico para ir con peques antes de volver en Metro desde Puerta de Jerez."
+      }
+    ],
+    "tips": [
+      "Para ver el videomapping de Plaza de San Francisco con niños pequeños sin agobios, elige el primer pase (18:30 h) de lunes a jueves.",
+      "Llega al centro en Metro L1 (Puerta de Jerez) o Tranvía T1 (Archivo de Indias / Plaza Nueva): meter el coche en el casco en diciembre supone atascos seguros.",
+      "Si entras en Setalandia (Las Setas) con presupuesto cero, pacta antes con los peques el paseo por el árbol y las casetas, y llévalos después a los columpios gratuitos de la Alameda de Hércules.",
+      "Visita el Belén gratuito de la Fundación Cajasol a primera hora (11:00 h) o entre las 14:30 y las 15:30 h para ahorrar más de media hora de espera.",
+      "Aprovecha el buen clima sevillano de mediodía para hacer picnic en el Parque de María Luisa o Plaza de España antes de subir al centro a ver las luces a las 18:30 h."
+    ],
+    "faq": [
+      {
+        "q": "¿A qué hora son los pases del videomapping gratis en la Plaza de San Francisco de Sevilla?",
+        "a": "El espectáculo gratuito sobre la fachada del Ayuntamiento suele ofrecer seis pases diarios: 18:30, 19:15, 20:00, 20:40, 21:30 y 22:15 h."
+      },
+      {
+        "q": "¿Hay que pagar entrada para acceder a Setalandia en Las Setas?",
+        "a": "No, entrar al recinto de Setalandia en la Plaza de la Encarnación, ver el árbol de luces y pasear por las casetas es gratuito; solo se pagan las atracciones individuales como el carrusel o el trenecito."
+      },
+      {
+        "q": "¿Dónde hay talleres navideños gratis para niños en Sevilla?",
+        "a": "En la red de bibliotecas municipales (cuentacuentos y manualidades), centros cívicos de los barrios con zambombas y juegos, y actividades familiares programadas por el Ayuntamiento y Fundación Cajasol."
+      },
+      {
+        "q": "¿Es fácil hacer la ruta navideña de Sevilla con carrito de bebé?",
+        "a": "Sí, todo el eje Puerta de Jerez – Avenida de la Constitución – Plaza de San Francisco – Las Setas – Alameda de Hércules es peatonal y completamente llano."
+      }
+    ]
+  },
+  {
+    "id": "tol-navidad-gratis-ninos-2026",
+    "city": "Toledo",
+    "category": "Navidad en Familia",
+    "slug": "planes-navidad-gratis-con-ninos-toledo-2026-zocodover-circo-talleres-barrios",
+    "title": "Planes de Navidad gratis con niños en Toledo 2026",
+    "metaTitle": "Planes de Navidad gratis con niños en Toledo 2026",
+    "metaDescription": "Guía 2026 de planes de Navidad gratis con niños en Toledo: espectáculo de luz y sonido en Zocodover, Navidad en los Barrios, feria sin ruido y Circo de la Navidad gratis.",
+    "keyword": "planes navidad gratis con niños toledo 2026",
+    "publishedAt": "2026-12-09",
+    "readTime": "7 min de lectura",
+    "priceRange": "Gratis (0 €)",
+    "neighborhoods": [
+      "Plaza de Zocodover",
+      "Plaza del Ayuntamiento",
+      "Paseo de Recaredo",
+      "Santa María de Benquerencia"
+    ],
+    "excerpt": "Espectáculo diario de luz y sonido en Zocodover, talleres y circo gratis de Navidad en los Barrios, feria sin ruido en Recaredo y la gran carpa climatizada del Circo de la Navidad.",
+    "image": "images/venues/tol-navidad-ninos-hero.jpg",
+    "imageAlt": "Luces de Navidad nocturnas en las calles históricas de Toledo con la torre de la Catedral al fondo",
+    "imageCredit": "Wikimedia Commons (CC BY-SA 3.0) · Casco Histórico de Toledo",
+    "intro": "Bajo el lema ***«Sigue la estrella de Toledo»***, la Navidad de **2026** en Toledo se ha diseñado pensando de verdad en las familias y en el bolsillo: casi toda la agenda infantil municipal es **gratuita**. Desde el espectáculo diario de luz y sonido en la **Plaza de Zocodover** y el mercado ***El Corazón de la Navidad*** frente a la Catedral, hasta las jornadas de **Navidad en los Barrios** con hinchables y manualidades, la **Feria Infantil de Recaredo** (con días sin ruido) y el gran **Circo de la Navidad gratuito** en carpa climatizada, aquí tienes todos los detalles prácticos.",
+    "sections": [
+      {
+        "heading": "Espectáculo diario de luz y sonido en Zocodover y «El Corazón de la Navidad»",
+        "venue": "Plaza de Zocodover y Plaza del Ayuntamiento (Casco Histórico)",
+        "location": "Acceso en 3 min desde el parking gratuito de Safont por las escaleras mecánicas del Miradero",
+        "price": "Gratis (luz y sonido diario en Zocodover hasta 7 ene · belenes y mercado libre)",
+        "lat": 39.8595,
+        "lng": -4.0215,
+        "image": "images/venues/tol-navidad-ninos-alcazar.jpg",
+        "imageAlt": "Perfil nocturno iluminado del Alcázar y el Casco Histórico de Toledo en invierno",
+        "imageCredit": "Wikimedia Commons (CC BY-SA 3.0 es) · Toledo de noche",
+        "content": "El punto de encuentro obligatorio con niños nada más subir al Casco Histórico es la **Plaza de Zocodover**, donde la gran bola luminosa y el alumbrado del Arco de la Sangre cobran vida cada tarde hasta el **7 de enero** con un **espectáculo gratuito de luz y sonido** que entusiasma a los más pequeños. Justo al lado se levanta el belén municipal al aire libre y las casetas navideñas, formando una plaza cerrada sin tráfico donde los niños pueden ver las luces con seguridad.\n\nBaja después dando un paseo de cinco minutos por la calle del Comercio hasta la **Plaza del Ayuntamiento**, frente a la Catedral Primada: allí se ubica ***El Corazón de la Navidad***, con puestos artesanos, decoración de cuento, el tradicional tiovivo clásico (de pago) y el acceso gratuito al **Belén de las Casas Consistoriales**. Para merendar sin gastar de más, compra unas figuritas de mazapán recién horneado en un obrador histórico y acompáñalas de chocolate caliente antes de bajar de nuevo por las escaleras mecánicas."
+      },
+      {
+        "heading": "«Navidad en los Barrios» (talleres e hinchables gratis) y Feria Infantil en Recaredo",
+        "venue": "Diez barrios de Toledo y Paseo de Recaredo",
+        "location": "Santa Teresa, Buenavista, Santa Bárbara, Azucaica, Palomarejos y Paseo de Recaredo",
+        "price": "Gratis (talleres, manualidades, hinchables y circo en los barrios del 6 dic al 4 ene)",
+        "lat": 39.8612,
+        "lng": -4.0285,
+        "image": "images/venues/tol-navidad-ninos-casco.jpg",
+        "imageAlt": "Vista de los barrios y tejados históricos de Toledo donde se celebran actividades navideñas familiares",
+        "imageCredit": "Wikimedia Commons (CC BY-SA 3.0) · Barrios de Toledo",
+        "content": "Uno de los mayores aciertos del programa navideño toledano es sacar la fiesta más allá de Zocodover con **«Navidad en los Barrios»**, un ciclo itinerante gratuito que recorre **del 6 de diciembre al 4 de enero** diez zonas de la ciudad (entre ellas **Santa Teresa, Buenavista, Santa Bárbara, Azucaica, Palomarejos y el Casco Histórico**). Cada jornada transforma la plaza del barrio en una fiesta infantil sin coste con **talleres creativos de manualidades, castillos hinchables, animación musical y actuaciones de circo de calle**.\n\nMuy cerca de la Puerta de Bisagra, el **Paseo de Recaredo** acoge además la **Feria Infantil de Navidad**, un espacio cómodo y llano con atracciones para peques que incorpora una iniciativa muy aplaudida por las familias: jornadas de **«feria sin ruido»** (como los días **9 y 10 de diciembre**), pensadas para que los niños con sensibilidad acústica o trastorno del espectro autista puedan disfrutar de la feria en calma."
+      },
+      {
+        "heading": "Circo de la Navidad gratuito en carpa climatizada, Tren Turístico y Cabalgata",
+        "venue": "Recinto Ferial de Santa María de Benquerencia y Puerta de Bisagra",
+        "location": "Polígono (Santa María de Benquerencia) · Puerta de Bisagra (llegada Cabalgata)",
+        "price": "Gratis (Circo del 19 dic al 6 ene · Heraldo Real 2 ene · Cabalgata 5 ene)",
+        "lat": 39.8625,
+        "lng": -4.0252,
+        "image": "images/venues/tol-navidad-ninos-bisagra.jpg",
+        "imageAlt": "Puerta Nueva de Bisagra y murallas de Toledo, meta tradicional de la Cabalgata de Reyes",
+        "imageCredit": "Wikimedia Commons (CC BY-SA 3.0) · Puerta de Bisagra, Toledo",
+        "content": "Cuando arrancan las vacaciones escolares, Toledo guarda su gran as bajo la manga para los días fríos de invierno: del **19 de diciembre al 6 de enero**, el **Recinto Ferial de Santa María de Benquerencia (El Polígono)** instala una **carpa climatizada gigante** que acoge el **Circo de la Navidad con funciones gratuitas** para toda la familia. Es el plan perfecto para pasar una tarde calentita viendo acróbatas, malabaristas y payasos sin preocuparte por el viento o la lluvia (conviene llegar 30 minutos antes de cada pase para coger buen asiento).\n\nEl calendario gratuito para niños se completa con el paso del **Tren Turístico** por los barrios (22 y 23 de diciembre), el desfile del **Heraldo Real** por el Casco Histórico el **2 de enero** para recoger las últimas cartas y la gran **Cabalgata de Reyes Magos del 5 de enero**, que parte desde Buenavista y culmina en la monumental **Puerta de Bisagra**."
+      }
+    ],
+    "tips": [
+      "Aparca siempre gratis en el aparcamiento disuasorio de Safont (junto a la estación de autobuses) y sube al Casco con el carrito en 3 minutos por las escaleras mecánicas del Miradero.",
+      "Si vienes a la Feria Infantil del Paseo de Recaredo el miércoles 9 o jueves 10 de diciembre, recuerda que son jornadas de «feria sin ruido» pensadas para niños con sensibilidad acústica.",
+      "Para el Circo de la Navidad gratuito en la carpa climatizada de Santa María de Benquerencia (19 dic al 6 ene), llega al menos 30 minutos antes del inicio del pase.",
+      "El frío toledano al caer el sol (18:00 h) es seco e intenso: lleva gorro, guantes y calzado con buena suela para las calles empedradas del Casco.",
+      "Consulta la programación diaria de «Navidad en los Barrios» en toledo.es para ver en qué plaza toca cada tarde talleres, hinchables y circo gratis."
+    ],
+    "faq": [
+      {
+        "q": "¿Es gratis el Circo de la Navidad de Toledo 2026?",
+        "a": "Sí. Del 19 de diciembre al 6 de enero se celebran funciones gratuitas para familias dentro de una carpa climatizada en el Recinto Ferial de Santa María de Benquerencia."
+      },
+      {
+        "q": "¿Cuándo son los días de feria sin ruido en el Paseo de Recaredo?",
+        "a": "La Feria Infantil del Paseo de Recaredo celebra jornadas sin ruido los días 9 y 10 de diciembre para facilitar el disfrute de niños con sensibilidad acústica."
+      },
+      {
+        "q": "¿Qué incluye el programa gratuito «Navidad en los Barrios» en Toledo?",
+        "a": "Del 6 de diciembre al 4 de enero lleva talleres infantiles, manualidades, hinchables, música y espectáculos de circo gratuitos a diez barrios como Santa Teresa, Buenavista, Santa Bárbara, Azucaica o Palomarejos."
+      },
+      {
+        "q": "¿Dónde aparcar gratis en Toledo si voy con niños al Casco Histórico?",
+        "a": "En el aparcamiento gratuito de Safont (junto a las escaleras mecánicas del Miradero que suben directo a Zocodover) o en el parking de Santa Teresa junto al Paseo de Recaredo."
+      }
+    ]
+  },
+  {
+    "id": "mad-ruta-belenes-gratis-2026",
+    "city": "Madrid",
+    "category": "Gratis y Baratos",
+    "slug": "ruta-de-belenes-gratis-madrid-2026-cibeles-sol-horarios",
+    "title": "Ruta de belenes gratis en Madrid 2026",
+    "metaTitle": "Ruta de belenes gratis en Madrid 2026 (horarios)",
+    "metaDescription": "Ruta 2026 de belenes gratis en Madrid sin colas: horarios y pases del Belén de Cibeles, Puerta del Sol, Museo de Historia y San Isidro a pie.",
+    "keyword": "ruta de belenes gratis madrid 2026 cibeles sol horarios",
+    "publishedAt": "2026-12-08",
+    "readTime": "6 min de lectura",
+    "priceRange": "100 % gratis (tasa online 0,50 € en Cibeles si reservas web)",
+    "excerpt": "Recorre a pie los belenes gratuitos más espectaculares de Madrid en 2026: el montaje circular de José Luis Mayo en Cibeles, el clásico de la Puerta del Sol y las joyas históricas del Museo de Historia y San Isidro.",
+    "image": "images/venues/mad-belenes-hero.jpg",
+    "imageAlt": "Belén tradicional iluminado con cielo estrellado, portal y pastores para la ruta de belenes gratis de Madrid",
+    "imageCredit": "Wikimedia Commons (Dominio Público) · Belén tradicional navideño",
+    "intro": "Hacer la **ruta de belenes gratis en Madrid** es uno de los planes navideños más agradecidos —y más cálidos cuando aprieta el frío— para recorrer el centro a pie sin gastar un euro. Desde el montaje circular de autor del **Palacio de Cibeles** hasta el histórico belén de la **Puerta del Sol** y las piezas de museo del siglo XVIII, aquí tienes el itinerario completo con fechas, horarios y trucos para evitar colas.",
+    "sections": [
+      {
+        "heading": "El Belén del Ayuntamiento en Cibeles y el gran clásico de la Puerta del Sol",
+        "venue": "Palacio de Cibeles (espacio cultural CentroCentro) y Real Casa de Correos (Puerta del Sol)",
+        "location": "Plaza de Cibeles, 1 (Metro Banco de España) y Puerta del Sol, 7 (Metro Sol)",
+        "price": "Entrada gratuita (Cibeles requiere reserva en taquilla o web con 0,50 € de gestión)",
+        "lat": 40.4189,
+        "lng": -3.6921,
+        "image": "images/venues/mad-belenes-sol.jpg",
+        "imageAlt": "Escena detallada de figuras artesanales de estilo napolitano en un belén navideño histórico",
+        "imageCredit": "Wikimedia Commons (CC BY-SA 4.0) · Escena de belén napolitano",
+        "content": "La primera parada imprescindible está dentro del **Palacio de Cibeles**, concretamente en su espacio cultural municipal llamado **CentroCentro**: allí se expone el belén oficial del Ayuntamiento, una obra circular a dos alturas firmada por el maestro belenista **José Luis Mayo Lebrija**. Se puede visitar del **26 de noviembre de 2026 al 5 de enero de 2027**, de **10:30 a 19:00 h** (último pase; los días 24, 25 y 31 de diciembre y 5 de enero cierra a las 13:00 h, y permanece cerrado los lunes y el 1 de enero). La entrada es gratuita, aunque conviene reservar franja horaria en la web oficial de CentroCentro (0,50 € de gestión) o retirar invitación sin coste en la taquilla interior.\n\nAl salir, un paseo recto de doce minutos bajando por la calle de Alcalá te deja ante la **Real Casa de Correos (Puerta del Sol)**, donde la Asociación de Belenistas de Madrid monta su célebre nacimiento de gran formato con acceso libre por orden de llegada. El truco para evitar las peores colas es empezar en Cibeles a las **10:30 h** y llegar a Sol antes del mediodía —o bien aprovechar la franja de la comida, entre las **14:00 y las 15:45 h**, cuando la espera suele bajar de los quince minutos—. Si vas con niños, merece la pena fijarse en el contraste entre ambos: Cibeles sorprende por su recorrido en 360 grados y el detalle escultórico de las figuras, mientras que Sol destaca por sus grandes perspectivas paisajísticas, ríos con agua corriente y escenas costumbristas. Si quieres rematar el paseo por el centro, tienes toda la ruta en [mercadillos y luces de Navidad en Madrid 2026](/madrid/mercadillos-navidad-madrid-plaza-mayor-encendido-luces-ruta/)."
+      },
+      {
+        "heading": "Belenes de museo sin aglomeraciones: Historia de Madrid y San Isidro",
+        "venue": "Museo de Historia de Madrid (C/ Fuencarral, 78) y Museo de San Isidro (Pza. San Andrés, 2)",
+        "location": "Metro Tribunal (L1, L10) y Metro La Latina (L5)",
+        "price": "Acceso 100 % gratuito",
+        "lat": 40.4258,
+        "lng": -3.7008,
+        "image": "images/venues/mad-belenes-museo.jpg",
+        "imageAlt": "Vista panorámica del Belén Napolitano del siglo XVIII del Museo de Historia de Madrid con su portal barroco y figuras artesanales",
+        "imageCredit": "Telemadrid · Belén Napolitano del Museo de Historia de Madrid",
+        "content": "Quien busque joyas artísticas sin aglomeraciones tiene dos tesoros gratuitos a un corto paseo de Sol. El primero es el **Museo de Historia de Madrid** (calle Fuencarral, 78; Metro Tribunal), que custodia el **Belén Napolitano del siglo XVIII**: más de cincuenta figuras barrocas vestidas con sedas y bordados originales que se contemplan en silencio absoluto y sin colas (recuerda que el museo cierra los lunes). El segundo es el **Museo de San Isidro** (plaza de San Andrés, 2; Metro La Latina), donde cada Navidad se instala un cuidado nacimiento tradicional en su patio renacentista.\n\nEntre ambos museos puedes enriquecer la mañana asomándote a los belenes gratuitos de la **Basílica Pontificia de San Miguel** o de la **Iglesia de San Ginés**, y hacer una parada para entrar en calor con un chocolate caliente fuera del circuito saturado de Arenal —por ejemplo en **Chocolat** (Barrio de las Letras) o en las cafeterías tranquilas de la **Plaza de la Paja**—. Así te queda la tarde libre para patinar en alguna de las [pistas de hielo en Madrid](/madrid/pistas-hielo-navidad-madrid-patinar-horarios-precios/) o acercarte al caer la noche a [Naturaleza Encendida Madrid 2026](/madrid/naturaleza-encendida-madrid-alicia-entradas-horarios-como-llegar/)."
+      }
+    ],
+    "tips": [
+      "Reserva con antelación el pase gratuito del Belén del Palacio de Cibeles en la web de su espacio cultural (CentroCentro): las franjas de viernes tarde y sábado se agotan varios días antes.",
+      "Para el Belén de la Puerta del Sol (Real Casa de Correos), evita las tardes de 17:30 a 20:00 h; entra entre las 10:00 y las 11:30 h o durante la hora de comer (14:00–15:30 h).",
+      "El Museo de Historia de Madrid (Belén Napolitano del s. XVIII) cierra los lunes: organízalo para cualquier jornada de martes a domingo.",
+      "Toda la ruta Cibeles → Sol → Fuencarral → La Latina se puede hacer en un solo día si la divides en mañana y tarde, o en dos paseos cómodos de 90 minutos.",
+      "Si llevas carrito de bebé, tanto CentroCentro como la Real Casa de Correos y el Museo de Historia cuentan con accesos adaptados y ascensores."
+    ],
+    "faq": [
+      {
+        "q": "¿Todos los belenes de esta ruta por Madrid son gratis?",
+        "a": "Sí, tanto el Belén de Cibeles (con entrada gratuita reservada por franja), como la Real Casa de Correos en Sol, el Museo de Historia de Madrid y el Museo de San Isidro son de acceso libre y gratuito."
+      },
+      {
+        "q": "¿Cuál es el belén más bonito y menos masificado de Madrid?",
+        "a": "El Belén Napolitano del siglo XVIII del Museo de Historia de Madrid (calle Fuencarral, 78): tiene un valor artístico excepcional y apenas registra colas frente a Sol o Cibeles."
+      },
+      {
+        "q": "¿Hasta qué fecha permanecen abiertos los belenes de Navidad en Madrid?",
+        "a": "La mayoría abre desde finales de noviembre o principios de diciembre hasta el 5 o 6 de enero (y el Belén Napolitano del Museo de Historia suele prolongarse incluso hasta finales de enero)."
+      },
+      {
+        "q": "¿Cuál es la mejor parada de Metro para empezar la ruta de belenes?",
+        "a": "Banco de España (L2) para arrancar en el Palacio de Cibeles e ir bajando cómodamente hacia Sol y La Latina."
+      }
+    ],
+    "cta": {
+      "partner": "CentroCentro Madrid",
+      "badge": "Reserva oficial",
+      "title": "Consultar pases gratuitos del Belén del Palacio de Cibeles",
+      "description": "Revisa disponibilidad de franjas horarias para el Belén municipal y el resto de actividades navideñas de Madrid.",
+      "url": "https://www.navidadmadrid.com/"
+    },
+    "neighborhoods": [
+      "Ciudad Universitaria",
+      "Centro",
+      "Sol",
+      "Cibeles",
+      "Gran Vía"
+    ]
+  },
+  {
+    "id": "bcn-ruta-belenes-gratis-2026",
+    "city": "Barcelona",
+    "category": "Gratis y Baratos",
+    "slug": "ruta-de-pesebres-belenes-gratis-barcelona-2026-sant-jaume-catedral",
+    "title": "Ruta de belenes y pesebres gratis en Barcelona 2026",
+    "metaTitle": "Ruta de belenes y pesebres gratis en Barcelona 2026",
+    "metaDescription": "Dónde ver los mejores pesebres gratis en Barcelona en Navidad 2026: Ayuntamiento en Plaça Sant Jaume (del 13 dic al 5 ene), claustro de la Catedral y basílicas del Gòtic.",
+    "keyword": "ruta de pesebres belenes gratis barcelona 2026 horarios",
+    "publishedAt": "2026-12-08",
+    "readTime": "6 min de lectura",
+    "priceRange": "100 % gratis",
+    "excerpt": "Paseo a pie por los pesebres gratuitos más emblemáticos de Barcelona en 2026: el montaje del Ayuntamiento en Plaça Sant Jaume, el claustro de la Catedral y los nacimientos clásicos de Santa Maria del Mar y el Pi.",
+    "image": "images/venues/bcn-belenes-hero.jpg",
+    "imageAlt": "Portal del Nacimiento con pastores catalanes en el Pessebre del Ayuntamiento de Barcelona",
+    "imageCredit": "Wikimedia Commons (CC BY 4.0) · Pessebre de l'Ajuntament de Barcelona",
+    "intro": "En Barcelona la tradición del *pessebre* se vive caminando por las callejuelas medievales del **Barri Gòtic** y el **Born**, donde en apenas veinte minutos a pie puedes enlazar propuestas contemporáneas, claustros centenarios con ocas y basílicas góticas. Todos los montajes de esta ruta son **gratuitos** y se combinan a la perfección con la Fira de Santa Llúcia.",
+    "sections": [
+      {
+        "heading": "El pesebre del Ayuntamiento en Sant Jaume y el claustro de la Catedral",
+        "venue": "Ayuntamiento de Barcelona (Plaça Sant Jaume) y Claustro de la Catedral",
+        "location": "Barri Gòtic · Metro Jaume I (L4) y Liceu (L3)",
+        "price": "Entrada libre y gratuita",
+        "lat": 41.3827,
+        "lng": 2.1771,
+        "image": "images/venues/bcn-belenes-catedral.jpg",
+        "imageAlt": "Escenografía artesanal de casas y plazas del Pessebre del Ayuntamiento de Barcelona",
+        "imageCredit": "Wikimedia Commons (CC BY 4.0) · Pessebre de l'Ajuntament de Barcelona",
+        "content": "La tradición pesebrista catalana se disfruta mejor en un paseo tranquilo por el corazón del **Barri Gòtic** a primera hora de la mañana (a partir de las **10:00 h**). Empieza en el **Claustro de la Catedral de Barcelona**, donde el pesebre tradicional convive con el jardín de magnolios, la fuente central y las célebres trece ocas blancas en un ambiente sereno y gratuito.\n\nA apenas tres minutos andando por la calle del Bisbe llegarás a la **Plaça de Sant Jaume**, donde el **Ayuntamiento de Barcelona** instala cada año su gran pesebre municipal —habitualmente en el patio interior con entrada libre—, un montaje artesanal firmado por la Associació de Pessebristes de Barcelona que combina paisajes tradicionales catalanes con pequeños guiños locales y el infaltable *caganer* escondido para que los niños jueguen a encontrarlo. Justo a dos pasos, el patio del **Museu Frederic Marès** (detrás de la Catedral) suele sumar otro pesebre clásico muy cuidado y mucho menos concurrido, ideal para enlazar con la [Fira de Santa Llúcia y los mercadillos de Navidad en Barcelona](/barcelona/mercadillos-navidad-barcelona-fira-santa-llucia-sant-pau-luces/)."
+      },
+      {
+        "heading": "Belenes clásicos en Santa Maria del Mar, Santa Maria del Pi y la Mercè",
+        "venue": "Basílica de Santa Maria del Mar, Santa Maria del Pi y Basílica de la Mercè",
+        "location": "Born y Barri Gòtic · Todo el recorrido se hace a pie en 15 minutos",
+        "price": "Acceso gratuito en horario de apertura y culto",
+        "lat": 41.3839,
+        "lng": 2.182,
+        "image": "images/venues/bcn-belenes-mar.jpg",
+        "imageAlt": "Detalle de figuras costumbristas y lavadero en el pesebre tradicional de Barcelona",
+        "imageCredit": "Wikimedia Commons (CC BY 4.0) · Pessebre de l'Ajuntament de Barcelona",
+        "content": "Para quienes prefieren contemplar belenes clásicos bajo bóvedas góticas en silencio, el recorrido continúa a pie en quince minutos por tres templos imprescindibles de Ciutat Vella. Desde Sant Jaume, baja cinco minutos hasta la encantadora **Plaça del Pi** para entrar en la basílica de **Santa Maria del Pi**; cruza después por la calle Argenteria hacia el corazón del Born hasta la imponente **Santa Maria del Mar**, donde el nacimiento luce entre sus columnas octogonales; y cierra el circuito en la **Basílica de la Mercè**, a un paso del Port Vell.\n\nEntre iglesia e iglesia, merece mucho la pena hacer una pausa dulce en la histórica calle **Petritxol** —la calle del chocolate de Barcelona— para pedir un suizo con nata y melindros antes de las cinco de la tarde. Si te quedan ganas de alargar el día cuando caiga el sol, puedes tomar la línea L5 de Metro hacia el norte para visitar [Els Llums de Sant Pau 2026 (El Principito)](/barcelona/els-llums-de-sant-pau-barcelona-2026-entradas-horarios-como-llegar/)."
+      }
+    ],
+    "tips": [
+      "Evita el sábado de 17:00 a 20:00 h en el eje Catedral–Sant Jaume porque coincide con el pico de la Fira de Santa Llúcia; haz la ruta entre las 10:30 y las 13:30 h.",
+      "En las basílicas (Catedral, Santa Maria del Mar, El Pi y La Mercè) comprueba el horario de misas antes de entrar: durante los oficios no se permite pasear por las naves.",
+      "Combina la mañana de pesebres con una parada en el patio del Museu Frederic Marès, a dos pasos de la Catedral y mucho más tranquilo.",
+      "Para llegar sin complicaciones, usa Metro Jaume I (L4) o Liceu (L3): todas las paradas de la ruta quedan a menos de 10 minutos a pie entre sí.",
+      "Si vas con niños, proponles el juego de encontrar el caganer en cada pesebre tradicional y remata el paseo frente al Tió gigante de la Avenida de la Catedral."
+    ],
+    "faq": [
+      {
+        "q": "¿Es gratis entrar al claustro de la Catedral y a los pesebres del Ayuntamiento?",
+        "a": "Sí. El acceso al pesebre del Ayuntamiento en Plaça Sant Jaume y al claustro de la Catedral en su franja gratuita de mañana y tarde es libre, igual que los belenes de las parroquias históricas del Gòtic y el Born."
+      },
+      {
+        "q": "¿Cuánto tiempo se tarda en hacer la ruta completa de pesebres por Ciutat Vella?",
+        "a": "El recorrido completo a pie entre la Catedral, Sant Jaume, Santa Maria del Pi, Santa Maria del Mar y La Mercè lleva unas 2 horas a ritmo tranquilo, incluyendo paradas para fotos."
+      },
+      {
+        "q": "¿Qué hace diferentes a los pesebres catalanes?",
+        "a": "Además de la tradición centenaria de la Associació de Pessebristes de Barcelona con dioramas en perspectiva y paisajes de montaña, destacan figuras propias como el caganer y el vínculo con la Fira de Santa Llúcia."
+      },
+      {
+        "q": "¿Dónde merendar chocolate caliente durante la ruta?",
+        "a": "En la cercana calle Petritxol (a 4 minutos de la Catedral y de Santa Maria del Pi), famosa por sus granjas históricas de chocolate a la taza con melindros y churros."
+      }
+    ],
+    "cta": {
+      "partner": "Nadal Barcelona",
+      "badge": "Información oficial",
+      "title": "Consultar horarios de los pesebres municipales de Barcelona",
+      "description": "Revisa fechas, ubicaciones exactas y actividades navideñas gratuitas en Plaça Sant Jaume y el Barri Gòtic.",
+      "url": "https://www.barcelona.cat/nadal/es"
+    },
+    "neighborhoods": [
+      "Guinardó",
+      "Eixample",
+      "Barri Gòtic",
+      "Born",
+      "Sagrada Família"
     ]
   },
   {
@@ -1784,433 +2601,6 @@
       "description": "Verifica horarios de pases de luz en Zocodover, Circo de la Navidad y actividades culturales del 25 al 27 de diciembre.",
       "url": "https://www.toledo.es/"
     }
-  },
-  {
-    "id": "vlc-navidad-gratis-ninos-2026",
-    "city": "Valencia",
-    "category": "Navidad en Familia",
-    "slug": "planes-navidad-gratis-con-ninos-valencia-2026-ciudad-artes-papa-noel-talleres",
-    "title": "Planes de Navidad gratis con niños en Valencia 2026",
-    "metaTitle": "Planes de Navidad gratis con niños en Valencia 2026",
-    "metaDescription": "Guía 2026 de planes de Navidad gratis con niños en Valencia: caseta de Papá Noel y talleres en la Ciudad de las Artes, Belén del Ayuntamiento, Nuevo Centro y Parc Central.",
-    "keyword": "planes navidad gratis con niños valencia 2026",
-    "publishedAt": "2026-12-09",
-    "readTime": "7 min de lectura",
-    "priceRange": "Gratis (0 €)",
-    "neighborhoods": [
-      "Ciudad de las Artes y las Ciencias",
-      "Ciutat Vella (Ayuntamiento)",
-      "Campanar (Nuevo Centro)",
-      "Ruzafa / Parc Central"
-    ],
-    "excerpt": "La caseta de Papá Noel y talleres creativos en el Paseo de los Arbotantes de la Ciudad de las Artes, el Belén del Ayuntamiento, Nuevo Centro y La Central en Parc Central sin gastar un euro.",
-    "image": "images/venues/vlc-navidad-ninos-hero.jpg",
-    "imageAlt": "Carrusel navideño iluminado y gran árbol de luces en la Plaza del Ayuntamiento de Valencia durante las fiestas infantiles de Navidad",
-    "imageCredit": "Visit València · Navidad en la Plaza del Ayuntamiento",
-    "intro": "El invierno suave del Mediterráneo hace que **Valencia en Navidad con niños** se disfrute muchísimo al aire libre y sin rascarse el bolsillo. Entre el gran mercado navideño gratuito de la **Ciudad de las Artes y las Ciencias** —con **caseta de Papá Noel**, oficios tradicionales y talleres diarios—, el ambiente mágico de la **Plaza del Ayuntamiento**, las visitas gratuitas a Papá Noel en **Nuevo Centro** y el programa familiar de **La Central en Parc Central**, aquí tienes todos los planes gratis de **2026** con horarios, transporte y trucos para ir en familia.",
-    "sections": [
-      {
-        "heading": "Mercado de Navidad de la Ciudad de las Artes: talleres creativos y Caseta de Papá Noel",
-        "venue": "Paseo de los Arbotantes (junto a L'Umbracle, Ciudad de las Artes y las Ciencias)",
-        "location": "Av. del Professor López Piñero, 7 · Metro L10 (Ciutat Arts i Ciències - Justícia) o EMT 35/95",
-        "price": "Gratis (del 12 dic al 6 ene, 11:00–23:00 h · acceso libre a talleres y caseta)",
-        "lat": 39.4549,
-        "lng": -0.3504,
-        "image": "images/venues/vlc-navidad-ninos-cac.jpg",
-        "imageAlt": "Hemisfèric y láminas de agua de la Ciudad de las Artes y las Ciencias iluminadas de noche en Valencia",
-        "imageCredit": "Wikimedia Commons (CC BY 2.0) · Ciudad de las Artes y las Ciencias, Valencia",
-        "content": "A partir del **sábado 12 de diciembre** y hasta el **6 de enero** (en horario amplio de **11:00 a 23:00 h**), el **Paseo de los Arbotantes** junto a L'Umbracle despliega el plan gratuito más completo de toda Valencia para ir con niños. A diferencia de un mercadillo convencional, aquí hay un calendario continuo de **talleres infantiles gratuitos** (pintacaras, manualidades navideñas, creación de velas y adornos), teatro de títeres, cuentacuentos y demostraciones en vivo de oficios artesanos como el vidrio soplado o la cerámica.\n\nEl rincón favorito de los más pequeños es la **Caseta oficial de Papá Noel** (que a partir del 26 de diciembre cede el testigo al emisario de los Reyes Magos), donde pueden entregar sus cartas y hacerse fotos gratis. Al estar pegado a los jardines del **Antiguo Cauce del Río Turia** y a diez minutos a pie del **Parque Gulliver** (también gratuito y recién renovado), puedes montar un día completo de toboganes gigantes por la mañana y talleres navideños con luces al caer la tarde."
-      },
-      {
-        "heading": "Plaza del Ayuntamiento, Belén del Salón de Cristal y Feria de Artesanía",
-        "venue": "Plaza del Ayuntamiento y Plaza de la Reina (Ciutat Vella)",
-        "location": "Metro Xàtiva (L3/L5/L9) o Colón · 5 min a pie entre ambas plazas",
-        "price": "Gratis (Belén del Salón de Cristal, árbol, luces y Feria de Artesanía)",
-        "lat": 39.4698,
-        "lng": -0.3763,
-        "image": "images/venues/vlc-navidad-ninos-centro.jpg",
-        "imageAlt": "Luces navideñas y atracciones infantiles iluminadas de noche en el centro de Valencia",
-        "imageCredit": "Wikimedia Commons (CC BY-SA 4.0) · Navidad en Valencia",
-        "content": "En el centro histórico, el recorrido gratuito infalible enlaza dos plazas peatonales en apenas cinco minutos. Empieza en la **Plaza del Ayuntamiento** para ver de cerca el árbol gigante iluminado, el nacimiento exterior de figuras a tamaño real y el espectacular **Belén del Salón de Cristal** dentro del edificio consistorial (entrada gratuita, con escenas artesanales llenas de guiños valencianos que encantan a los niños). Si bien la pista de hielo y el tiovivo clásico de la plaza son de pago, el paseo y el espectáculo de luces al anochecer son 100 % libres.\n\nDesde allí camina hacia la **Plaza de la Reina** para recorrer la **25ª Feria de Artesanía de Navidad** junto al Miguelete y el belén monumental exterior. A dos pasos tienes la histórica **Plaza de Santa Catalina**, perfecta para premiar a los peques con unos buñuelos de calabaza con chocolate caliente o una horchata artesana antes de volver a casa."
-      },
-      {
-        "heading": "Papá Noel gratis en Nuevo Centro, talleres en museos y La Central en Parc Central",
-        "venue": "Nuevo Centro (Campanar), Museos Municipales y Parc Central (Ruzafa)",
-        "location": "Metro Túria (L1/L2) · Metro Bailén / Alacant (L7/L10)",
-        "price": "Gratis (Papá Noel hasta 24 dic · La Central desde 26 dic · museos con inscripción)",
-        "lat": 39.4622,
-        "lng": -0.3745,
-        "image": "images/venues/vlc-navidad-ninos-parccentral.jpg",
-        "imageAlt": "Jardines y naves ferroviarias de Parc Central en Valencia, escenario de La Central navideña",
-        "imageCredit": "Wikimedia Commons (CC BY-SA 4.0) · Parc Central de València",
-        "content": "Si buscas ver a **Papá Noel gratis** con menos espera al aire libre, la plaza exterior de **Nuevo Centro** (Metro Túria) combina dos clásicos infalibles: su gran **Belén Monumental** bajo carpa y la visita gratuita de Papá Noel hasta el **24 de diciembre** (especialmente activa en fines de semana y vísperas). Además, la red de **museos municipales de Valencia** —como el Museo de Ciencias Naturales en Viveros o el Museu d'Història— organiza durante diciembre talleres infantiles y visitas teatralizadas gratuitas con reserva previa online.\n\nY guarda un hueco especial a partir del **26 de diciembre**: las naves históricas de **Parc Central** (junto a Ruzafa) se transforman en **La Central**, el gran espacio navideño gratuito del Ayuntamiento donde los niños descubren el almacén de los pajes reales, espectáculos familiares, música y talleres rodeados de zonas verdes y juegos infantiles donde desahogarse al sol."
-      }
-    ],
-    "tips": [
-      "Combina la mañana en el Parque Gulliver (gratuito en el Jardín del Turia) con la tarde en el Mercado de Navidad y la Caseta de Papá Noel de la Ciudad de las Artes (a 10 min a pie).",
-      "Para llegar a la Ciudad de las Artes sin buscar aparcamiento, usa el tranvía L10 (parada Ciutat Arts i Ciències - Justícia) o los autobuses EMT 35 y 95.",
-      "Visita el Belén del Salón de Cristal del Ayuntamiento de Valencia entre las 09:30 y las 11:00 h de un día laborable para entrar sin colas.",
-      "Si vas a los talleres gratuitos de los museos municipales o a La Central en Parc Central (desde el 26 dic), revisa la agenda municipal de Valencia una semana antes por si piden inscripción.",
-      "En diciembre el sol valenciano engaña al mediodía, pero junto a los estanques de la Ciudad de las Artes refresca rápido al caer la tarde: lleva abrigo para los niños."
-    ],
-    "faq": [
-      {
-        "q": "¿Cuándo abre el Mercado de Navidad y la Caseta de Papá Noel de la Ciudad de las Artes?",
-        "a": "Del 12 de diciembre de 2026 al 6 de enero de 2027 en el Paseo de los Arbotantes (junto a L'Umbracle), de 11:00 a 23:00 h, con entrada libre y talleres infantiles gratuitos."
-      },
-      {
-        "q": "¿Dónde se puede ver a Papá Noel gratis en Valencia en 2026?",
-        "a": "Tanto en la Caseta oficial de la Ciudad de las Artes y las Ciencias (desde el 12 de diciembre) como en la plaza exterior de Nuevo Centro hasta el 24 de diciembre."
-      },
-      {
-        "q": "¿Qué es La Central de Parc Central en Valencia?",
-        "a": "Es el espacio familiar gratuito que el Ayuntamiento monta a partir del 26 de diciembre en las naves de Parc Central con talleres, espectáculos y el almacén mágico de los Reyes Magos."
-      },
-      {
-        "q": "¿Hay planes navideños gratis para niños si llueve en Valencia?",
-        "a": "Sí: el Belén del Salón de Cristal del Ayuntamiento, la carpa cubierta del Belén Monumental de Nuevo Centro, el Mercado de Colón y los talleres cubiertos de los museos municipales."
-      }
-    ]
-  },
-  {
-    "id": "sev-navidad-gratis-ninos-2026",
-    "city": "Sevilla",
-    "category": "Navidad en Familia",
-    "slug": "planes-navidad-gratis-con-ninos-sevilla-2026-videomapping-setas-talleres",
-    "title": "Planes de Navidad gratis con niños en Sevilla 2026",
-    "metaTitle": "Planes de Navidad gratis con niños en Sevilla 2026",
-    "metaDescription": "Mejores planes de Navidad gratis con niños en Sevilla 2026: horarios del videomapping de Plaza de San Francisco, Setalandia en Las Setas, Feria del Belén, Alameda y talleres.",
-    "keyword": "planes navidad gratis con niños sevilla 2026",
-    "publishedAt": "2026-12-09",
-    "readTime": "7 min de lectura",
-    "priceRange": "Gratis (0 €)",
-    "neighborhoods": [
-      "Plaza de San Francisco",
-      "Las Setas (Encarnación)",
-      "Alameda de Hércules",
-      "Avenida de la Constitución"
-    ],
-    "excerpt": "Los seis pases diarios del videomapping en Plaza de San Francisco, el paseo por Setalandia bajo Las Setas, las zambombas y juegos en la Alameda de Hércules y la agenda de talleres infantiles gratis.",
-    "image": "images/venues/sev-navidad-ninos-hero.jpg",
-    "imageAlt": "Familia con niños de espaldas paseando frente al árbol de Navidad, el carrusel iluminado y los puestos navideños bajo Las Setas de Sevilla al atardecer",
-    "imageCredit": "Imagen editorial · Qué Plan Hoy",
-    "intro": "Sevilla vive la Navidad en la calle con una intensidad especial, y eso es una bendición para las familias: los mejores planes con niños en **2026** son al aire libre y **completamente gratuitos**. Desde los seis pases diarios del gran **videomapping en Plaza de San Francisco** hasta el ambiente navideño de **Setalandia bajo Las Setas**, las plazas peatonales de la **Alameda de Hércules**, la **Feria del Belén** y los cuentacuentos en bibliotecas y centros culturales, aquí tienes la ruta perfecta para disfrutar Sevilla en familia sin gastar un euro.",
-    "sections": [
-      {
-        "heading": "Videomapping gratis en Plaza de San Francisco y Feria del Belén junto a la Catedral",
-        "venue": "Plaza de San Francisco (Ayuntamiento) y Feria del Belén (Archivo de Indias)",
-        "location": "Plaza de San Francisco · Tranvía T1 Plaza Nueva / Archivo de Indias",
-        "price": "Gratis (pases diarios: 18:30, 19:15, 20:00, 20:40, 21:30 y 22:15 h)",
-        "lat": 37.3886,
-        "lng": -5.9953,
-        "image": "images/venues/sev-navidad-ninos-luces.jpg",
-        "imageAlt": "Detalle de la iluminación navideña azul y dorada en el centro histórico de Sevilla",
-        "imageCredit": "Wikimedia Commons (CC BY-SA 4.0) · Luces de Navidad, Sevilla",
-        "content": "El espectáculo que deja boquiabiertos a los niños cada tarde en Sevilla es totalmente gratuito: el **videomapping navideño** proyectado sobre la fachada monumental del Ayuntamiento en la **Plaza de San Francisco** (este año dedicado al 500 aniversario de la Casa Consistorial). Combina proyecciones 3D, música envolvente y juegos de luz con **seis pases diarios** habituales (**18:30, 19:15, 20:00, 20:40, 21:30 y 22:15 h**). Si vas con niños pequeños, el pase de las **18:30 h** entre semana es el más manejable; los fines de semana conviene situarse en el centro de la plaza al menos 15 minutos antes para tener buena perspectiva sin levantarlos en hombros todo el rato.\n\nAntes de que anochezca, enlaza a dos minutos a pie el **Belén Monumental de la Fundación Cajasol** (en la misma Plaza de San Francisco, gratis), el **Arquillo del Ayuntamiento** y la **Feria del Belén** junto al Archivo de Indias, donde a los peques les fascina curiosear las miniaturas de molinos, fuentes en movimiento y figuras de barro hechas a mano."
-      },
-      {
-        "heading": "Setalandia bajo Las Setas (Encarnación) y tardes familiares en la Alameda de Hércules",
-        "venue": "Plaza de la Encarnación (Setalandia) y Alameda de Hércules",
-        "location": "Centro de Sevilla · 10 min a pie llano entre Las Setas y la Alameda",
-        "price": "Acceso libre a Setalandia, mercadillo y plazas (atracciones de pago individual)",
-        "lat": 37.3933,
-        "lng": -5.9918,
-        "image": "images/venues/sev-navidad-ninos-alameda.jpg",
-        "imageAlt": "Familias y niños paseando por la amplia explanada peatonal de la Alameda de Hércules en Sevilla",
-        "imageCredit": "Wikimedia Commons (CC BY-SA 3.0) · Alameda de Hércules, Sevilla",
-        "content": "Bajo la espectacular estructura de madera de **Las Setas** (Plaza de la Encarnación), **Setalandia** despliega del 27 de noviembre al 3 de enero un espacio navideño pensado para familias con gran árbol luminoso, mercado artesanal y ambiente festivo durante todo el día. Entrar al recinto y pasear entre las casetas es **totalmente gratis** (solo si decides subir al carrusel, el trenecito o la mini noria se abona ticket individual), y la plaza inferior ofrece sombra de día y resguardo si chispea.\n\nCuando los niños necesiten espacio de verdad para correr, caminar diez minutos hacia la **Alameda de Hércules** es siempre un acierto: su bulevar peatonal gigante sin tráfico, sus parques infantiles y las terrazas familiares la convierten en el mejor punto para merendar churros o chocolate mientras disfrutas de las **zambombas flamencas y conciertos navideños gratuitos** que el Ayuntamiento reparte por plazas y barrios durante todo diciembre."
-      },
-      {
-        "heading": "Talleres infantiles, cuentacuentos y paseo bajo las luces de la Avenida de la Constitución",
-        "venue": "Bibliotecas Municipales, Antiquarium, Fundación Cajasol y Avenida de la Constitución",
-        "location": "Plaza de la Encarnación (Antiquarium) · Plaza de San Francisco · Puerta de Jerez",
-        "price": "Gratis en bibliotecas y actividades municipales · Los Gozos de Diciembre según taller",
-        "lat": 37.3861,
-        "lng": -5.9942,
-        "image": "images/venues/sev-navidad-ninos-avenida.jpg",
-        "imageAlt": "Familias caminando de noche bajo las luces navideñas hacia el árbol gigante en la Avenida de la Constitución",
-        "imageCredit": "Wikimedia Commons (CC BY-SA 4.0) · Avenida de la Constitución, Sevilla",
-        "content": "Para completar la semana con planes a cubierto y educativos, la red de **bibliotecas municipales de Sevilla** y los centros cívicos de distrito programan durante diciembre sesiones gratuitas de *La Hora del Cuento*, talleres de manualidades navideñas y teatro de títeres. También merece la pena revisar las visitas familiares del **Antiquarium** (justo debajo de Las Setas) y el programa ***Los Gozos de Diciembre*** de la **Fundación Cajasol**, que incluye conciertos de villancicos, espectáculos infantiles y talleres de repostería navideña (conviene reservar online nada más publicarse el calendario semanal).\n\nComo cierre perfecto de cualquier tarde, recorre a pie la **Avenida de la Constitución** desde Plaza Nueva hasta **Puerta de Jerez** bajo los grandes árboles iluminados y los arcos azules y dorados, viendo pasar el tranvía decorado. Es un paseo llano, seguro y mágico para ir con peques antes de volver en Metro desde Puerta de Jerez."
-      }
-    ],
-    "tips": [
-      "Para ver el videomapping de Plaza de San Francisco con niños pequeños sin agobios, elige el primer pase (18:30 h) de lunes a jueves.",
-      "Llega al centro en Metro L1 (Puerta de Jerez) o Tranvía T1 (Archivo de Indias / Plaza Nueva): meter el coche en el casco en diciembre supone atascos seguros.",
-      "Si entras en Setalandia (Las Setas) con presupuesto cero, pacta antes con los peques el paseo por el árbol y las casetas, y llévalos después a los columpios gratuitos de la Alameda de Hércules.",
-      "Visita el Belén gratuito de la Fundación Cajasol a primera hora (11:00 h) o entre las 14:30 y las 15:30 h para ahorrar más de media hora de espera.",
-      "Aprovecha el buen clima sevillano de mediodía para hacer picnic en el Parque de María Luisa o Plaza de España antes de subir al centro a ver las luces a las 18:30 h."
-    ],
-    "faq": [
-      {
-        "q": "¿A qué hora son los pases del videomapping gratis en la Plaza de San Francisco de Sevilla?",
-        "a": "El espectáculo gratuito sobre la fachada del Ayuntamiento suele ofrecer seis pases diarios: 18:30, 19:15, 20:00, 20:40, 21:30 y 22:15 h."
-      },
-      {
-        "q": "¿Hay que pagar entrada para acceder a Setalandia en Las Setas?",
-        "a": "No, entrar al recinto de Setalandia en la Plaza de la Encarnación, ver el árbol de luces y pasear por las casetas es gratuito; solo se pagan las atracciones individuales como el carrusel o el trenecito."
-      },
-      {
-        "q": "¿Dónde hay talleres navideños gratis para niños en Sevilla?",
-        "a": "En la red de bibliotecas municipales (cuentacuentos y manualidades), centros cívicos de los barrios con zambombas y juegos, y actividades familiares programadas por el Ayuntamiento y Fundación Cajasol."
-      },
-      {
-        "q": "¿Es fácil hacer la ruta navideña de Sevilla con carrito de bebé?",
-        "a": "Sí, todo el eje Puerta de Jerez – Avenida de la Constitución – Plaza de San Francisco – Las Setas – Alameda de Hércules es peatonal y completamente llano."
-      }
-    ]
-  },
-  {
-    "id": "tol-navidad-gratis-ninos-2026",
-    "city": "Toledo",
-    "category": "Navidad en Familia",
-    "slug": "planes-navidad-gratis-con-ninos-toledo-2026-zocodover-circo-talleres-barrios",
-    "title": "Planes de Navidad gratis con niños en Toledo 2026",
-    "metaTitle": "Planes de Navidad gratis con niños en Toledo 2026",
-    "metaDescription": "Guía 2026 de planes de Navidad gratis con niños en Toledo: espectáculo de luz y sonido en Zocodover, Navidad en los Barrios, feria sin ruido y Circo de la Navidad gratis.",
-    "keyword": "planes navidad gratis con niños toledo 2026",
-    "publishedAt": "2026-12-09",
-    "readTime": "7 min de lectura",
-    "priceRange": "Gratis (0 €)",
-    "neighborhoods": [
-      "Plaza de Zocodover",
-      "Plaza del Ayuntamiento",
-      "Paseo de Recaredo",
-      "Santa María de Benquerencia"
-    ],
-    "excerpt": "Espectáculo diario de luz y sonido en Zocodover, talleres y circo gratis de Navidad en los Barrios, feria sin ruido en Recaredo y la gran carpa climatizada del Circo de la Navidad.",
-    "image": "images/venues/tol-navidad-ninos-hero.jpg",
-    "imageAlt": "Luces de Navidad nocturnas en las calles históricas de Toledo con la torre de la Catedral al fondo",
-    "imageCredit": "Wikimedia Commons (CC BY-SA 3.0) · Casco Histórico de Toledo",
-    "intro": "Bajo el lema ***«Sigue la estrella de Toledo»***, la Navidad de **2026** en Toledo se ha diseñado pensando de verdad en las familias y en el bolsillo: casi toda la agenda infantil municipal es **gratuita**. Desde el espectáculo diario de luz y sonido en la **Plaza de Zocodover** y el mercado ***El Corazón de la Navidad*** frente a la Catedral, hasta las jornadas de **Navidad en los Barrios** con hinchables y manualidades, la **Feria Infantil de Recaredo** (con días sin ruido) y el gran **Circo de la Navidad gratuito** en carpa climatizada, aquí tienes todos los detalles prácticos.",
-    "sections": [
-      {
-        "heading": "Espectáculo diario de luz y sonido en Zocodover y «El Corazón de la Navidad»",
-        "venue": "Plaza de Zocodover y Plaza del Ayuntamiento (Casco Histórico)",
-        "location": "Acceso en 3 min desde el parking gratuito de Safont por las escaleras mecánicas del Miradero",
-        "price": "Gratis (luz y sonido diario en Zocodover hasta 7 ene · belenes y mercado libre)",
-        "lat": 39.8595,
-        "lng": -4.0215,
-        "image": "images/venues/tol-navidad-ninos-alcazar.jpg",
-        "imageAlt": "Perfil nocturno iluminado del Alcázar y el Casco Histórico de Toledo en invierno",
-        "imageCredit": "Wikimedia Commons (CC BY-SA 3.0 es) · Toledo de noche",
-        "content": "El punto de encuentro obligatorio con niños nada más subir al Casco Histórico es la **Plaza de Zocodover**, donde la gran bola luminosa y el alumbrado del Arco de la Sangre cobran vida cada tarde hasta el **7 de enero** con un **espectáculo gratuito de luz y sonido** que entusiasma a los más pequeños. Justo al lado se levanta el belén municipal al aire libre y las casetas navideñas, formando una plaza cerrada sin tráfico donde los niños pueden ver las luces con seguridad.\n\nBaja después dando un paseo de cinco minutos por la calle del Comercio hasta la **Plaza del Ayuntamiento**, frente a la Catedral Primada: allí se ubica ***El Corazón de la Navidad***, con puestos artesanos, decoración de cuento, el tradicional tiovivo clásico (de pago) y el acceso gratuito al **Belén de las Casas Consistoriales**. Para merendar sin gastar de más, compra unas figuritas de mazapán recién horneado en un obrador histórico y acompáñalas de chocolate caliente antes de bajar de nuevo por las escaleras mecánicas."
-      },
-      {
-        "heading": "«Navidad en los Barrios» (talleres e hinchables gratis) y Feria Infantil en Recaredo",
-        "venue": "Diez barrios de Toledo y Paseo de Recaredo",
-        "location": "Santa Teresa, Buenavista, Santa Bárbara, Azucaica, Palomarejos y Paseo de Recaredo",
-        "price": "Gratis (talleres, manualidades, hinchables y circo en los barrios del 6 dic al 4 ene)",
-        "lat": 39.8612,
-        "lng": -4.0285,
-        "image": "images/venues/tol-navidad-ninos-casco.jpg",
-        "imageAlt": "Vista de los barrios y tejados históricos de Toledo donde se celebran actividades navideñas familiares",
-        "imageCredit": "Wikimedia Commons (CC BY-SA 3.0) · Barrios de Toledo",
-        "content": "Uno de los mayores aciertos del programa navideño toledano es sacar la fiesta más allá de Zocodover con **«Navidad en los Barrios»**, un ciclo itinerante gratuito que recorre **del 6 de diciembre al 4 de enero** diez zonas de la ciudad (entre ellas **Santa Teresa, Buenavista, Santa Bárbara, Azucaica, Palomarejos y el Casco Histórico**). Cada jornada transforma la plaza del barrio en una fiesta infantil sin coste con **talleres creativos de manualidades, castillos hinchables, animación musical y actuaciones de circo de calle**.\n\nMuy cerca de la Puerta de Bisagra, el **Paseo de Recaredo** acoge además la **Feria Infantil de Navidad**, un espacio cómodo y llano con atracciones para peques que incorpora una iniciativa muy aplaudida por las familias: jornadas de **«feria sin ruido»** (como los días **9 y 10 de diciembre**), pensadas para que los niños con sensibilidad acústica o trastorno del espectro autista puedan disfrutar de la feria en calma."
-      },
-      {
-        "heading": "Circo de la Navidad gratuito en carpa climatizada, Tren Turístico y Cabalgata",
-        "venue": "Recinto Ferial de Santa María de Benquerencia y Puerta de Bisagra",
-        "location": "Polígono (Santa María de Benquerencia) · Puerta de Bisagra (llegada Cabalgata)",
-        "price": "Gratis (Circo del 19 dic al 6 ene · Heraldo Real 2 ene · Cabalgata 5 ene)",
-        "lat": 39.8625,
-        "lng": -4.0252,
-        "image": "images/venues/tol-navidad-ninos-bisagra.jpg",
-        "imageAlt": "Puerta Nueva de Bisagra y murallas de Toledo, meta tradicional de la Cabalgata de Reyes",
-        "imageCredit": "Wikimedia Commons (CC BY-SA 3.0) · Puerta de Bisagra, Toledo",
-        "content": "Cuando arrancan las vacaciones escolares, Toledo guarda su gran as bajo la manga para los días fríos de invierno: del **19 de diciembre al 6 de enero**, el **Recinto Ferial de Santa María de Benquerencia (El Polígono)** instala una **carpa climatizada gigante** que acoge el **Circo de la Navidad con funciones gratuitas** para toda la familia. Es el plan perfecto para pasar una tarde calentita viendo acróbatas, malabaristas y payasos sin preocuparte por el viento o la lluvia (conviene llegar 30 minutos antes de cada pase para coger buen asiento).\n\nEl calendario gratuito para niños se completa con el paso del **Tren Turístico** por los barrios (22 y 23 de diciembre), el desfile del **Heraldo Real** por el Casco Histórico el **2 de enero** para recoger las últimas cartas y la gran **Cabalgata de Reyes Magos del 5 de enero**, que parte desde Buenavista y culmina en la monumental **Puerta de Bisagra**."
-      }
-    ],
-    "tips": [
-      "Aparca siempre gratis en el aparcamiento disuasorio de Safont (junto a la estación de autobuses) y sube al Casco con el carrito en 3 minutos por las escaleras mecánicas del Miradero.",
-      "Si vienes a la Feria Infantil del Paseo de Recaredo el miércoles 9 o jueves 10 de diciembre, recuerda que son jornadas de «feria sin ruido» pensadas para niños con sensibilidad acústica.",
-      "Para el Circo de la Navidad gratuito en la carpa climatizada de Santa María de Benquerencia (19 dic al 6 ene), llega al menos 30 minutos antes del inicio del pase.",
-      "El frío toledano al caer el sol (18:00 h) es seco e intenso: lleva gorro, guantes y calzado con buena suela para las calles empedradas del Casco.",
-      "Consulta la programación diaria de «Navidad en los Barrios» en toledo.es para ver en qué plaza toca cada tarde talleres, hinchables y circo gratis."
-    ],
-    "faq": [
-      {
-        "q": "¿Es gratis el Circo de la Navidad de Toledo 2026?",
-        "a": "Sí. Del 19 de diciembre al 6 de enero se celebran funciones gratuitas para familias dentro de una carpa climatizada en el Recinto Ferial de Santa María de Benquerencia."
-      },
-      {
-        "q": "¿Cuándo son los días de feria sin ruido en el Paseo de Recaredo?",
-        "a": "La Feria Infantil del Paseo de Recaredo celebra jornadas sin ruido los días 9 y 10 de diciembre para facilitar el disfrute de niños con sensibilidad acústica."
-      },
-      {
-        "q": "¿Qué incluye el programa gratuito «Navidad en los Barrios» en Toledo?",
-        "a": "Del 6 de diciembre al 4 de enero lleva talleres infantiles, manualidades, hinchables, música y espectáculos de circo gratuitos a diez barrios como Santa Teresa, Buenavista, Santa Bárbara, Azucaica o Palomarejos."
-      },
-      {
-        "q": "¿Dónde aparcar gratis en Toledo si voy con niños al Casco Histórico?",
-        "a": "En el aparcamiento gratuito de Safont (junto a las escaleras mecánicas del Miradero que suben directo a Zocodover) o en el parking de Santa Teresa junto al Paseo de Recaredo."
-      }
-    ]
-  },
-  {
-    "id": "mad-ruta-belenes-gratis-2026",
-    "city": "Madrid",
-    "category": "Gratis y Baratos",
-    "slug": "ruta-de-belenes-gratis-madrid-2026-cibeles-sol-horarios",
-    "title": "Ruta de belenes gratis en Madrid 2026",
-    "metaTitle": "Ruta de belenes gratis en Madrid 2026 (horarios)",
-    "metaDescription": "Ruta 2026 de belenes gratis en Madrid sin colas: horarios y pases del Belén de Cibeles, Puerta del Sol, Museo de Historia y San Isidro a pie.",
-    "keyword": "ruta de belenes gratis madrid 2026 cibeles sol horarios",
-    "publishedAt": "2026-12-08",
-    "readTime": "6 min de lectura",
-    "priceRange": "100 % gratis (tasa online 0,50 € en Cibeles si reservas web)",
-    "excerpt": "Recorre a pie los belenes gratuitos más espectaculares de Madrid en 2026: el montaje circular de José Luis Mayo en Cibeles, el clásico de la Puerta del Sol y las joyas históricas del Museo de Historia y San Isidro.",
-    "image": "images/venues/mad-belenes-hero.jpg",
-    "imageAlt": "Belén tradicional iluminado con cielo estrellado, portal y pastores para la ruta de belenes gratis de Madrid",
-    "imageCredit": "Wikimedia Commons (Dominio Público) · Belén tradicional navideño",
-    "intro": "Hacer la **ruta de belenes gratis en Madrid** es uno de los planes navideños más agradecidos —y más cálidos cuando aprieta el frío— para recorrer el centro a pie sin gastar un euro. Desde el montaje circular de autor del **Palacio de Cibeles** hasta el histórico belén de la **Puerta del Sol** y las piezas de museo del siglo XVIII, aquí tienes el itinerario completo con fechas, horarios y trucos para evitar colas.",
-    "sections": [
-      {
-        "heading": "El Belén del Ayuntamiento en Cibeles y el gran clásico de la Puerta del Sol",
-        "venue": "Palacio de Cibeles (espacio cultural CentroCentro) y Real Casa de Correos (Puerta del Sol)",
-        "location": "Plaza de Cibeles, 1 (Metro Banco de España) y Puerta del Sol, 7 (Metro Sol)",
-        "price": "Entrada gratuita (Cibeles requiere reserva en taquilla o web con 0,50 € de gestión)",
-        "lat": 40.4189,
-        "lng": -3.6921,
-        "image": "images/venues/mad-belenes-sol.jpg",
-        "imageAlt": "Escena detallada de figuras artesanales de estilo napolitano en un belén navideño histórico",
-        "imageCredit": "Wikimedia Commons (CC BY-SA 4.0) · Escena de belén napolitano",
-        "content": "La primera parada imprescindible está dentro del **Palacio de Cibeles**, concretamente en su espacio cultural municipal llamado **CentroCentro**: allí se expone el belén oficial del Ayuntamiento, una obra circular a dos alturas firmada por el maestro belenista **José Luis Mayo Lebrija**. Se puede visitar del **26 de noviembre de 2026 al 5 de enero de 2027**, de **10:30 a 19:00 h** (último pase; los días 24, 25 y 31 de diciembre y 5 de enero cierra a las 13:00 h, y permanece cerrado los lunes y el 1 de enero). La entrada es gratuita, aunque conviene reservar franja horaria en la web oficial de CentroCentro (0,50 € de gestión) o retirar invitación sin coste en la taquilla interior.\n\nAl salir, un paseo recto de doce minutos bajando por la calle de Alcalá te deja ante la **Real Casa de Correos (Puerta del Sol)**, donde la Asociación de Belenistas de Madrid monta su célebre nacimiento de gran formato con acceso libre por orden de llegada. El truco para evitar las peores colas es empezar en Cibeles a las **10:30 h** y llegar a Sol antes del mediodía —o bien aprovechar la franja de la comida, entre las **14:00 y las 15:45 h**, cuando la espera suele bajar de los quince minutos—. Si vas con niños, merece la pena fijarse en el contraste entre ambos: Cibeles sorprende por su recorrido en 360 grados y el detalle escultórico de las figuras, mientras que Sol destaca por sus grandes perspectivas paisajísticas, ríos con agua corriente y escenas costumbristas. Si quieres rematar el paseo por el centro, tienes toda la ruta en [mercadillos y luces de Navidad en Madrid 2026](/madrid/mercadillos-navidad-madrid-plaza-mayor-encendido-luces-ruta/)."
-      },
-      {
-        "heading": "Belenes de museo sin aglomeraciones: Historia de Madrid y San Isidro",
-        "venue": "Museo de Historia de Madrid (C/ Fuencarral, 78) y Museo de San Isidro (Pza. San Andrés, 2)",
-        "location": "Metro Tribunal (L1, L10) y Metro La Latina (L5)",
-        "price": "Acceso 100 % gratuito",
-        "lat": 40.4258,
-        "lng": -3.7008,
-        "image": "images/venues/mad-belenes-museo.jpg",
-        "imageAlt": "Vista panorámica del Belén Napolitano del siglo XVIII del Museo de Historia de Madrid con su portal barroco y figuras artesanales",
-        "imageCredit": "Telemadrid · Belén Napolitano del Museo de Historia de Madrid",
-        "content": "Quien busque joyas artísticas sin aglomeraciones tiene dos tesoros gratuitos a un corto paseo de Sol. El primero es el **Museo de Historia de Madrid** (calle Fuencarral, 78; Metro Tribunal), que custodia el **Belén Napolitano del siglo XVIII**: más de cincuenta figuras barrocas vestidas con sedas y bordados originales que se contemplan en silencio absoluto y sin colas (recuerda que el museo cierra los lunes). El segundo es el **Museo de San Isidro** (plaza de San Andrés, 2; Metro La Latina), donde cada Navidad se instala un cuidado nacimiento tradicional en su patio renacentista.\n\nEntre ambos museos puedes enriquecer la mañana asomándote a los belenes gratuitos de la **Basílica Pontificia de San Miguel** o de la **Iglesia de San Ginés**, y hacer una parada para entrar en calor con un chocolate caliente fuera del circuito saturado de Arenal —por ejemplo en **Chocolat** (Barrio de las Letras) o en las cafeterías tranquilas de la **Plaza de la Paja**—. Así te queda la tarde libre para patinar en alguna de las [pistas de hielo en Madrid](/madrid/pistas-hielo-navidad-madrid-patinar-horarios-precios/) o acercarte al caer la noche a [Naturaleza Encendida Madrid 2026](/madrid/naturaleza-encendida-madrid-alicia-entradas-horarios-como-llegar/)."
-      }
-    ],
-    "tips": [
-      "Reserva con antelación el pase gratuito del Belén del Palacio de Cibeles en la web de su espacio cultural (CentroCentro): las franjas de viernes tarde y sábado se agotan varios días antes.",
-      "Para el Belén de la Puerta del Sol (Real Casa de Correos), evita las tardes de 17:30 a 20:00 h; entra entre las 10:00 y las 11:30 h o durante la hora de comer (14:00–15:30 h).",
-      "El Museo de Historia de Madrid (Belén Napolitano del s. XVIII) cierra los lunes: organízalo para cualquier jornada de martes a domingo.",
-      "Toda la ruta Cibeles → Sol → Fuencarral → La Latina se puede hacer en un solo día si la divides en mañana y tarde, o en dos paseos cómodos de 90 minutos.",
-      "Si llevas carrito de bebé, tanto CentroCentro como la Real Casa de Correos y el Museo de Historia cuentan con accesos adaptados y ascensores."
-    ],
-    "faq": [
-      {
-        "q": "¿Todos los belenes de esta ruta por Madrid son gratis?",
-        "a": "Sí, tanto el Belén de Cibeles (con entrada gratuita reservada por franja), como la Real Casa de Correos en Sol, el Museo de Historia de Madrid y el Museo de San Isidro son de acceso libre y gratuito."
-      },
-      {
-        "q": "¿Cuál es el belén más bonito y menos masificado de Madrid?",
-        "a": "El Belén Napolitano del siglo XVIII del Museo de Historia de Madrid (calle Fuencarral, 78): tiene un valor artístico excepcional y apenas registra colas frente a Sol o Cibeles."
-      },
-      {
-        "q": "¿Hasta qué fecha permanecen abiertos los belenes de Navidad en Madrid?",
-        "a": "La mayoría abre desde finales de noviembre o principios de diciembre hasta el 5 o 6 de enero (y el Belén Napolitano del Museo de Historia suele prolongarse incluso hasta finales de enero)."
-      },
-      {
-        "q": "¿Cuál es la mejor parada de Metro para empezar la ruta de belenes?",
-        "a": "Banco de España (L2) para arrancar en el Palacio de Cibeles e ir bajando cómodamente hacia Sol y La Latina."
-      }
-    ],
-    "cta": {
-      "partner": "CentroCentro Madrid",
-      "badge": "Reserva oficial",
-      "title": "Consultar pases gratuitos del Belén del Palacio de Cibeles",
-      "description": "Revisa disponibilidad de franjas horarias para el Belén municipal y el resto de actividades navideñas de Madrid.",
-      "url": "https://www.navidadmadrid.com/"
-    },
-    "neighborhoods": [
-      "Ciudad Universitaria",
-      "Centro",
-      "Sol",
-      "Cibeles",
-      "Gran Vía"
-    ]
-  },
-  {
-    "id": "bcn-ruta-belenes-gratis-2026",
-    "city": "Barcelona",
-    "category": "Gratis y Baratos",
-    "slug": "ruta-de-pesebres-belenes-gratis-barcelona-2026-sant-jaume-catedral",
-    "title": "Ruta de belenes y pesebres gratis en Barcelona 2026",
-    "metaTitle": "Ruta de belenes y pesebres gratis en Barcelona 2026",
-    "metaDescription": "Dónde ver los mejores pesebres gratis en Barcelona en Navidad 2026: Ayuntamiento en Plaça Sant Jaume (del 13 dic al 5 ene), claustro de la Catedral y basílicas del Gòtic.",
-    "keyword": "ruta de pesebres belenes gratis barcelona 2026 horarios",
-    "publishedAt": "2026-12-08",
-    "readTime": "6 min de lectura",
-    "priceRange": "100 % gratis",
-    "excerpt": "Paseo a pie por los pesebres gratuitos más emblemáticos de Barcelona en 2026: el montaje del Ayuntamiento en Plaça Sant Jaume, el claustro de la Catedral y los nacimientos clásicos de Santa Maria del Mar y el Pi.",
-    "image": "images/venues/bcn-belenes-hero.jpg",
-    "imageAlt": "Portal del Nacimiento con pastores catalanes en el Pessebre del Ayuntamiento de Barcelona",
-    "imageCredit": "Wikimedia Commons (CC BY 4.0) · Pessebre de l'Ajuntament de Barcelona",
-    "intro": "En Barcelona la tradición del *pessebre* se vive caminando por las callejuelas medievales del **Barri Gòtic** y el **Born**, donde en apenas veinte minutos a pie puedes enlazar propuestas contemporáneas, claustros centenarios con ocas y basílicas góticas. Todos los montajes de esta ruta son **gratuitos** y se combinan a la perfección con la Fira de Santa Llúcia.",
-    "sections": [
-      {
-        "heading": "El pesebre del Ayuntamiento en Sant Jaume y el claustro de la Catedral",
-        "venue": "Ayuntamiento de Barcelona (Plaça Sant Jaume) y Claustro de la Catedral",
-        "location": "Barri Gòtic · Metro Jaume I (L4) y Liceu (L3)",
-        "price": "Entrada libre y gratuita",
-        "lat": 41.3827,
-        "lng": 2.1771,
-        "image": "images/venues/bcn-belenes-catedral.jpg",
-        "imageAlt": "Escenografía artesanal de casas y plazas del Pessebre del Ayuntamiento de Barcelona",
-        "imageCredit": "Wikimedia Commons (CC BY 4.0) · Pessebre de l'Ajuntament de Barcelona",
-        "content": "La tradición pesebrista catalana se disfruta mejor en un paseo tranquilo por el corazón del **Barri Gòtic** a primera hora de la mañana (a partir de las **10:00 h**). Empieza en el **Claustro de la Catedral de Barcelona**, donde el pesebre tradicional convive con el jardín de magnolios, la fuente central y las célebres trece ocas blancas en un ambiente sereno y gratuito.\n\nA apenas tres minutos andando por la calle del Bisbe llegarás a la **Plaça de Sant Jaume**, donde el **Ayuntamiento de Barcelona** instala cada año su gran pesebre municipal —habitualmente en el patio interior con entrada libre—, un montaje artesanal firmado por la Associació de Pessebristes de Barcelona que combina paisajes tradicionales catalanes con pequeños guiños locales y el infaltable *caganer* escondido para que los niños jueguen a encontrarlo. Justo a dos pasos, el patio del **Museu Frederic Marès** (detrás de la Catedral) suele sumar otro pesebre clásico muy cuidado y mucho menos concurrido, ideal para enlazar con la [Fira de Santa Llúcia y los mercadillos de Navidad en Barcelona](/barcelona/mercadillos-navidad-barcelona-fira-santa-llucia-sant-pau-luces/)."
-      },
-      {
-        "heading": "Belenes clásicos en Santa Maria del Mar, Santa Maria del Pi y la Mercè",
-        "venue": "Basílica de Santa Maria del Mar, Santa Maria del Pi y Basílica de la Mercè",
-        "location": "Born y Barri Gòtic · Todo el recorrido se hace a pie en 15 minutos",
-        "price": "Acceso gratuito en horario de apertura y culto",
-        "lat": 41.3839,
-        "lng": 2.182,
-        "image": "images/venues/bcn-belenes-mar.jpg",
-        "imageAlt": "Detalle de figuras costumbristas y lavadero en el pesebre tradicional de Barcelona",
-        "imageCredit": "Wikimedia Commons (CC BY 4.0) · Pessebre de l'Ajuntament de Barcelona",
-        "content": "Para quienes prefieren contemplar belenes clásicos bajo bóvedas góticas en silencio, el recorrido continúa a pie en quince minutos por tres templos imprescindibles de Ciutat Vella. Desde Sant Jaume, baja cinco minutos hasta la encantadora **Plaça del Pi** para entrar en la basílica de **Santa Maria del Pi**; cruza después por la calle Argenteria hacia el corazón del Born hasta la imponente **Santa Maria del Mar**, donde el nacimiento luce entre sus columnas octogonales; y cierra el circuito en la **Basílica de la Mercè**, a un paso del Port Vell.\n\nEntre iglesia e iglesia, merece mucho la pena hacer una pausa dulce en la histórica calle **Petritxol** —la calle del chocolate de Barcelona— para pedir un suizo con nata y melindros antes de las cinco de la tarde. Si te quedan ganas de alargar el día cuando caiga el sol, puedes tomar la línea L5 de Metro hacia el norte para visitar [Els Llums de Sant Pau 2026 (El Principito)](/barcelona/els-llums-de-sant-pau-barcelona-2026-entradas-horarios-como-llegar/)."
-      }
-    ],
-    "tips": [
-      "Evita el sábado de 17:00 a 20:00 h en el eje Catedral–Sant Jaume porque coincide con el pico de la Fira de Santa Llúcia; haz la ruta entre las 10:30 y las 13:30 h.",
-      "En las basílicas (Catedral, Santa Maria del Mar, El Pi y La Mercè) comprueba el horario de misas antes de entrar: durante los oficios no se permite pasear por las naves.",
-      "Combina la mañana de pesebres con una parada en el patio del Museu Frederic Marès, a dos pasos de la Catedral y mucho más tranquilo.",
-      "Para llegar sin complicaciones, usa Metro Jaume I (L4) o Liceu (L3): todas las paradas de la ruta quedan a menos de 10 minutos a pie entre sí.",
-      "Si vas con niños, proponles el juego de encontrar el caganer en cada pesebre tradicional y remata el paseo frente al Tió gigante de la Avenida de la Catedral."
-    ],
-    "faq": [
-      {
-        "q": "¿Es gratis entrar al claustro de la Catedral y a los pesebres del Ayuntamiento?",
-        "a": "Sí. El acceso al pesebre del Ayuntamiento en Plaça Sant Jaume y al claustro de la Catedral en su franja gratuita de mañana y tarde es libre, igual que los belenes de las parroquias históricas del Gòtic y el Born."
-      },
-      {
-        "q": "¿Cuánto tiempo se tarda en hacer la ruta completa de pesebres por Ciutat Vella?",
-        "a": "El recorrido completo a pie entre la Catedral, Sant Jaume, Santa Maria del Pi, Santa Maria del Mar y La Mercè lleva unas 2 horas a ritmo tranquilo, incluyendo paradas para fotos."
-      },
-      {
-        "q": "¿Qué hace diferentes a los pesebres catalanes?",
-        "a": "Además de la tradición centenaria de la Associació de Pessebristes de Barcelona con dioramas en perspectiva y paisajes de montaña, destacan figuras propias como el caganer y el vínculo con la Fira de Santa Llúcia."
-      },
-      {
-        "q": "¿Dónde merendar chocolate caliente durante la ruta?",
-        "a": "En la cercana calle Petritxol (a 4 minutos de la Catedral y de Santa Maria del Pi), famosa por sus granjas históricas de chocolate a la taza con melindros y churros."
-      }
-    ],
-    "cta": {
-      "partner": "Nadal Barcelona",
-      "badge": "Información oficial",
-      "title": "Consultar horarios de los pesebres municipales de Barcelona",
-      "description": "Revisa fechas, ubicaciones exactas y actividades navideñas gratuitas en Plaça Sant Jaume y el Barri Gòtic.",
-      "url": "https://www.barcelona.cat/nadal/es"
-    },
-    "neighborhoods": [
-      "Guinardó",
-      "Eixample",
-      "Barri Gòtic",
-      "Born",
-      "Sagrada Família"
-    ]
   },
   {
     "id": "vlc-ruta-belenes-gratis-2026",

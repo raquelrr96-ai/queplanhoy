@@ -1345,6 +1345,7 @@ def run_wednesday_christmas_originals() -> list:
       "scheduled_wednesday_christmas_kids_articles.json",
       "scheduled_wednesday_turrones_articles.json",
       "scheduled_wednesday_churrerias_articles.json",
+      "scheduled_wednesday_cabalgatas_2027_articles.json",
   ]
   existing_articles = load_json(ARTICLES_FILE)
   existing_slugs = {a.get("slug") for a in existing_articles}
