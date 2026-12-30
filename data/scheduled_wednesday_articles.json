@@ -5,78 +5,79 @@
     "category": "Este Fin de Semana",
     "weekendDates": "1 al 3 de enero",
     "slug": "planes-este-fin-de-semana-madrid-que-hacer-hoy",
-    "title": "Planes en Madrid este fin de semana (1 al 3 de enero): qué abre en Año Nuevo y últimos días de Navidad",
-    "metaTitle": "Qué hacer en Madrid del 1 al 3 de enero 2027: planes de Año Nuevo | QuePlanHoy",
-    "metaDescription": "Planes en Madrid del 1 al 3 de enero de 2027: qué está abierto el 1 de enero (pistas de hielo, Circo Price, luces) y las mejores propuestas para el primer finde del año.",
+    "title": "Planes en Madrid este fin de semana (1 al 3 de enero): cabalgatas de barrio gratis, museos y Año Nuevo",
+    "metaTitle": "Qué hacer en Madrid del 1 al 3 de enero 2027: planes gratis y Año Nuevo | QuePlanHoy",
+    "metaDescription": "Planes en Madrid del 1 al 3 de enero de 2027 (muchos 100% gratis y sin entradas): cabalgatas de distrito el sábado 2 y domingo 3, museos gratis primer domingo de mes y qué abre en Año Nuevo.",
     "keyword": "planes madrid fin de semana 1 al 3 de enero 2027",
-    "publishedAt": "2026-12-29",
-    "readTime": "6 min",
-    "priceRange": "Gratis – 22 €",
+    "publishedAt": "2026-12-30",
+    "readTime": "7 min",
+    "priceRange": "Gratis (y opciones con entrada)",
     "neighborhoods": [
-      "Centro",
+      "Chamartín",
+      "Hortaleza",
       "Arganzuela",
-      "Retiro",
-      "Salamanca"
+      "Centro",
+      "Retiro"
     ],
-    "excerpt": "Guía práctica para el fin de semana del 1 al 3 de enero en Madrid: qué abre el festivo de Año Nuevo, últimas funciones del Circo Price y pistas de hielo antes de Reyes.",
+    "excerpt": "Guía real para el fin de semana del 1 al 3 de enero en Madrid: cabalgatas gratuitas de distrito (Valdebebas, Chamartín, Sanchinarro), museos gratis el domingo 3 y planes sin entradas.",
     "image": "images/venues/mad-finde01-hero.jpg",
     "imageAlt": "Iluminación navideña nocturna de la Gran Vía de Madrid en el fin de semana de Año Nuevo",
     "imageCredit": "Ayuntamiento de Madrid",
-    "intro": "El primer fin de semana de 2027 llega con puente de facto para muchos madrileños: el viernes 1 de enero es festivo nacional (con museos estatales y pequeño comercio cerrados, pero pistas de hielo, alumbrado y ocio familiar funcionando en horario especial) y el sábado 2 y domingo 3 son la última gran oportunidad antes de Reyes para exprimir la Navidad madrileña.",
+    "intro": "El primer fin de semana de 2027 en Madrid (del **1 al 3 de enero**) no va solo de sacar entradas con semanas de antelación: trae **planes 100 % gratuitos y sin reserva que solo ocurren estos tres días exactos**. Entre las primeras **cabalgatas de Reyes de los distritos** (sábado 2 y domingo 3), la jornada de **museos gratis del primer domingo de mes** y el ambiente relajado del 1 de enero por la mañana, tienes agenda de sobra sin gastar un euro —además de alguna opción a cubierto si te apetece espectáculo.",
     "sections": [
       {
-        "heading": "1. Circo Price en Navidad: últimas funciones del gran clásico familiar",
-        "venue": "Teatro Circo Price",
-        "location": "Ronda de Atocha, 35 (Metro: Embajadores / Antón Martín)",
-        "price": "Entradas desde ~16 € – 22 € según zona",
+        "heading": "1. Cabalgatas de Reyes de distrito: solo sábado 2 y domingo 3 de enero (100 % gratis)",
+        "venue": "Valdebebas (sáb 2), Chamartín, Montecarmelo y Sanchinarro (dom 3)",
+        "location": "Hortaleza, Chamartín y Fuencarral-El Pardo (acceso libre en calle)",
+        "price": "100% Gratis · Sin entradas ni reserva",
+        "lat": 40.453,
+        "lng": -3.6768,
+        "image": "images/venues/mad-finde01-sec3.jpg",
+        "imageAlt": "Luces y ambiente festivo navideño en las calles de Madrid para las cabalgatas de barrio",
+        "imageCredit": "Navidad Madrid (Ayuntamiento de Madrid)",
+        "content": "Antes de la gran cabalgata de Castellana del día 5, **este fin de semana arrancan las cabalgatas de los distritos**, mucho más cercanas, manejables con niños pequeños y sin las aglomeraciones del centro. El **sábado 2 de enero a las 18:00 h** sale la de **Valdebebas** (desde C/ Julio Cano Lasso) con recepción de Sus Majestades y reparto gratuito de roscón al finalizar.\n\nEl **domingo 3 de enero** llegan tres citas clave: **Chamartín a las 17:00 h** (desde Av. de Pío XII pasando por Príncipe de Vergara hasta el Parque de Berlín, con la temática *«Los juguetes de la Navidad»*), **Montecarmelo / Barrio del Pilar a las 17:30 h** y **Sanchinarro a las 18:00 h** (salida y llegada en el Centro Cultural Sanchinarro con recepción real). Todas son completamente gratuitas y sin entrada."
+      },
+      {
+        "heading": "2. Domingo 3 de enero: museos gratis (primer domingo de mes) y Matadero al aire libre",
+        "venue": "Museo Cerralbo, MAN, El Prado, Reina Sofía y Matadero Madrid",
+        "location": "Centro / Retiro / Plaza de Legazpi, 8 (Metro: Legazpi)",
+        "price": "Acceso 100% gratuito en franjas de domingo · Pista de hielo aparte",
+        "lat": 40.3917,
+        "lng": -3.6976,
+        "image": "images/venues/mad-finde01-sec2.jpg",
+        "imageAlt": "Ambiente invernal y pista de hielo navideña en la plaza de Matadero Madrid",
+        "imageCredit": "Ayuntamiento de Madrid",
+        "content": "El **domingo 3 de enero** coincide con el primer domingo de mes, así que puedes entrar gratis sin gastar nada en joyas como el **Museo Cerralbo** (toda la mañana), el **Museo Arqueológico Nacional** (sábado tarde y domingo mañana), el **Museo Sorolla / Romanticismo**, el **Museo Reina Sofía** (12:30–14:30 h) y el **Museo del Prado** (17:00–19:00 h).\n\nPara completar la tarde sin entradas, acércate a **Matadero Madrid (Navidad de Encuentro)**: el acceso a la plaza es libre y gratuito, con programación familiar al aire libre, zona gastronómica y paseo junto a Madrid Río. Si te apetece patinar, su pista de hielo también abre viernes 1 por la tarde, sábado 2 y domingo 3."
+      },
+      {
+        "heading": "3. Mañana de Año Nuevo el viernes 1 sin prisas (y plan cubierto opcional en Circo Price)",
+        "venue": "El Retiro, eje Sol–Gran Vía y Teatro Circo Price",
+        "location": "Centro y Ronda de Atocha, 35 (Metro: Retiro / Sol / Embajadores)",
+        "price": "Paseo y luces gratis · Circo Price opcional desde ~16–22 €",
         "lat": 40.4061,
         "lng": -3.6986,
         "image": "images/venues/mad-finde01-sec1.jpg",
         "imageAlt": "Espectáculo navideño en la pista circular del Teatro Circo Price de Madrid",
         "imageCredit": "Ayuntamiento de Madrid",
-        "content": "El espectáculo navideño del Teatro Circo Price encara su recta final este fin de semana del 1 al 3 de enero. Acrobacias, música en directo y una puesta en escena diseñada para todas las edades hacen que sea uno de los planes cubiertos más redondos si hace frío. El sábado 2 y el domingo 3 suelen ofrecer doble o triple pase (mañana y tarde), aunque conviene sacar entrada online cuanto antes."
-      },
-      {
-        "heading": "2. Pistas de hielo y Madrid Navidad de Encuentro en Matadero",
-        "venue": "Matadero Madrid y Galería de Cristal de Cibeles",
-        "location": "Plaza de Legazpi, 8 (Metro: Legazpi) / Plaza de Cibeles, 1",
-        "price": "Patinaje desde 6,50 € – 7,50 € · Acceso a Plaza Matadero gratis",
-        "lat": 40.3917,
-        "lng": -3.6976,
-        "image": "images/venues/mad-finde01-sec2.jpg",
-        "imageAlt": "Pista de hielo navideña de Matadero Madrid llena de patinadores",
-        "imageCredit": "Ayuntamiento de Madrid",
-        "content": "El 1 de enero por la tarde (desde las 16:00–17:00 h) y durante todo el sábado 2 y domingo 3, las pistas de hielo de Matadero Madrid y Cibeles están abiertas a pleno rendimiento. En Matadero además puedes enlazar el patinaje con food trucks, espectáculos gratuitos al aire libre y un paseo al atardecer por Madrid Río sin aglomeraciones del centro."
-      },
-      {
-        "heading": "3. Último paseo de luces, mercadillos y desayuno de churros el día 1",
-        "venue": "Eje Plaza Mayor – Gran Vía – Alcalá – Plaza de España",
-        "location": "Centro de Madrid (Metro: Sol / Plaza de España)",
-        "price": "Paseo 100% gratuito · Chocolate con churros ~5,50 €",
-        "lat": 40.4155,
-        "lng": -3.7074,
-        "image": "images/venues/mad-finde01-sec3.jpg",
-        "imageAlt": "Luces y ambiente navideño en las calles del centro de Madrid",
-        "imageCredit": "Navidad Madrid (Ayuntamiento de Madrid)",
-        "content": "El viernes 1 de enero por la mañana Madrid ofrece una de sus estampas más tranquilas del año: ideal para desayunar churros en San Ginés o Chocolat Madrid y caminar por El Retiro o el Parque del Oeste. Al caer la tarde (18:00 h), las luces navideñas vuelven a encenderse por penúltima vez antes del día 6, y el sábado 2 y domingo 3 reabren todos los museos (Prado, Reina Sofía, Thyssen) con acceso gratuito en sus franjas habituales."
+        "content": "El **viernes 1 de enero** los museos estatales y el comercio tradicional cierran, pero Madrid regala su mañana más tranquila del año: perfecta para desayunar chocolate con churros, caminar sin agobios por **El Retiro** o el **Parque del Oeste** y disfrutar del **último fin de semana completo del alumbrado navideño** desde las 18:00 h (junto a los últimos pases gratuitos de Cortylandia y los belenes municipales el sábado 2 y domingo 3).\n\nSi además te apetece un plan cubierto con entrada para el sábado o domingo, el **Teatro Circo Price** encara sus últimas funciones navideñas con doble y triple pase diario."
       }
     ],
     "tips": [
-      "Viernes 1 de enero: Museo del Prado, Reina Sofía, Thyssen y Palacio Real permanecen cerrados; resérvalos para el sábado 2 o domingo 3.",
-      "Sábado 2 y domingo 3 son días pico de compras de Reyes en Sol y Gran Vía: muévete en Metro y evita entrar en coche al distrito Centro.",
-      "Si todavía no has encargado tu roscón de Reyes, aprovecha el sábado 2 por la mañana: muchos obradores cierran reservas ese día."
+      "Viernes 1 de enero: Museo del Prado, Reina Sofía, Thyssen y Palacio Real permanecen cerrados; déjalos para el sábado 2 o aprovecha las franjas gratis del domingo 3.",
+      "Para las cabalgatas de distrito (Valdebebas sábado 2; Chamartín y Sanchinarro domingo 3), llega 30–40 minutos antes para coger primera fila sin agobios.",
+      "Recuerda que el alumbrado navideño y los belenes municipales encaran su última semana: el 6 de enero se despiden hasta el próximo invierno."
     ],
     "faq": [
       {
-        "q": "¿Qué está abierto el 1 de enero en Madrid?",
-        "a": "Abren los parques históricos, las churrerías emblemáticas, muchos cines y teatros por la tarde, las pistas de hielo (en horario de tarde) y el alumbrado navideño desde las 18:00 h."
+        "q": "¿Qué planes gratis sin entradas hay en Madrid el 1, 2 y 3 de enero de 2027?",
+        "a": "Las cabalgatas de Reyes de distrito (Valdebebas el sábado 2; Chamartín, Montecarmelo y Sanchinarro el domingo 3), los museos gratis del domingo 3, el acceso libre a Matadero Madrid, Cortylandia y el paseo de luces."
       },
       {
-        "q": "¿Hasta qué día están puestas las luces de Navidad en Madrid?",
-        "a": "El alumbrado navideño permanece encendido todas las tardes hasta el 6 de enero incluido."
+        "q": "¿Qué está abierto el 1 de enero en Madrid?",
+        "a": "Parques históricos, churrerías emblemáticas, muchos cines y restaurantes, pistas de hielo (en horario de tarde) y el alumbrado navideño a partir de las 18:00 h."
       }
     ],
-    "cta": "No te pierdas nuestras dos guías clave de esta semana: los mejores roscones de Reyes en Madrid 2027 y el recorrido de la Cabalgata."
+    "cta": "No te pierdas nuestras dos guías clave de Reyes: los mejores roscones de Madrid 2027 (con los ganadores oficiales) y el recorrido de la Cabalgata."
   },
   {
     "id": "bcn-finde-01-03-enero-2027",
@@ -84,75 +85,76 @@
     "category": "Este Fin de Semana",
     "weekendDates": "1 al 3 de enero",
     "slug": "planes-este-fin-de-semana-barcelona-que-hacer-hoy",
-    "title": "Planes en Barcelona este fin de semana (1 al 3 de enero): Nadal al Port, Sant Pau y Año Nuevo",
-    "metaTitle": "Qué hacer en Barcelona del 1 al 3 de enero 2027: planes Año Nuevo | QuePlanHoy",
-    "metaDescription": "Planes en Barcelona del 1 al 3 de enero de 2027: primer baño del año en la Barceloneta, Nadal al Port, Els Llums de Sant Pau y museos gratis el primer domingo de mes.",
+    "title": "Planes en Barcelona este fin de semana (1 al 3 de enero): Primer Bany, Fira de Reis y museos gratis",
+    "metaTitle": "Qué hacer en Barcelona del 1 al 3 de enero 2027: planes gratis Año Nuevo | QuePlanHoy",
+    "metaDescription": "Planes en Barcelona del 1 al 3 de enero de 2027 sin necesidad de entradas: Primer Bany de l'Any el 1 ene, Fira de Reis de Gran Via, Nadal al Port y museos gratis el domingo 3.",
     "keyword": "planes barcelona fin de semana 1 al 3 de enero 2027",
-    "publishedAt": "2026-12-29",
-    "readTime": "6 min",
-    "priceRange": "Gratis – 16 €",
+    "publishedAt": "2026-12-30",
+    "readTime": "7 min",
+    "priceRange": "Gratis (y opciones con entrada)",
     "neighborhoods": [
-      "Port Vell",
       "Barceloneta",
-      "Guinardó",
-      "El Born"
+      "Port Vell",
+      "Gran Via",
+      "El Born",
+      "Montjuïc"
     ],
-    "excerpt": "Qué hacer en Barcelona del 1 al 3 de enero: Nadal al Port abierto en Año Nuevo, Els Llums de Sant Pau y domingo 3 con museos gratis por ser primer domingo de mes.",
+    "excerpt": "Qué hacer en Barcelona del 1 al 3 de enero sin depender de entradas: el Primer Bany de l'Any el viernes 1, la Fira de Reis de la Gran Via y museos 100 % gratis el domingo 3.",
     "image": "images/venues/bcn-finde01-hero.jpg",
     "imageAlt": "Paseo marítimo y cielo despejado de invierno en Barcelona para empezar el año",
     "imageCredit": "Unsplash",
-    "intro": "El fin de semana del 1 al 3 de enero en Barcelona combina lo mejor del ambiente marítimo con el último gran tramo de Navidad antes de Reyes —y trae un bonus enorme: el domingo 3 de enero es primer domingo de mes, así que decenas de museos municipales y estatales abren totalmente gratis.",
+    "intro": "El fin de semana del **1 al 3 de enero de 2027** en Barcelona es un regalo para quienes buscan planes de calle con sabor local y **sin necesidad de comprar entradas**: arranca el viernes 1 al mediodía con el célebre **Primer Bany de l'Any** en la Barceloneta, sigue con los últimos días de la **Fira de Reis de la Gran Via** y remata el **domingo 3** con decenas de museos gratis por ser primer domingo de mes.",
     "sections": [
       {
-        "heading": "1. Nadal al Port y paseo de Año Nuevo frente al mar",
-        "venue": "Moll de la Fusta (Port Vell)",
-        "location": "Moll de la Fusta (Metro: Drassanes L3 / Barceloneta L4)",
-        "price": "Acceso al recinto 100% gratuito · Noria y pista de hielo aparte",
+        "heading": "1. El «Primer Bany de l'Any» (solo viernes 1 ene a las 12:00 h) y Nadal al Port",
+        "venue": "Platja de Sant Sebastià (CNAB) y Moll de la Fusta",
+        "location": "Playa de Sant Sebastià / Port Vell (Metro: Barceloneta L4 / Drassanes L3)",
+        "price": "100% Gratis como espectador (baño solidario ~4 € con caldo caliente)",
         "lat": 41.3779,
         "lng": 2.1815,
         "image": "images/venues/bcn-finde01-sec1.jpg",
         "imageAlt": "Luces y feria navideña de Nadal al Port en el Moll de la Fusta de Barcelona",
         "imageCredit": "Port de Barcelona",
-        "content": "El viernes 1 de enero al mediodía la Barceloneta acoge el tradicional Primer Baño del Año (para valientes o curiosos) y justo al lado, en el Moll de la Fusta, Nadal al Port sigue abierto todo el fin de semana con su gran noria panorámica, puestos gastronómicos, espectáculos de luz y pista de hielo sintético mirando al puerto."
+        "content": "Pocas tradiciones son tan barcelonesas como acercarse el **viernes 1 de enero a las 12:00 h** a la **Platja de Sant Sebastià** (junto al Club Natació Atlètic-Barceloneta) para vivir el **Primer Bany de l'Any**: cientos de valientes estrenan 2027 lanzándose al Mediterráneo en una cita festiva y solidaria (verlo es 100 % gratis; si te animas a mojarte, la inscripción solidaria ronda los 4 € con vestuario y caldo caliente al salir).\n\nJusto a diez minutos caminando por el paseo marítimo, **Nadal al Port** en el Moll de la Fusta mantiene acceso libre y gratuito todo el fin de semana con escenario, luces frente al agua, puestos gastronómicos y la gran noria."
       },
       {
-        "heading": "2. Els Llums de Sant Pau: últimos días de magia modernista",
-        "venue": "Recinto Modernista de Sant Pau",
-        "location": "Carrer de Sant Antoni Maria Claret, 167 (Metro: Sant Pau | Dos de Maig L5)",
-        "price": "Entradas desde ~12 € – 16 € (reserva online recomendada)",
+        "heading": "2. Últimos días de la Fira de Reis de la Gran Via (100 % gratis, sin entradas)",
+        "venue": "Fira de Reis de la Gran Via",
+        "location": "Gran Via de les Corts Catalanes, entre C/ Muntaner y C/ Rocafort (Metro: Urgell / Rocafort)",
+        "price": "Acceso 100% gratuito · Abierta de 10:00 a 21:00 h",
+        "lat": 41.3832,
+        "lng": 2.1566,
+        "image": "images/venues/bcn-finde01-sec3.jpg",
+        "imageAlt": "Ambiente urbano y calles iluminadas de invierno en el centro de Barcelona",
+        "imageCredit": "Unsplash",
+        "content": "Este fin de semana del 1 al 3 de enero es el gran pico de ambiente de la histórica **Fira de Reis de la Gran Via**, con más de **170 casetas** dedicadas a juguetes tradicionales, artesanía, regalos de Reyes y puestos de churros recién hechos. Pasear por sus dos laterales es totalmente gratuito y durante estos días suelen instalarse buzones y pajes reales para recoger las cartas de los niños.\n\nAl caer la tarde, enlaza la feria con el paseo de luces navideñas por Passeig de Gràcia y Plaça Catalunya: son las últimas noches antes del apagado tras Reyes."
+      },
+      {
+        "heading": "3. Domingo 3 de enero: museos 100 % gratis todo el día (y opcional Els Llums de Sant Pau)",
+        "venue": "MNAC, Museo Picasso, Castell de Montjuïc, MUHBA y Recinto de Sant Pau",
+        "location": "Montjuïc, El Born, Ciutat Vella y Guinardó",
+        "price": "Museos gratis el domingo 3 (reserva previa en Picasso) · Sant Pau nocturno opcional desde ~12 €",
         "lat": 41.4119,
         "lng": 2.1744,
         "image": "images/venues/bcn-finde01-sec2.jpg",
         "imageAlt": "Instalaciones luminosas navideñas en los pabellones de Els Llums de Sant Pau en Barcelona",
         "imageCredit": "Els Llums de Sant Pau",
-        "content": "Si aún no has paseado por los jardines y pabellones modernistas iluminados de Sant Pau, este fin de semana del 1 al 3 de enero es tu última gran ventana antes del cierre tras Reyes. El recorrido al aire libre dura unos 60–75 minutos y funciona especialmente bien en los pases de las 18:30 o 19:30 h."
-      },
-      {
-        "heading": "3. Domingo 3 de enero: museos gratis por ser primer domingo de mes",
-        "venue": "Museo Picasso, MNAC, MUHBA, CCCB y Recinto de Sant Pau (diurno)",
-        "location": "El Born, Montjuïc y Raval",
-        "price": "Entrada 100% gratuita (requiere reserva previa en Picasso y MNAC)",
-        "lat": 41.3852,
-        "lng": 2.1809,
-        "image": "images/venues/bcn-finde01-sec3.jpg",
-        "imageAlt": "Arquitectura y ambiente invernal en el centro de Barcelona",
-        "imageCredit": "Unsplash",
-        "content": "El domingo 3 de enero coincide con el primer domingo de mes, lo que abre gratis las puertas del MNAC, el Museo Picasso (reservando online unos días antes), el Museu d'Història de Barcelona (MUHBA), el Museu del Disseny y el Jardí Botànic. Es el plan cultural perfecto para la mañana del domingo antes de encargar el tortell de Reis."
+        "content": "El **domingo 3 de enero** es **primer domingo de mes**, lo que convierte la jornada en la mejor ocasión cultural gratuita del invierno en Barcelona: abren sin coste el **MNAC** (10:00–15:00 h), el **Museo Picasso** (reservando pase gratuito online), el **Castell de Montjuïc**, el **MUHBA** (Plaça del Rei), el **Museu del Disseny**, el **Museu de la Música**, el **Frederic Marès** y el **Museu Blau**.\n\nY si además te apetece un plan nocturno con entrada antes de que acaben las fiestas, **Els Llums de Sant Pau** encara sus últimos días iluminando los pabellones modernistas."
       }
     ],
     "tips": [
-      "Reserva el jueves o viernes las entradas gratuitas del domingo 3 de enero para el Museo Picasso porque se agotan en horas.",
-      "El viernes 1 de enero el comercio general está cerrado, pero Port Vell, cines y la mayoría de restaurantes de Barceloneta y El Born operan con normalidad.",
-      "El sábado 2 y domingo 3 la Fàbrica dels Reis Mags en Fabra i Coats entra en sus últimos días: revisa si quedan pases gratuitos."
+      "Reserva cuanto antes las entradas gratuitas del domingo 3 de enero para el Museo Picasso porque el cupo de primer domingo vuela.",
+      "El viernes 1 de enero el comercio tradicional está cerrado, pero Port Vell, la Barceloneta, los cines y la Fira de Reis (en horario festivo) mantienen la ciudad muy viva.",
+      "Si vas con niños pequeños, revisa si quedan pases gratuitos para la Fàbrica dels Reis Mags en Fabra i Coats (sábado 2 y domingo 3)."
     ],
     "faq": [
       {
-        "q": "¿Qué museos son gratis el domingo 3 de enero en Barcelona?",
-        "a": "Al ser primer domingo de mes, abren gratis el MNAC, el Museo Picasso (con reserva previa), el MUHBA, el Museu Marítim, el Jardí Botànic y el Castillo de Montjuïc, entre otros."
+        "q": "¿A qué hora es el Primer Bany de l'Any en Barcelona el 1 de enero de 2027?",
+        "a": "El baño tradicional es el viernes 1 de enero a las 12:00 h en la Playa de Sant Sebastià (Barceloneta, frente al CNAB)."
       },
       {
-        "q": "¿Abre Nadal al Port el 1 de enero?",
-        "a": "Sí, el recinto del Moll de la Fusta abre durante todo el fin de semana del 1 al 3 de enero con horario festivo el día de Año Nuevo."
+        "q": "¿Qué museos son gratis el domingo 3 de enero en Barcelona?",
+        "a": "Al ser primer domingo de mes, abren gratis el MNAC, el Museo Picasso (con reserva previa), el Castell de Montjuïc, el MUHBA, el Museu del Disseny, el Museu de la Música y el Museu Blau."
       }
     ],
     "cta": "Sigue preparando Reyes con nuestra guía de los mejores tortells de Reis en Barcelona 2027 y los horarios de la Cavalcada."
@@ -163,75 +165,75 @@
     "category": "Este Fin de Semana",
     "weekendDates": "1 al 3 de enero",
     "slug": "planes-este-fin-de-semana-valencia-que-hacer-hoy",
-    "title": "Planes en Valencia este fin de semana (1 al 3 de enero): Año Nuevo, Feria de Navidad y Reyes",
-    "metaTitle": "Qué hacer en Valencia del 1 al 3 de enero 2027: planes Año Nuevo | QuePlanHoy",
-    "metaDescription": "Planes en Valencia del 1 al 3 de enero de 2027: Expojove, pista de hielo en la Plaza del Ayuntamiento, Ciudad de las Artes y mercados de Reyes antes del día 6.",
+    "title": "Planes en Valencia este fin de semana (1 al 3 de enero): Mercat de Reis del Cabanyal y planes gratis",
+    "metaTitle": "Qué hacer en Valencia del 1 al 3 de enero 2027: planes gratis y Año Nuevo | QuePlanHoy",
+    "metaDescription": "Planes en Valencia del 1 al 3 de enero de 2027 (sin necesidad de entradas): apertura del Mercat de Reis del Cabanyal el domingo 3, museos gratis primer domingo, Feria de Artesanía y Turia.",
     "keyword": "planes valencia fin de semana 1 al 3 de enero 2027",
-    "publishedAt": "2026-12-29",
-    "readTime": "6 min",
-    "priceRange": "Gratis – 12 €",
+    "publishedAt": "2026-12-30",
+    "readTime": "7 min",
+    "priceRange": "Gratis (y opciones económicas)",
     "neighborhoods": [
-      "Ciutat Vella",
-      "Ciudad de las Artes",
       "El Cabanyal",
-      "Feria Valencia"
+      "Ciutat Vella",
+      "Plaza de la Reina",
+      "Jardín del Turia"
     ],
-    "excerpt": "Propuestas verificadas para el fin de semana del 1 al 3 de enero en Valencia: últimos días de Expojove, patinaje en el Ayuntamiento y paseo soleado frente al mar.",
+    "excerpt": "Qué hacer en Valencia del 1 al 3 de enero sin depender de entradas: estreno del Mercat de Reis del Cabanyal el domingo 3, museos gratis y último finde de mercados y belenes.",
     "image": "images/venues/vlc-finde01-hero.jpg",
     "imageAlt": "Arquitectura luminosa de la Ciudad de las Artes y las Ciencias de Valencia en enero",
     "imageCredit": "Unsplash",
-    "intro": "Empezar el año en Valencia tiene una ventaja imbatible: sol suave al mediodía para comer frente al mar o pasear por el Turia y una agenda navideña que todavía funciona a pleno gas del 1 al 3 de enero antes de la llegada de los Reyes Magos.",
+    "intro": "El primer fin de semana de 2027 en Valencia (**1 al 3 de enero**) se disfruta sobre todo en la calle, aprovechando el sol de mediodía y **planes gratuitos que pasan justo estos días**: desde la **inauguración del Mercat de Reis del Cabanyal el domingo 3** hasta los museos gratis de primer domingo de mes y el último empujón de los mercados y belenes del centro.",
     "sections": [
       {
-        "heading": "1. Plaza del Ayuntamiento: pista de hielo, carrusel y ambiente de Año Nuevo",
-        "venue": "Plaza del Ayuntamiento de Valencia",
-        "location": "Plaza del Ayuntamiento (Metro: Xàtiva / Colón)",
-        "price": "Paseo gratis · Pista de hielo desde ~6–9 €",
+        "heading": "1. Estreno del Mercat de Reis del Cabanyal (arranca el domingo 3 ene, 100 % gratis)",
+        "venue": "Entorno del Mercado del Cabanyal, Malvarrosa y Museu de la Mar",
+        "location": "Barrio de El Cabanyal (Tranvía L4 y L6 · Bus EMT)",
+        "price": "100% Gratis · Sin entradas",
+        "lat": 39.4712,
+        "lng": -0.3248,
+        "image": "images/venues/vlc-finde01-sec3.jpg",
+        "imageAlt": "Paseo luminoso junto al mar Mediterráneo en el barrio marinero de Valencia",
+        "imageCredit": "Unsplash",
+        "content": "El gran acontecimiento propio de este fin de semana llega el **domingo 3 de enero**, cuando abre sus puertas el tradicional **Mercat de Reis del Cabanyal** (activo del 3 al 6 de enero) rodeando el histórico mercado municipal con puestos de juguetes, regalos, ropa y dulces de Reyes.\n\nEs la excusa perfecta para pasar el día en el barrio marinero: pasea entre sus fachadas modernistas de azulejos, acércate a conocer el **Museu de la Mar** en la histórica Casa dels Bous y remata con una caminata soleada por la arena de **La Malvarrosa** o un arroz frente al mar."
+      },
+      {
+        "heading": "2. Domingo 3 de enero: museos gratis + último finde de Feria de Artesanía y Belenes",
+        "venue": "Plaza de la Reina, Plaza del Ayuntamiento, IVAM y Museo de Bellas Artes",
+        "location": "Ciutat Vella y entorno Jardín del Turia (Metro: Xàtiva / Colón)",
+        "price": "Acceso 100% gratuito · Pista de hielo opcional desde ~6–9 €",
         "lat": 39.4698,
         "lng": -0.3764,
         "image": "images/venues/vlc-finde01-sec1.jpg",
         "imageAlt": "Ambiente festivo y luces en el centro de Valencia durante las fiestas de invierno",
         "imageCredit": "Wikimedia Commons (CC BY-SA)",
-        "content": "Tras la fiesta de las campanadas, la Plaza del Ayuntamiento mantiene abierta todo el fin de semana del 1 al 3 de enero su pista de patinaje sobre hielo, el carrusel histórico y el gran árbol iluminado. Es el corazón de las tardes valencianas y queda a cinco minutos a pie del Mercado de Artesanía de la Plaza de la Reina."
+        "content": "El **domingo 3 de enero** (primer domingo de mes) puedes entrar gratis al **IVAM**, a los museos municipales y al **Museo de Bellas Artes** (gratuito todo el año). Enlaza la mañana cultural con el **último fin de semana completo de la Feria de Artesanía de la Plaza de la Reina** y la ruta de belenes gratuitos del centro (Salón de Cristal del Ayuntamiento, Plaza de la Reina y Mercado de Colón).\n\nAl caer la tarde, el gran árbol iluminado y el carrusel de la Plaza del Ayuntamiento concentran todo el ambiente navideño sin necesidad de gastar nada."
       },
       {
-        "heading": "2. Últimos días de Expojove y Ciudad de las Artes en familia",
-        "venue": "Feria Valencia (Expojove) y Paseo de la Ciudad de las Artes",
-        "location": "Feria Valencia (Metro L2: Carolines-Fira) / Av. del Professor López Piñero",
-        "price": "Expojove ~5 € · Mercadillo Ciudad de las Artes acceso gratis",
+        "heading": "3. Jardín del Turia, mercadillo de la Ciudad de las Artes y últimos días de Expojove",
+        "venue": "Jardín del Turia, Ciudad de las Artes y Feria Valencia (Expojove)",
+        "location": "Cauce del Turia / Av. Professor López Piñero / Feria Valencia",
+        "price": "Turia y mercadillo Ciudad de las Artes gratis · Expojove opcional ~5 € (sáb 2 y dom 3)",
         "lat": 39.4549,
         "lng": -0.3504,
         "image": "images/venues/vlc-finde01-sec2.jpg",
         "imageAlt": "Entorno familiar y paseo al aire libre de invierno en Valencia",
         "imageCredit": "Unsplash",
-        "content": "El sábado 2 y el domingo 3 son el penúltimo empujón de Expojove en Feria Valencia (cerrado el 1 de enero, abierto el 2, 3 y 4 con talleres, teatro y atracciones infantiles). Si prefieres aire libre sin colas, el mercadillo navideño y food trucks de la Ciudad de las Artes y las Ciencias siguen abiertos todo el puente junto a los estanques."
-      },
-      {
-        "heading": "3. Primer paseo del año por El Cabanyal, La Malvarrosa y el Mercado de Reyes",
-        "venue": "Playa de la Malvarrosa y entorno del Mercado del Cabanyal",
-        "location": "Barrio de El Cabanyal (Tranvía L4 y L6)",
-        "price": "Paseo gratis · Arroz al mediodía ~18–25 €",
-        "lat": 39.4712,
-        "lng": -0.3248,
-        "image": "images/venues/vlc-finde01-sec3.jpg",
-        "imageAlt": "Paseo luminoso junto al mar Mediterráneo en Valencia",
-        "imageCredit": "Unsplash",
-        "content": "El 1 de enero al mediodía pocas cosas sientan mejor que caminar por la arena de la Malvarrosa o La Patacona y sentarse a comer una paella o un arroz del senyoret frente al mar. Y ya el domingo 3 por la tarde arranca la cuenta atrás del tradicional Mercado de Reyes en el entorno del Cabanyal."
+        "content": "El **viernes 1 de enero** —cuando museos y Expojove cierran por festivo— el mejor plan gratuito es estrenar el año caminando o en bici por el **Jardín del Turia** hasta el paseo exterior de la **Ciudad de las Artes y las Ciencias**, donde siguen abiertos los puestos navideños y food trucks junto a los estanques.\n\nYa el **sábado 2 y domingo 3**, si vas con niños pequeños y te apetece un plan cubierto económico, **Expojove** (Feria Valencia) encara sus últimas jornadas con teatro, talleres y atracciones infantiles."
       }
     ],
     "tips": [
-      "El viernes 1 de enero Expojove y los museos municipales cierran, pero el paseo marítimo, los Jardines del Turia y la pista de hielo (tarde) están abiertos.",
-      "El domingo 3 de enero es primer domingo de mes: aprovecha la entrada gratuita en el IVAM y los museos municipales.",
-      "Reserva mesa con antelación si quieres comer arroz el 1 o el 3 de enero en La Malvarrosa o El Cabanyal."
+      "El viernes 1 de enero Expojove y los museos municipales cierran, pero el Jardín del Turia, el paseo marítimo y el alumbrado de la Plaza del Ayuntamiento están a pleno rendimiento.",
+      "Si te acercas al Mercat de Reis del Cabanyal el domingo 3, ve en tranvía (L4/L6) o EMT porque aparcar en el barrio es muy complicado.",
+      "Reserva mesa con antelación si quieres comer paella o arroz el día 1 o el domingo 3 frente a la Malvarrosa."
     ],
     "faq": [
       {
-        "q": "¿Abre Expojove el fin de semana del 1 al 3 de enero?",
-        "a": "El 1 de enero suele permanecer cerrado por festivo, y abre con normalidad el sábado 2 y el domingo 3 de enero de 11:00 a 20:00 h."
+        "q": "¿Cuándo abre el Mercat de Reis del Cabanyal en 2027?",
+        "a": "Abre justo el domingo 3 de enero de 2027 y permanece abierto hasta el 6 de enero en los alrededores del Mercado del Cabanyal."
       },
       {
-        "q": "¿Qué plan gratis hacer en Valencia el domingo 3 de enero?",
-        "a": "Recorrer el mercadillo de la Ciudad de las Artes, visitar gratis el IVAM o el Museo de Bellas Artes y ver el atardecer en L'Albufera."
+        "q": "¿Qué planes gratis hay en Valencia el 1, 2 y 3 de enero?",
+        "a": "El Mercat de Reis del Cabanyal (desde el domingo 3), museos gratis el primer domingo de mes, la Feria de Artesanía de Plaza de la Reina, belenes monumentales, Jardín del Turia y el paseo navideño de la Ciudad de las Artes."
       }
     ],
     "cta": "Prepara los últimos días de Navidad con nuestras guías de los mejores roscones de Reyes en Valencia 2027 y la Cabalgata del día 5."
@@ -242,78 +244,78 @@
     "category": "Este Fin de Semana",
     "weekendDates": "1 al 3 de enero",
     "slug": "planes-este-fin-de-semana-sevilla-que-hacer-hoy",
-    "title": "Planes en Sevilla este fin de semana (1 al 3 de enero): luces, Setas, Triana y víspera de Reyes",
-    "metaTitle": "Qué hacer en Sevilla del 1 al 3 de enero 2027: planes Año Nuevo | QuePlanHoy",
-    "metaDescription": "Planes en Sevilla del 1 al 3 de enero de 2027: espectáculo de luces en Plaza de San Francisco, Setas de Sevilla, Feria del Belén y ambiente previo al Heraldo Real.",
+    "title": "Planes en Sevilla este fin de semana (1 al 3 de enero): Carteros Reales gratis, luces y museos",
+    "metaTitle": "Qué hacer en Sevilla del 1 al 3 de enero 2027: planes gratis y Año Nuevo | QuePlanHoy",
+    "metaDescription": "Planes en Sevilla del 1 al 3 de enero de 2027 sin entradas: Carteros Reales en barrios el 2 y 3 ene, luces en Plaza de San Francisco, Parque de María Luisa y museos gratis el domingo 3.",
     "keyword": "planes sevilla fin de semana 1 al 3 de enero 2027",
-    "publishedAt": "2026-12-29",
-    "readTime": "6 min",
-    "priceRange": "Gratis – 15 €",
+    "publishedAt": "2026-12-30",
+    "readTime": "7 min",
+    "priceRange": "Gratis (y opciones culturales)",
     "neighborhoods": [
       "Centro",
       "Plaza de San Francisco",
       "Triana",
       "Parque de María Luisa"
     ],
-    "excerpt": "Qué hacer en Sevilla del 1 al 3 de enero: paseos soleados por María Luisa en Año Nuevo, luces en Plaza de San Francisco y últimos días de mercados antes del Heraldo Real.",
+    "excerpt": "Qué hacer en Sevilla del 1 al 3 de enero sin depender de entradas: Carteros Reales en los barrios el 2 y 3 ene, espectáculo gratuito de luces, María Luisa al sol y museos gratis el domingo 3.",
     "image": "images/venues/sev-finde01-hero.jpg",
     "imageAlt": "Espectáculo luminoso navideño en la Plaza de San Francisco de Sevilla",
     "imageCredit": "Ayuntamiento de Sevilla",
-    "intro": "Sevilla vive el fin de semana del 1 al 3 de enero con temperaturas suaves al sol y el centro ya palpitando por la llegada del Heraldo Real (día 4) y la Cabalgata del Ateneo (día 5). Entre el viernes festivo y el domingo tienes margen para disfrutar de los últimos pases de luces navideñas, mercados y parques sin prisas.",
+    "intro": "Sevilla estrena 2027 en modo callejero total: del **1 al 3 de enero** la ciudad vibra con la antesala del Heraldo Real (lunes 4) y la Cabalgata del Ateneo (martes 5), y casi todos los mejores planes de este fin de semana son **100 % gratuitos y sin necesidad de comprar entrada**. Desde los **Carteros Reales por los barrios** hasta el espectáculo de luces de San Francisco y el primer domingo de museos gratis.",
     "sections": [
       {
-        "heading": "1. Espectáculo de luz y música en la Plaza de San Francisco y Avenida",
-        "venue": "Plaza de San Francisco y Avenida de la Constitución",
-        "location": "Plaza de San Francisco (Metrocentro: Plaza Nueva / Archivo de Indias)",
-        "price": "Acceso 100% gratuito",
+        "heading": "1. Carteros Reales por barrios y hermandades (sábado 2 y domingo 3, 100 % gratis)",
+        "venue": "Centro, Triana, Nervión y centros cívicos de Sevilla",
+        "location": "Calles y plazas de los barrios de Sevilla (acceso libre)",
+        "price": "100% Gratis · Sin entradas",
         "lat": 37.3886,
         "lng": -5.9949,
         "image": "images/venues/sev-finde01-sec1.jpg",
         "imageAlt": "Ambiente iluminado de invierno en las plazas monumentales de Sevilla",
         "imageCredit": "Unsplash",
-        "content": "El montaje luminoso de la Plaza de San Francisco ofrece pases musicales cada media hora a partir de las 19:00 h durante todo el fin de semana del 1 al 3 de enero. Puedes enlazarlo con el ambiente de la Avenida de la Constitución y los últimos días del Mercado Navideño de Artesanía en Plaza Nueva."
+        "content": "El **sábado 2 y el domingo 3 de enero** Sevilla se llena de una tradición propia que solo ocurre justo estos días: los **Carteros Reales y comitivas de pajes** organizados por hermandades, ateneos y asociaciones vecinales recorren barrios como Triana, el Centro, Macarena o Nervión con música de agrupaciones y lluvia de caramelos para recoger las cartas de los niños antes del Heraldo Real del lunes 4.\n\nAprovecha el mismo paseo por el centro para visitar los últimos días del **Belén de la Fundación Cajasol** y el **Mercado Navideño de Artesanía en Plaza Nueva**, ambos totalmente gratuitos."
       },
       {
-        "heading": "2. Mañana de Año Nuevo en el Parque de María Luisa y Plaza de España",
-        "venue": "Parque de María Luisa y Plaza de España",
-        "location": "Avenida de Isabel la Católica (Metro: Prado de San Sebastián)",
-        "price": "Acceso 100% gratuito · Barcas desde ~6 €",
+        "heading": "2. Espectáculo gratuito de luz en Plaza de San Francisco y Año Nuevo en María Luisa",
+        "venue": "Plaza de San Francisco, Plaza de España y Parque de María Luisa",
+        "location": "Centro Histórico y Av. de Isabel la Católica (Metro: Prado / Puerta Jerez)",
+        "price": "Acceso 100% gratuito",
         "lat": 37.3772,
         "lng": -5.9869,
         "image": "images/venues/sev-finde01-sec2.jpg",
         "imageAlt": "Plaza de España y paseos soleados del Parque de María Luisa en Sevilla",
         "imageCredit": "Unsplash",
-        "content": "El viernes 1 de enero, mientras monumentos como el Real Alcázar o la Catedral permanecen cerrados, el Parque de María Luisa y la Plaza de España son el mejor refugio luminoso para estrenar el año caminando, alquilar una bici familiar o cruzar después hacia los jardines de las Delicias."
+        "content": "El **viernes 1 de enero** —cuando el Real Alcázar y la Catedral permanecen cerrados— Sevilla regala una mañana luminosa perfecta para pasear sin prisas por la **Plaza de España**, el **Parque de María Luisa** y el **Barrio de Santa Cruz**.\n\nAl caer la noche (a partir de las 19:00 h, con pases cada media hora durante los tres días), la **Plaza de San Francisco** ofrece su espectáculo gratuito de luz y música, enlazado con la Avenida de la Constitución iluminada en su último fin de semana navideño."
       },
       {
-        "heading": "3. Setas de Sevilla y tarde de chocolate con churros en Triana",
-        "venue": "Setas de Sevilla (Plaza de la Encarnación) y Calle Betis",
-        "location": "Plaza de la Encarnación y Barrio de Triana",
-        "price": "Mirador Setas ~15 € (gratis nacidos/residentes en Sevilla) · Churros ~4,50 €",
+        "heading": "3. Domingo 3 de enero: museos gratis y atardecer sin entradas por Triana",
+        "venue": "Museo de Bellas Artes, CAAC y Calle Betis (Triana)",
+        "location": "Plaza del Museo, 9 / Isla de la Cartuja / Ribera de Triana",
+        "price": "Museos gratis para ciudadanos UE · Paseo por Triana 100% gratis",
         "lat": 37.3933,
         "lng": -5.9917,
         "image": "images/venues/sev-finde01-sec3.jpg",
         "imageAlt": "Atardecer despejado sobre la ribera y calles históricas de Sevilla",
         "imageCredit": "Unsplash",
-        "content": "El sábado 2 y el domingo 3 son ideales para subir a las pasarelas de las Setas al atardecer con su espectáculo de luces nocturno y bajar después hacia el puente de Triana para merendar chocolate con calentitos o encargar tu roscón en la calle Pureza."
+        "content": "El **domingo 3 de enero** es ideal para combinar cultura sin gastar un euro —el **Museo de Bellas Artes** (segunda pinacoteca de España) y el **Centro Andaluz de Arte Contemporáneo (CAAC)** en la Cartuja ofrecen acceso gratuito para residentes UE— con un cruce a pie por el **Puente de Isabel II** hacia Triana.\n\nCaminar por la ribera del Guadalquivir y merendar chocolate con calentitos en la calle Betis o encargar el roscón en la calle Pureza redondea el primer fin de semana del año sin necesidad de reservar nada."
       }
     ],
     "tips": [
-      "Viernes 1 de enero: el Real Alcázar y la Catedral de Sevilla cierran; reserva tu visita para el sábado 2 o el domingo 3.",
-      "El domingo 3 es la víspera del Heraldo Real (lunes 4): aprovecha para rematar compras de Reyes en Nervión o el centro antes de los cortes de tráfico.",
-      "Si subes a las Setas de Sevilla al anochecer del sábado 2, compra la entrada online para evitar colas en taquilla."
+      "Viernes 1 de enero: el Real Alcázar y la Catedral cierran por festivo; si quieres visitarlos, deja la visita para el sábado 2 o el domingo 3.",
+      "El domingo 3 es la víspera del Heraldo Real (lunes 4 por la tarde): aprovecha para disfrutar el centro antes de los grandes cortes de tráfico de Reyes.",
+      "Llega 10 minutos antes de cada pase en punto o y media a la Plaza de San Francisco para ver el espectáculo de luces desde el centro de la plaza."
     ],
     "faq": [
       {
-        "q": "¿Qué se puede hacer gratis en Sevilla el 1 de enero?",
-        "a": "Pasear por la Plaza de España y el Parque de María Luisa por la mañana, cruzar a Triana al mediodía y ver el espectáculo gratuito de luces de la Plaza de San Francisco a partir de las 19:00 h."
+        "q": "¿Qué planes gratis sin entradas hay en Sevilla el 1, 2 y 3 de enero de 2027?",
+        "a": "Los Carteros Reales en barrios y hermandades (sábado 2 y domingo 3), el espectáculo de luces de Plaza de San Francisco, el Mercado de Plaza Nueva, Parque de María Luisa, Triana y el Museo de Bellas Artes gratis."
       },
       {
-        "q": "¿Cuándo es el Heraldo Real en Sevilla?",
+        "q": "¿Cuándo sale el Heraldo Real en Sevilla?",
         "a": "El Heraldo Real recorre el centro de Sevilla el lunes 4 de enero por la tarde, justo el día después de este fin de semana."
       }
     ],
-    "cta": "No te pierdas nuestras dos guías de Reyes en Sevilla: los mejores roscones 2027 y el recorrido completo de la Cabalgata del Ateneo."
+    "cta": "No te pierdas nuestras dos guías de Reyes en Sevilla: los mejores roscones 2027 (con los ganadores oficiales) y el recorrido de la Cabalgata del Ateneo."
   },
   {
     "id": "tol-finde-01-03-enero-2027",
@@ -321,75 +323,75 @@
     "category": "Este Fin de Semana",
     "weekendDates": "1 al 3 de enero",
     "slug": "planes-este-fin-de-semana-toledo-que-hacer-hoy",
-    "title": "Planes en Toledo este fin de semana (1 al 3 de enero): Casco iluminado, Puy du Fou y Reyes",
-    "metaTitle": "Qué hacer en Toledo del 1 al 3 de enero 2027: planes Año Nuevo | QuePlanHoy",
-    "metaDescription": "Planes en Toledo del 1 al 3 de enero de 2027: últimos días de Navidad en Puy du Fou España, miradores del Valle en Año Nuevo, luces en Zocodover y pista de hielo.",
+    "title": "Planes en Toledo este fin de semana (1 al 3 de enero): luces, belenes gratis, miradores y Reyes",
+    "metaTitle": "Qué hacer en Toledo del 1 al 3 de enero 2027: planes gratis y Año Nuevo | QuePlanHoy",
+    "metaDescription": "Planes en Toledo del 1 al 3 de enero de 2027 (mayoría 100% gratis y sin entradas): último finde de belenes monumentales, Carteros Reales en Zocodover, Senda del Tajo y miradores.",
     "keyword": "planes toledo fin de semana 1 al 3 de enero 2027",
-    "publishedAt": "2026-12-29",
-    "readTime": "6 min",
-    "priceRange": "Gratis – 38 €",
+    "publishedAt": "2026-12-30",
+    "readTime": "7 min",
+    "priceRange": "Gratis (y opciones con entrada)",
     "neighborhoods": [
       "Casco Histórico",
       "Plaza de Zocodover",
-      "Mirador del Valle",
-      "Puy du Fou"
+      "Judería",
+      "Mirador del Valle"
     ],
-    "excerpt": "Guía del 1 al 3 de enero en Toledo: qué hacer el día de Año Nuevo en el Casco Histórico, últimos pases navideños en Puy du Fou España y ruta de belenes antes de Reyes.",
+    "excerpt": "Qué hacer en Toledo del 1 al 3 de enero sin depender de entradas: último finde de la ruta de belenes gratuitos, ambiente navideño en Zocodover, Senda del Tajo y miradores del Valle.",
     "image": "images/venues/tol-finde01-hero.jpg",
     "imageAlt": "Panorámica monumental del Casco Histórico de Toledo en invierno",
     "imageCredit": "Wikimedia Commons (CC BY-SA)",
-    "intro": "Toledo estrena 2027 con uno de los fines de semana más bonitos del invierno: el viernes 1 de enero las callejuelas empedradas amanecen en calma absoluta para pasear sin prisas, y el sábado 2 y domingo 3 concentran los últimos días de la programación navideña de Puy du Fou España, el alumbrado de Zocodover y las visitas monumentales antes de Reyes.",
+    "intro": "Toledo arranca 2027 con uno de los fines de semana más apetecibles del invierno y sin necesidad de comprar entradas caras: el **viernes 1 de enero** regala el Casco Histórico más tranquilo del año para caminar por la Judería y el Tajo, mientras que el **sábado 2 y el domingo 3** concentran el **último fin de semana de la ruta de belenes gratuitos**, los buzones reales y el alumbrado de Zocodover antes de Reyes.",
     "sections": [
       {
-        "heading": "1. Paseo de Año Nuevo por la Judería, San Juan de los Reyes y el Valle",
-        "venue": "Barrio de la Judería y Mirador del Valle",
-        "location": "Judería / Carretera de Circunvalación (Mirador del Valle)",
-        "price": "Paseo 100% gratuito",
+        "heading": "1. Mañana de Año Nuevo gratis: Judería, Senda Ecológica del Tajo y Mirador del Valle",
+        "venue": "Barrio de la Judería, Puente de San Martín y Mirador del Valle",
+        "location": "Casco Histórico y Carretera de Circunvalación (acceso libre)",
+        "price": "100% Gratis · Sin entradas ni horarios",
         "lat": 39.8558,
         "lng": -4.0298,
         "image": "images/venues/tol-finde01-sec1.jpg",
         "imageAlt": "Callejuelas históricas y arquitectura de la Judería de Toledo",
         "imageCredit": "Wikimedia Commons (CC BY-SA)",
-        "content": "El 1 de enero los grandes monumentos cierran sus puertas, pero el Casco Histórico al aire libre está en su mejor momento: sin grupos organizados ni prisas. Baja desde Santo Tomé hasta el Puente de San Martín, cruza la senda ecológica junto al Tajo y sube al Mirador del Valle al atardecer para ver encenderse toda la ciudad."
+        "content": "El **viernes 1 de enero** la Catedral, el Museo del Greco y las sinagogas cierran por festivo, lo que convierte la mañana en la mejor ventana del año para disfrutar Toledo al aire libre sin grupos organizados. Recorre sin mapa los callejones de la **Judería** desde Santo Tomé hasta el **Puente de San Martín**, baja hacia la **Senda Ecológica del Tajo** para caminar junto al río y sube al atardecer al **Mirador del Valle** para ver encenderse toda la ciudad amurallada."
       },
       {
-        "heading": "2. Último fin de semana de Navidad en Puy du Fou España",
-        "venue": "Puy du Fou España",
-        "location": "CM-40, salida 13 (a 10 min en coche del centro de Toledo)",
-        "price": "Entradas desde ~32–38 € (reserva online imprescindible)",
+        "heading": "2. Último finde de la Ruta de Belenes gratuitos y ambiente navideño en Zocodover y La Vega",
+        "venue": "Ayuntamiento, Centro Cultural San Marcos, Zocodover y Paseo de Merchán",
+        "location": "Plaza del Ayuntamiento / Plaza de Zocodover / Parque de La Vega",
+        "price": "Belenes, paseo y alumbrado 100% gratuitos",
+        "lat": 39.8595,
+        "lng": -4.0214,
+        "image": "images/venues/tol-finde01-sec3.jpg",
+        "imageAlt": "Roscón de Reyes artesanal recién horneado para encargar en los obradores de Toledo",
+        "imageCredit": "Obrador artesanal",
+        "content": "El **sábado 2 y el domingo 3 de enero** reabren los belenes monumentales gratuitos del **Ayuntamiento**, el **Centro Cultural San Marcos** y las iglesias y conventos del Casco, en su último fin de semana antes de Reyes. En la **Plaza de Zocodover** y el **Paseo de Merchán (La Vega)** siguen abiertos los puestos navideños, las actividades familiares de calle y los buzones para las cartas a los Reyes Magos.\n\nAprovecha el sábado por la mañana para entrar en los obradores históricos de Zocodover (Santo Tomé o San Telesforo) a probar mazapán recién horneado y dejar resuelto el roscón del día 6."
+      },
+      {
+        "heading": "3. Museos gratis el domingo 3 (y plan opcional de tarde en Puy du Fou España)",
+        "venue": "Museo del Ejército / Museo de Santa Cruz y Puy du Fou España",
+        "location": "Casco Histórico / CM-40 salida 13 (a 10 min en coche)",
+        "price": "Museo de Santa Cruz y domingos Museo del Ejército gratis · Puy du Fou opcional desde ~32 €",
         "lat": 39.8409,
         "lng": -4.0938,
         "image": "images/venues/tol-finde01-sec2.jpg",
         "imageAlt": "Espectáculo nocturno de luces y ambiente festivo para el puente de Año Nuevo",
         "imageCredit": "Wikimedia Commons (CC BY-SA)",
-        "content": "La temporada especial de Navidad de Puy du Fou España cierra sus puertas justo después de Reyes, por lo que el sábado 2 y el domingo 3 son el último gran fin de semana para ver el mercadillo artesanal histórico, la comitiva de los Reyes Magos y los espectáculos de invierno. Conviene ir abrigado y llegar a primera hora para encajar todos los pases."
-      },
-      {
-        "heading": "3. Zocodover iluminado, belenes y encargo de roscón artesano",
-        "venue": "Plaza de Zocodover, Ayuntamiento y obradores históricos",
-        "location": "Plaza de Zocodover y Plaza del Ayuntamiento",
-        "price": "Paseo y belenes gratis · Roscón desde 18 €",
-        "lat": 39.8595,
-        "lng": -4.0214,
-        "image": "images/venues/tol-finde01-sec3.jpg",
-        "imageAlt": "Roscón de Reyes artesanal recién horneado listo para encargar en el puente de Año Nuevo",
-        "imageCredit": "Obrador artesanal",
-        "content": "El sábado 2 y domingo 3 reabren la Catedral, el Alcázar y los belenes monumentales del Ayuntamiento y el Centro Cultural San Marcos. Al caer la tarde (18:30 h), acércate a Zocodover y la calle Comercio para ver el alumbrado navideño y dejar encargado tu roscón en Santo Tomé o San Telesforo antes de que cierren cupos."
+        "content": "El **domingo 3 de enero** puedes completar el fin de semana gratis entrando sin coste en el **Museo de Santa Cruz** (a dos pasos de Zocodover) y en el **Museo del Ejército** en el Alcázar (entrada gratuita los domingos).\n\nY si además te apetece un plan temático con entrada para despedir las fiestas en familia, el sábado 2 y el domingo 3 son el **último gran fin de semana de la temporada de Navidad de Puy du Fou España**, con su mercadillo histórico, comitiva real y espectáculos de invierno."
       }
     ],
     "tips": [
-      "El 1 de enero cierran la Catedral, el Museo del Greco y la Sinagoga del Tránsito; planifica esas visitas para el sábado 2 o el domingo 3.",
-      "Para subir al Casco sin dar vueltas buscando aparcamiento, deja el coche en el aparcamiento gratuito de Safont y usa las escaleras mecánicas.",
-      "Si vas a Puy du Fou el sábado 2 o domingo 3, compra la entrada con antelación: suelen colgar el cartel de completo el primer finde del año."
+      "El viernes 1 de enero cierran la Catedral, el Museo del Greco y la Sinagoga del Tránsito; organiza esas visitas para el sábado 2 o el domingo 3.",
+      "Para subir al Casco sin estrés ni parquímetros, deja el coche en el aparcamiento gratuito de Safont y usa las escaleras mecánicas del Miradero.",
+      "Lleva abrigo de verdad al atardecer: junto al Tajo y en el Mirador del Valle las temperaturas caen rápido en cuanto se va el sol."
     ],
     "faq": [
       {
-        "q": "¿Qué está abierto en Toledo el 1 de enero?",
-        "a": "Las calles del Casco Histórico, miradores, senda ecológica del Tajo, bares y restaurantes de Zocodover y el alumbrado navideño desde las 18:30 h."
+        "q": "¿Qué planes gratis hay en Toledo el 1, 2 y 3 de enero de 2027?",
+        "a": "La Senda Ecológica del Tajo, el Mirador del Valle, la ruta gratuita de belenes (sábado 2 y domingo 3), el alumbrado de Zocodover y La Vega, el Museo de Santa Cruz y el Museo del Ejército gratis el domingo."
       },
       {
-        "q": "¿Abre Puy du Fou España el fin de semana del 1 al 3 de enero?",
-        "a": "Sí, abre en sus últimas fechas de temporada navideña (consulta calendario exacto para el día 1; el sábado 2 y domingo 3 son días fuertes de apertura)."
+        "q": "¿Qué está abierto en Toledo el 1 de enero?",
+        "a": "Todas las calles y miradores del Casco Histórico, la senda del Tajo, cafeterías y restaurantes de Zocodover y el alumbrado navideño desde las 18:30 h."
       }
     ],
     "cta": "Completa tu semana de Reyes con nuestra guía de los mejores roscones de Toledo 2027 y los horarios de la Cabalgata del 5 de enero."
