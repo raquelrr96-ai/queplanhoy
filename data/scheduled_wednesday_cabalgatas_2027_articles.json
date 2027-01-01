@@ -3,13 +3,15 @@
     "id": "mad-cabalgata-reyes-2027",
     "city": "Madrid",
     "category": "Planes con Niños",
+    "layout": "full_guide",
+    "whenLabel": "Martes 5 de enero de 2027 · 18:00 a 21:00 h",
     "slug": "cabalgata-de-reyes-madrid-2027-horarios-recorrido-mejores-sitios",
-    "title": "Cabalgata de Reyes Madrid 2027: horarios, recorrido y los mejores sitios para verla con niños",
-    "metaTitle": "Cabalgata de Reyes Madrid 2027: horario, recorrido y consejos | QuePlanHoy",
-    "metaDescription": "Guía práctica de la Cabalgata de Reyes 2027 en Madrid (martes 5 de enero): salida a las 18:00 h en San Juan de la Cruz, recorrido por Castellana y Cibeles, Metro y mejores tramos.",
-    "keyword": "cabalgata de reyes madrid 2027 horario recorrido",
-    "publishedAt": "2026-12-30",
-    "readTime": "6 min",
+    "title": "Cabalgata de Reyes Madrid 2027: mapa del recorrido completo, horarios y mejores sitios para verla",
+    "metaTitle": "Cabalgata de Reyes Madrid 2027: mapa del recorrido, horario y consejos | QuePlanHoy",
+    "metaDescription": "Guía completa con mapa interactivo de la Cabalgata de Reyes 2027 en Madrid (martes 5 de enero): horario de 18:00 a 21:00 h, recorrido paso a paso de San Juan de la Cruz a Cibeles, mejores tramos y Metro.",
+    "keyword": "cabalgata de reyes madrid 2027 mapa recorrido horario",
+    "publishedAt": "2027-01-01",
+    "readTime": "7 min",
     "priceRange": "100% Gratis",
     "neighborhoods": [
       "Nuevos Ministerios",
@@ -17,155 +19,238 @@
       "Recoletos",
       "Cibeles"
     ],
-    "excerpt": "Todo lo que necesitas para la Cabalgata de Reyes en Madrid el martes 5 de enero de 2027: horario de 18:00 a 21:00 h, tramos menos saturados y cómo moverte en Metro.",
+    "excerpt": "Mapa interactivo con todos los puntos de paso de la Cabalgata de Reyes en Madrid el martes 5 de enero de 2027, horas aproximadas en cada plaza, tramos sin agobios con niños y cómo moverte en Metro.",
     "image": "images/venues/mad-cabalgata-hero.jpg",
     "imageAlt": "Carroza iluminada en forma de galeón desfilando en la Cabalgata de Reyes de Madrid",
     "imageCredit": "Ayuntamiento de Madrid (Madrid City Tourism)",
-    "intro": "La Cabalgata de Reyes de Madrid vuelve el martes 5 de enero de 2027 al gran eje del Paseo de la Castellana y Recoletos con más de una decena de carrozas, comparsas de artes escénicas y el discurso final de Sus Majestades en Cibeles. Si vas con niños pequeños, elegir bien el tramo y la hora de llegada marca la diferencia entre pasar frío sin ver nada o disfrutar en primera fila.",
-    "sections": [
-      {
-        "heading": "1. Horario y recorrido oficial: de San Juan de la Cruz a Cibeles",
-        "venue": "Eje Castellana – Recoletos – Plaza de Cibeles",
-        "location": "Salida: Plaza de San Juan de la Cruz · Llegada: Plaza de Cibeles",
-        "price": "Acceso 100% gratuito",
-        "lat": 40.4408,
-        "lng": -3.6908,
-        "image": "images/venues/mad-cabalgata-sec1.jpg",
-        "imageAlt": "Llegada de la Cabalgata de Reyes a la Plaza de Cibeles iluminada en Madrid",
-        "imageCredit": "Ayuntamiento de Madrid (Madrid City Tourism)",
-        "content": "El desfile arranca puntualmente a las 18:00 h en la Plaza de San Juan de la Cruz (junto a Nuevos Ministerios), desciende todo el Paseo de la Castellana pasando por Gregorio Marañón, Emilio Castelar y Colón, continúa por el Paseo de Recoletos y culmina en la Plaza de Cibeles alrededor de las 20:45–21:00 h con el mensaje de los Reyes Magos y espectáculo pirotécnico sobre el Palacio de Cibeles."
-      },
-      {
-        "heading": "2. Los mejores sitios para verla con niños (sin las aglomeraciones de Cibeles)",
-        "venue": "Tramo Gregorio Marañón – Rubén Darío – Emilio Castelar",
-        "location": "Paseo de la Castellana entre Gregorio Marañón y Colón (Metro L7/L10/L5)",
-        "price": "Gratis (acceso libre tras vallas)",
-        "lat": 40.4352,
-        "lng": -3.6902,
-        "image": "images/venues/mad-cabalgata-sec2.jpg",
-        "imageAlt": "Carroza del Rey Melchor saludando al público en el Paseo de la Castellana de Madrid",
-        "imageCredit": "Ayuntamiento de Madrid (Madrid City Tourism)",
-        "content": "Si buscas ver el desfile con comodidad, evita Cibeles y Colón (donde las vallas se llenan desde las 15:30 h). El tramo comprendido entre la Plaza de San Juan de la Cruz y la glorieta de Emilio Castelar es mucho más ancho, los Reyes pasan antes (entre las 18:10 y las 19:00 h, ideal para niños pequeños) y puedes escapar rápido hacia las calles laterales de Chamberí o Salamanca."
-      },
-      {
-        "heading": "3. Transporte, cortes de tráfico y gradas accesibles",
-        "venue": "Red de Metro y Cercanías del eje Castellana",
-        "location": "Estaciones recomendadas: Gregorio Marañón, Rubén Darío, Núñez de Balboa y Serrano",
-        "price": "Billete de Metro/Cercanías (evita el coche y los autobuses de Castellana)",
-        "lat": 40.4295,
-        "lng": -3.6894,
-        "image": "images/venues/mad-cabalgata-sec3.jpg",
-        "imageAlt": "Carroza iluminada del Rey Baltasar en la Cabalgata de Reyes de Madrid",
-        "imageCredit": "Ayuntamiento de Madrid (Madrid City Tourism)",
-        "content": "Desde las 16:00 h el Paseo de la Castellana y Recoletos quedan totalmente cortados al tráfico privado y se desvían las líneas de EMT. La mejor estrategia es bajar en una estación ligeramente paralela como Rubén Darío (L5), Núñez de Balboa (L5/L9) o Alonso Martínez (L4/L5/L10) en lugar de Banco de España o Colón. El Ayuntamiento habilita además zonas acotadas y accesibles para personas con movilidad reducida a lo largo del recorrido."
-      }
+    "intro": "La gran **Cabalgata de Reyes de Madrid** vuelve el **martes 5 de enero de 2027** al eje del Paseo de la Castellana y Recoletos con un despliegue de carrozas, comparsas escénicas y música en directo que recorre casi tres kilómetros en línea recta hasta la Plaza de Cibeles. Para que no improvises entre vallas ni pases frío esperando en el tramo más saturado, aquí tienes el **mapa interactivo del recorrido completo** y la guía práctica con horas aproximadas de paso, dónde colocarte si vas con niños pequeños o carrito y qué paradas de Metro evitar.",
+    "routeMap": {
+      "title": "🗺️ Mapa interactivo del recorrido · Cabalgata de Madrid 2027",
+      "subtitle": "Recorrido completo de 2,9 km (18:00 a 21:00 h). Toca cualquier número para ver la hora aproximada de paso y trucos.",
+      "color": "#b91c1c",
+      "stops": [
+        {
+          "name": "Plaza de San Juan de la Cruz (Salida)",
+          "time": "18:00 h",
+          "note": "Arranque oficial junto a Nuevos Ministerios. Ideal si vas con niños pequeños y quieres volver pronto a casa.",
+          "lat": 40.4409,
+          "lng": -3.6908
+        },
+        {
+          "name": "Plaza del Doctor Marañón",
+          "time": "~18:20 h",
+          "note": "Aceras anchas y excelente visibilidad. Metro Gregorio Marañón (L7, L10) a dos pasos.",
+          "lat": 40.4378,
+          "lng": -3.6906
+        },
+        {
+          "name": "Glorieta de Emilio Castelar",
+          "time": "~18:45 h",
+          "note": "Uno de los mejores tramos familiares: amplio, con menos presión que Colón y fácil escapada hacia Chamberí o Salamanca.",
+          "lat": 40.4342,
+          "lng": -3.69
+        },
+        {
+          "name": "Plaza de Colón",
+          "time": "~19:15 h",
+          "note": "Punto muy concurrido (las vallas se llenan antes de las 16:30 h). Muy buena perspectiva en las esquinas de Génova y Goya.",
+          "lat": 40.4257,
+          "lng": -3.6905
+        },
+        {
+          "name": "Paseo de Recoletos (altura Biblioteca Nacional)",
+          "time": "~19:50 h",
+          "note": "Tramo más estrecho y espectacular con las luces navideñas. Conviene llegar al menos 90 min antes.",
+          "lat": 40.4231,
+          "lng": -3.6911
+        },
+        {
+          "name": "Paseo de Recoletos / Calle de Prim",
+          "time": "~20:15 h",
+          "note": "Último tramo antes de desembocar en Cibeles. Evita la estación de Recoletos en hora punta de salida.",
+          "lat": 40.421,
+          "lng": -3.6918
+        },
+        {
+          "name": "Plaza de Cibeles (Llegada y fuegos)",
+          "time": "~20:45 – 21:00 h",
+          "note": "Escenario final, mensaje de los Reyes Magos y espectáculo pirotécnico sobre el Palacio de Cibeles.",
+          "lat": 40.4193,
+          "lng": -3.6931
+        }
+      ]
+    },
+    "fullGuideParagraphs": [
+      "La salida oficial está fijada a las **18:00 h en la Plaza de San Juan de la Cruz** (junto a Nuevos Ministerios). Desde allí, la comitiva avanza en línea recta hacia el sur por todo el **Paseo de la Castellana**, rodeando las plazas del **Doctor Marañón**, **Emilio Castelar** y **Colón**, para continuar por el **Paseo de Recoletos** y culminar en la **Plaza de Cibeles** entre las **20:45 y las 21:00 h**, momento en el que Melchor, Gaspar y Baltasar suben al escenario frente al Ayuntamiento para lanzar su mensaje tradicional y dar paso a los fuegos artificiales.",
+      "Aunque la cabeza del desfile tarda algo menos de tres horas en cubrir los casi tres kilómetros, ten en cuenta que la comitiva es muy larga: entre la primera comparsa y la última carroza (el Rey Baltasar) suele haber **entre 45 y 60 minutos de desfile continuo** en cualquier punto donde te coloques.",
+      "### Dónde colocarte según tu plan (mejores sitios con niños y sin agobios)",
+      "Si es tu primera vez o vas con niños pequeños y carrito, el error más habitual es intentar verla en Cibeles o Colón: allí la gente empieza a coger valla antes de las 15:30 h, los accesos se saturan y los peques acaban pasando horas de pie con frío. Mucho mejor estrategia es apostar por el **tramo alto de la Castellana, entre San Juan de la Cruz y Emilio Castelar (pasando por Gregorio Marañón y Rubén Darío)**: las aceras son mucho más anchas, la comitiva pasa entre las 18:10 y las 19:15 h y, en cuanto termina el Rey Baltasar, puedes salir en dos minutos hacia calles tranquilas de Chamberí o el barrio de Salamanca para cenar o tomar un chocolate caliente.",
+      "Si prefieres el ambiente más monumental de las luces de Recoletos o ver los fuegos finales en Cibeles, ve mentalizado para llegar **entre 90 y 120 minutos antes** del paso y lleva un taburete plegable ligero para los más pequeños (nunca paraguas abiertos para recoger caramelos, ya que quitan visibilidad y pueden resultar peligrosos).",
+      "### Cortes de tráfico, Metro y cómo volver a casa sin colapsos",
+      "Desde las **16:00 h** del martes 5 de enero el eje Castellana–Recoletos–Cibeles y las calles transversales inmediatas quedan completamente cortados al tráfico privado y se desvían decenas de líneas de autobús de la EMT. **No bajes en coche al centro** bajo ningún concepto. Metro de Madrid refuerza las frecuencias en las líneas 1, 2, 4, 5, 6, 8 y 10 durante toda la tarde.",
+      "Para entrar y salir sin tapones humanos, evita las estaciones de **Banco de España (L2)** y **Colón (L4)** justo al terminar: funcionan muchísimo mejor estaciones paralelas a apenas 4–6 minutos a pie como **Gregorio Marañón (L7, L10)**, **Rubén Darío (L5)**, **Núñez de Balboa (L5, L9)**, **Alonso Martínez (L4, L5, L10)** o **Chueca (L5)**.",
+      "### Zonas accesibles (PMR) y qué llevar en la mochila",
+      "El Ayuntamiento habilita espacios acotados y señalizados para **personas con movilidad reducida** a lo largo del eje Castellana–Recoletos y en la Plaza de Cibeles (conviene acudir con margen porque el aforo es limitado). En la mochila no te olvides de gorro, guantes, un termo con caldo o chocolate, bolsas de tela para recoger los caramelos —que son sin gluten— y una batería externa para el móvil. Y si prefieres no esperar al día 5, recuerda que los días 2, 3 y 4 de enero salen las cabalgatas gratuitas de los distritos."
     ],
     "tips": [
-      "Llega al menos 45–60 minutos antes en la zona de Gregorio Marañón y 90 minutos antes si quieres primera fila en Recoletos o Cibeles.",
-      "Lleva guantes, gorro, un termo con caldo o chocolate y un taburete plegable ligero para los más pequeños (nunca paraguas abiertos para recoger caramelos).",
-      "Si prefieres cabalgatas más cercanas y sin aglomeraciones, los días 3 y 4 de enero se celebran las cabalgatas de distrito (Chamartín, Retiro, Carabanchel, Vallecas, Hortaleza...)."
+      "Si vas con niños de menos de 6 años, colócate entre San Juan de la Cruz y Gregorio Marañón: ves todo el desfile entre las 18:00 y las 19:00 h y vuelves pronto a casa.",
+      "Recoge tu roscón de Reyes la mañana del 5 de enero antes de las 14:00 h para evitar todos los cortes de tráfico del centro.",
+      "Acuerda un punto de encuentro concreto en una calle lateral con tu grupo por si falla la cobertura móvil en hora punta."
     ],
-    "faq": [
+    "faqs": [
       {
-        "q": "¿A qué hora empieza y termina la Cabalgata de Reyes de Madrid 2027?",
-        "a": "Empieza a las 18:00 h en la Plaza de San Juan de la Cruz y finaliza en la Plaza de Cibeles alrededor de las 21:00 h."
+        "question": "¿A qué hora empieza y termina la Cabalgata de Reyes de Madrid 2027?",
+        "answer": "Empieza a las 18:00 h en la Plaza de San Juan de la Cruz y llega a la Plaza de Cibeles alrededor de las 20:45–21:00 h, cuando se pronuncia el discurso final y se lanzan los fuegos artificiales."
       },
       {
-        "q": "¿Qué parada de Metro es mejor para ver la Cabalgata sin agobios?",
-        "a": "Gregorio Marañón (L7, L10) y Rubén Darío (L5) ofrecen aceras muy amplias y mucho menos colapso a la salida que Banco de España o Colón."
+        "question": "¿Cuál es la mejor parada de Metro para ver la Cabalgata sin agobios?",
+        "answer": "Gregorio Marañón (L7, L10) y Rubén Darío (L5) ofrecen aceras muy anchas y salidas mucho más fluidas que Banco de España o Colón."
+      },
+      {
+        "question": "¿Hace falta entrada para ver la Cabalgata de Reyes de Madrid?",
+        "answer": "No, todo el recorrido por el Paseo de la Castellana y Recoletos es 100 % gratuito y de acceso libre tras las vallas."
       }
     ],
-    "cta": "¿Aún te falta encargar el roscón para el día 6? Consulta nuestra guía de los mejores roscones de Reyes en Madrid 2027."
+    "cta": "¿Aún no has fichado dónde comprar el roscón? Consulta nuestra guía de los mejores roscones de Reyes en Madrid 2027 con los ganadores oficiales."
   },
   {
     "id": "bcn-cabalgata-reyes-2027",
     "city": "Barcelona",
     "category": "Planes con Niños",
+    "layout": "full_guide",
+    "whenLabel": "Martes 5 de enero de 2027 · 16:30 h barco / 18:00 a 21:10 h desfile",
     "slug": "cabalgata-de-reyes-barcelona-2027-horarios-recorrido-mejores-sitios",
-    "title": "Cavalcada de Reis Barcelona 2027: llegada en barco, horarios, recorrido y mejores sitios",
-    "metaTitle": "Cavalcada de Reis Barcelona 2027: horarios y recorrido | QuePlanHoy",
-    "metaDescription": "Guía completa de la Cavalcada de Reis 2027 en Barcelona (martes 5 de enero): llegada en el pailebote Santa Eulàlia a las 16:30 h, desfile a las 18:00 h hasta Montjuïc y consejos.",
-    "keyword": "cavalcada de reis barcelona 2027 horario recorrido",
-    "publishedAt": "2026-12-30",
-    "readTime": "6 min",
+    "title": "Cavalcada de Reis Barcelona 2027: mapa del recorrido completo, llegada en barco y mejores sitios",
+    "metaTitle": "Cavalcada de Reis Barcelona 2027: mapa del recorrido y horarios | QuePlanHoy",
+    "metaDescription": "Mapa interactivo y guía completa de la Cavalcada de Reis 2027 en Barcelona (martes 5 de enero): llegada en barco al Portal de la Pau (16:30 h), desfile de 18:00 a 21:10 h hasta Montjuïc y trucos de Metro.",
+    "keyword": "cavalcada de reis barcelona 2027 mapa recorrido horario",
+    "publishedAt": "2027-01-01",
+    "readTime": "7 min",
     "priceRange": "100% Gratis",
     "neighborhoods": [
       "Port Vell",
       "Paral·lel",
       "Sant Antoni",
-      "Plaça Espanya"
+      "Plaça d'Espanya"
     ],
-    "excerpt": "Horarios y recorrido de la Cavalcada de Reis en Barcelona el 5 de enero de 2027: llegada marítima en el Portal de la Pau (16:30 h) y desfile de 18:00 a 21:15 h hasta la Font Màgica.",
+    "excerpt": "Mapa interactivo punto por punto de la Cavalcada de Reis en Barcelona el 5 de enero de 2027: desembarco del pailebote Santa Eulàlia a las 16:30 h y desfile de 18:00 a 21:10 h hasta la Font Màgica.",
     "image": "images/venues/bcn-cabalgata-hero.jpg",
     "imageAlt": "Carroza del Rey Melchor durante la Cavalcada de Reis de Barcelona",
     "imageCredit": "Wikimedia Commons (CC BY-SA)",
-    "intro": "Barcelona presume de una de las llegadas de Reyes más espectaculares de Europa: Sus Majestades arriban por mar a bordo del histórico pailebote Santa Eulàlia antes de recorrer la ciudad en un desfile de más de cinco kilómetros hasta la Avinguda de la Reina Maria Cristina. Te contamos los horarios exactos y dónde colocarte para verlo sin agobios.",
-    "sections": [
-      {
-        "heading": "1. 16:30 h: llegada en barco al Portal de la Pau",
-        "venue": "Portal de la Pau (Moll de la Fusta)",
-        "location": "Portal de la Pau (Metro: Drassanes L3)",
-        "price": "Acceso 100% gratuito",
-        "lat": 41.3756,
-        "lng": 2.1778,
-        "image": "images/venues/bcn-cabalgata-sec3.jpg",
-        "imageAlt": "Entorno marítimo del Port Vell de Barcelona donde llegan los Reyes Magos",
-        "imageCredit": "Port de Barcelona",
-        "content": "La magia arranca a las 16:30 h en el Portal de la Pau, cuando el pailebote Santa Eulàlia atraca con Melchor, Gaspar y Baltasar para recibir el pan, la sal y la llave mágica que abre todas las casas de Barcelona. Si quieres ver el desembarco con niños, acércate hacia las 15:45 h junto al muelle."
-      },
-      {
-        "heading": "2. 18:00 h – 21:15 h: recorrido completo hasta la Font Màgica",
-        "venue": "Eje Marquès de l'Argentera – Colom – Paral·lel – Sant Antoni – Espanya",
-        "location": "Salida: Av. Marquès de l'Argentera · Llegada: Av. Reina Maria Cristina",
-        "price": "Gratis",
-        "lat": 41.3751,
-        "lng": 2.1636,
-        "image": "images/venues/bcn-cabalgata-sec1.jpg",
-        "imageAlt": "Carrozas y comitiva de la Cavalcada de Reis desfilando por Barcelona",
-        "imageCredit": "Wikimedia Commons (CC BY-SA)",
-        "content": "A las 18:00 h parte la comitiva desde la Avinguda del Marquès de l'Argentera, avanza por Passeig de Colom, sube por la Avinguda del Paral·lel, continúa por Ronda de Sant Pau, Mercat de Sant Antoni, Carrer de Sepúlveda y Entença, y desemboca en Plaça d'Espanya y la Avinguda de la Reina Maria Cristina (frente a la Font Màgica) en torno a las 21:15 h."
-      },
-      {
-        "heading": "3. Mejores tramos para familias y recomendaciones de Metro",
-        "venue": "Avinguda del Paral·lel y Carrer de Sepúlveda",
-        "location": "Metro recomendado: Paral·lel (L2/L3), Poble Sec (L3) y Rocafort (L1)",
-        "price": "Gratis · Muévete en Metro (TMB refuerza frecuencias)",
-        "lat": 41.3788,
-        "lng": 2.1558,
-        "image": "images/venues/bcn-cabalgata-sec2.jpg",
-        "imageAlt": "Comparsas luminosas saludando al público durante la Cabalgata de Reyes",
-        "imageCredit": "Wikimedia Commons (CC BY-SA)",
-        "content": "Para familias con carrito, la Avinguda del Paral·lel y la parte alta de Carrer de Sepúlveda (entre Urgell y Entença) ofrecen aceras anchas y excelente visibilidad sin el tapón de Passeig de Colom o Plaça d'Espanya. Evita bajar en Drassanes o Espanya a la hora punta de salida; Poble Sec y Rocafort te dejan a dos minutos con mucha menos densidad."
-      }
+    "intro": "Barcelona vive una de las tardes de Reyes más singulares de Europa: antes de subirse a las carrozas, Melchor, Gaspar y Baltasar llegan por mar a bordo del histórico **pailebote Santa Eulàlia** al Portal de la Pau y recorren después más de cinco kilómetros de ciudad hasta los pies de Montjuïc. En este **mapa interactivo del recorrido completo** puedes ver cada punto de paso con su hora aproximada y planificar dónde colocarte sin tapones.",
+    "routeMap": {
+      "title": "🗺️ Mapa interactivo del recorrido · Cavalcada de Barcelona 2027",
+      "subtitle": "Incluye la llegada marítima al Portal de la Pau (16:30 h) y el recorrido completo desde Ciutadella hasta la Font Màgica (18:00–21:10 h).",
+      "color": "#b91c1c",
+      "stops": [
+        {
+          "name": "Portal de la Pau (Llegada en barco)",
+          "time": "16:30 h",
+          "note": "Desembarco del pailebote Santa Eulàlia y entrega de la llave mágica de Barcelona.",
+          "lat": 41.3752,
+          "lng": 2.1782
+        },
+        {
+          "name": "Av. Marquès de l'Argentera / Ciutadella (Salida)",
+          "time": "18:00 h",
+          "note": "Arranque oficial de la comitiva de carrozas junto al Parque de la Ciutadella.",
+          "lat": 41.3847,
+          "lng": 2.1856
+        },
+        {
+          "name": "Passeig de Colom / Monument a Colom",
+          "time": "~18:30 h",
+          "note": "Tramo muy fotogénico frente al Port Vell, aunque con bastante afluencia.",
+          "lat": 41.376,
+          "lng": 2.1777
+        },
+        {
+          "name": "Avinguda del Paral·lel",
+          "time": "~19:00 h",
+          "note": "Uno de los mejores tramos para familias y carritos: avenida ancha y muy buena visibilidad.",
+          "lat": 41.375,
+          "lng": 2.1688
+        },
+        {
+          "name": "Ronda de Sant Pau",
+          "time": "~19:25 h",
+          "note": "Giro hacia el Eixample; buen ambiente vecinal y varias estaciones de Metro cerca.",
+          "lat": 41.3768,
+          "lng": 2.1636
+        },
+        {
+          "name": "Mercat de Sant Antoni",
+          "time": "~19:45 h",
+          "note": "Punto emblemático del barrio con gran ambiente familiar.",
+          "lat": 41.379,
+          "lng": 2.1619
+        },
+        {
+          "name": "Carrer de Sepúlveda (Urgell – Entença)",
+          "time": "~20:10 h",
+          "note": "Tramo largo y cómodo para ver pasar todas las comparsas sin el tapón de Plaça d'Espanya.",
+          "lat": 41.3806,
+          "lng": 2.1562
+        },
+        {
+          "name": "Plaça d'Espanya",
+          "time": "~20:45 h",
+          "note": "Entrada triunfal hacia las Torres Venecianas. Llega con mucho margen si eliges esta zona.",
+          "lat": 41.375,
+          "lng": 2.1492
+        },
+        {
+          "name": "Av. Reina Maria Cristina / Font Màgica (Llegada)",
+          "time": "~21:10 h",
+          "note": "Final del recorrido junto a la Av. Francesc Ferrer i Guàrdia y la Font Màgica de Montjuïc.",
+          "lat": 41.3718,
+          "lng": 2.1518
+        }
+      ]
+    },
+    "fullGuideParagraphs": [
+      "La jornada del **martes 5 de enero de 2027** tiene dos actos bien diferenciados. A las **16:30 h**, el **pailebote Santa Eulàlia** atraca en el **Portal de la Pau** (frente a la estatua de Colón), donde el Ayuntamiento recibe a Sus Majestades con el pan, la sal y la llave mágica que abre todas las puertas de Barcelona. Si quieres ver este momento con niños, conviene acercarse al muelle hacia las 15:45 h.",
+      "A las **18:00 h** arranca el gran desfile desde la **Avinguda del Marquès de l'Argentera** (junto al Parque de la Ciutadella). Desde allí sigue por **Passeig de Colom**, gira por la **Avinguda del Paral·lel**, sube por **Ronda de Sant Pau** hasta el **Mercat de Sant Antoni**, recorre todo el **Carrer de Sepúlveda** y baja por **Entença** hacia **Plaça d'Espanya**, **Avinguda de la Reina Maria Cristina** y **Avinguda de Francesc Ferrer i Guàrdia**, donde concluye en torno a las **21:10 h**.",
+      "### Mejores tramos para verla en familia (y cuáles evitar con carrito)",
+      "El tramo de Passeig de Colom y el entorno de Plaça d'Espanya son los más masificados. Si vas con carrito o niños pequeños, tus mejores aliados son la **Avinguda del Paral·lel** (entre Drassanes y Ronda de Sant Pau) y la **parte central de Carrer de Sepúlveda (entre Comte d'Urgell y Viladomat / Entença)**: ofrecen aceras anchas, excelente ángulo de visión de todas las carrozas y salidas rápidas hacia las calles laterales del Eixample.",
+      "Recuerda además que, si tienes niños muy pequeños que no aguantan hasta las 20:30 h, prácticamente todos los barrios de Barcelona celebran sus propias **cabalgatas de proximidad** (Gràcia, Sants, Sarrià, Poblenou, Sant Andreu, Horta...) esa misma tarde con ambiente mucho más tranquilo.",
+      "### Transporte público (TMB), cortes y logística del día 5",
+      "Desde las 16:00 h el tráfico privado y las líneas de autobús de todo el eje marítimo, Paral·lel y Sant Antoni quedan cortados o desviados. Muévete exclusivamente en **Metro (TMB refuerza frecuencias)** y evita bajar en **Drassanes (L3)** o **Espanya (L1, L3)** en las horas de mayor congestión; estaciones como **Poble Sec (L3)**, **Sant Antoni (L2)**, **Urgell (L1)** o **Rocafort (L1)** te dejan a dos o tres minutos del recorrido con accesos mucho más cómodos. También se habilitan espacios reservados para personas con movilidad reducida a lo largo del trazado."
     ],
     "tips": [
-      "Las cabalgatas de barrio (Gràcia, Sants, Sarrià, Poblenou, Sant Andreu) también salen el 5 de enero por la tarde y son geniales si tienes niños muy pequeños.",
-      "Lleva bolsas de tela para recoger caramelos y evita cruzar la calzada entre carrozas.",
-      "Recoge tu tortell de Reis por la mañana antes de los cortes de tráfico de las 16:00 h."
+      "Si compras el tortell de Reis el mismo día 5, recógelo por la mañana antes de las 15:00 h para esquivar los cortes del centro.",
+      "Lleva bolsas de tela para los caramelos y vigila especialmente a los niños en las curvas del Paral·lel y Ronda de Sant Pau.",
+      "Si vas a ver la llegada del barco a las 16:30 h en el Portal de la Pau, lleva algo de abrigo cortavientos: junto al mar refresca rápido al caer el sol."
     ],
-    "faq": [
+    "faqs": [
       {
-        "q": "¿A qué hora llegan los Reyes Magos en barco a Barcelona?",
-        "a": "El pailebote Santa Eulàlia llega al Portal de la Pau a las 16:30 h, y la Cavalcada arranca a las 18:00 h desde la Avinguda del Marquès de l'Argentera."
+        "question": "¿A qué hora llegan los Reyes Magos en barco a Barcelona en 2027?",
+        "answer": "El pailebote Santa Eulàlia llega al Portal de la Pau a las 16:30 h, y la Cavalcada oficial arranca a las 18:00 h desde la Avinguda del Marquès de l'Argentera."
       },
       {
-        "q": "¿Dónde termina la Cavalcada de Reis de Barcelona?",
-        "a": "Termina en la Avinguda de la Reina Maria Cristina (junto a Plaça d'Espanya y la Font Màgica) alrededor de las 21:15 h."
+        "question": "¿Dónde termina la Cavalcada de Reis de Barcelona?",
+        "answer": "Termina en la Avinguda de la Reina Maria Cristina / Avinguda de Francesc Ferrer i Guàrdia (junto a la Font Màgica de Montjuïc) alrededor de las 21:10 h."
+      },
+      {
+        "question": "¿Qué tramo es mejor para ver la Cavalcada con niños pequeños?",
+        "answer": "La Avinguda del Paral·lel y Carrer de Sepúlveda (entre Urgell y Entença) tienen aceras anchas y menos aglomeración que Plaça d'Espanya o Passeig de Colom."
       }
     ],
-    "cta": "¿Ya sabes dónde encargar el tortell? Revisa nuestra guía de los mejores tortells de Reis en Barcelona 2027."
+    "cta": "¿Aún no has elegido pastelería? Consulta nuestra guía de los mejores tortells de Reis en Barcelona 2027 con los ganadores oficiales de Catalunya."
   },
   {
     "id": "vlc-cabalgata-reyes-2027",
     "city": "Valencia",
     "category": "Planes con Niños",
+    "layout": "full_guide",
+    "whenLabel": "Martes 5 de enero de 2027 · 16:30 h Marina / 17:30 a 20:15 h desfile",
     "slug": "cabalgata-de-reyes-valencia-2027-horarios-recorrido-mejores-sitios",
-    "title": "Cabalgata de Reyes Valencia 2027: horarios, llegada a La Marina, recorrido y mejores sitios",
-    "metaTitle": "Cabalgata de Reyes Valencia 2027: horario y recorrido | QuePlanHoy",
-    "metaDescription": "Guía práctica de la Cabalgata de Reyes 2027 en Valencia (5 de enero): llegada en barco a La Marina (16:30 h), desfile a las 17:30 h por Alameda y Plaza del Ayuntamiento y consejos.",
-    "keyword": "cabalgata de reyes valencia 2027 horario recorrido",
-    "publishedAt": "2026-12-30",
-    "readTime": "6 min",
+    "title": "Cabalgata de Reyes Valencia 2027: mapa del recorrido completo, llegada a La Marina y horarios",
+    "metaTitle": "Cabalgata de Reyes Valencia 2027: mapa del recorrido y horarios | QuePlanHoy",
+    "metaDescription": "Mapa interactivo y guía completa de la Cabalgata de Reyes 2027 en Valencia (5 de enero): llegada en barco a La Marina (16:30 h), recorrido calle a calle desde las 17:30 h hasta el Ayuntamiento y mejores tramos.",
+    "keyword": "cabalgata de reyes valencia 2027 mapa recorrido horario",
+    "publishedAt": "2027-01-01",
+    "readTime": "7 min",
     "priceRange": "100% Gratis",
     "neighborhoods": [
       "La Marina",
@@ -173,156 +258,255 @@
       "Ciutat Vella",
       "Plaza del Ayuntamiento"
     ],
-    "excerpt": "Todo sobre la Cabalgata de Reyes de Valencia el martes 5 de enero de 2027: desembarco en La Marina (16:30 h), desfile desde las 17:30 h hasta el Ayuntamiento y mejores tramos.",
+    "excerpt": "Mapa interactivo con todos los puntos de paso de la Cabalgata de Reyes en Valencia el 5 de enero de 2027: llegada a La Marina Nord (16:30 h), desfile desde las 17:30 h y trucos de Metro.",
     "image": "images/venues/vlc-cabalgata-hero.jpg",
     "imageAlt": "Carroza iluminada durante la Cabalgata de Reyes en el centro de Valencia",
     "imageCredit": "Visit València",
-    "intro": "Valencia recibe a los Reyes Magos por el Mediterráneo antes de llevarlos en comitiva hasta el balcón del Ayuntamiento. Con salida temprana a las 17:30 h y un recorrido muy céntrico, la tarde del martes 5 de enero de 2027 es fácil de disfrutar si eliges bien dónde esperar el desfile.",
-    "sections": [
-      {
-        "heading": "1. 16:30 h: llegada marítima a La Marina de València",
-        "venue": "La Marina de València (Plaza de la Sal)",
-        "location": "La Marina (Tranvía L6/L8: Grau – La Marina / EMT L19, L32)",
-        "price": "Acceso 100% gratuito",
-        "lat": 39.4614,
-        "lng": -0.3266,
-        "image": "images/venues/vlc-cabalgata-sec1.jpg",
-        "imageAlt": "Reyes Magos saludando a los niños a su llegada a Valencia",
-        "imageCredit": "Visit València",
-        "content": "Alrededor de las 16:30 h Sus Majestades desembarcan en La Marina de València, donde saludan a las familias que se acercan al muelle antes de trasladarse al punto de inicio de la Cabalgata en el centro."
-      },
-      {
-        "heading": "2. 17:30 h: recorrido desde la Alameda hasta la Plaza del Ayuntamiento",
-        "venue": "Eje Alameda – Navarro Reverter – C/ de la Paz – Plaza del Ayuntamiento",
-        "location": "Salida: Paseo de la Alameda / Navarro Reverter · Llegada: Plaza del Ayuntamiento",
-        "price": "Gratis (sillas municipales de alquiler económico en algunos tramos)",
-        "lat": 39.4728,
-        "lng": -0.3699,
-        "image": "images/venues/vlc-cabalgata-sec2.jpg",
-        "imageAlt": "Desfile de comparsas y carrozas navideñas por las calles de Valencia",
-        "imageCredit": "Visit València",
-        "content": "La Cabalgata parte a las 17:30 h desde el Paseo de la Alameda / Navarro Reverter, cruza Porta de la Mar y entra en el centro por la Calle de la Paz, Plaza de la Reina y Calle de San Vicente Mártir hasta desembocar en la Plaza del Ayuntamiento y Marqués de Sotelo. Allí Sus Majestades realizan la adoración y suben al balcón consistorial para dirigirse a los niños."
-      },
-      {
-        "heading": "3. Mejores sitios para verla con niños y cómo llegar en Metro",
-        "venue": "Navarro Reverter y Porta de la Mar",
-        "location": "Metro recomendado: Alameda (L3/L5/L7/L9) o Colón",
-        "price": "Gratis · Evita Xàtiva en la hora de finalización",
-        "lat": 39.4715,
-        "lng": -0.3688,
-        "image": "images/venues/vlc-cabalgata-sec3.jpg",
-        "imageAlt": "Público y carrozas iluminadas en la Cabalgata de Reyes de Valencia",
-        "imageCredit": "Visit València",
-        "content": "La Plaza del Ayuntamiento y la estrecha Calle de la Paz son las zonas más masificadas. Si vas con carrito o peques, colócate en Navarro Reverter o en el entorno de Porta de la Mar: el desfile pasa pronto (entre las 17:35 y las 18:15 h), hay mucha más amplitud y tienes la estación de Metro Alameda a tres minutos."
-      }
+    "intro": "Valencia recibe a los Reyes Magos por el Mediterráneo antes de llevarlos en comitiva por el corazón de Ciutat Vella hasta el balcón del Ayuntamiento. Al arrancar temprano (**17:30 h**) y atravesar varias calles históricas estrechas, elegir bien el tramo en el mapa marca la diferencia. Aquí tienes el **mapa interactivo del recorrido completo** y todos los detalles prácticos para el martes 5 de enero de 2027.",
+    "routeMap": {
+      "title": "🗺️ Mapa interactivo del recorrido · Cabalgata de Valencia 2027",
+      "subtitle": "Desde la llegada a La Marina (16:30 h) hasta el recorrido completo de Navarro Reverter al Ayuntamiento y Marqués de Sotelo (17:30–20:15 h).",
+      "color": "#b91c1c",
+      "stops": [
+        {
+          "name": "La Marina Nord / Plaza de la Sal (Barco)",
+          "time": "16:30 h",
+          "note": "Desembarco marítimo de Sus Majestades y saludo a las familias junto al muelle.",
+          "lat": 39.4614,
+          "lng": -0.3266
+        },
+        {
+          "name": "Av. de Navarro Reverter (Salida desfile)",
+          "time": "17:30 h",
+          "note": "Arranque oficial de la Cabalgata. Mejor zona para ir con carrito y niños pequeños.",
+          "lat": 39.4718,
+          "lng": -0.3663
+        },
+        {
+          "name": "Porta de la Mar",
+          "time": "~17:45 h",
+          "note": "Gran amplitud, muy buena visibilidad y Metro Alameda a tres minutos.",
+          "lat": 39.4726,
+          "lng": -0.3693
+        },
+        {
+          "name": "C/ General Palanca y General Tovar",
+          "time": "~18:00 h",
+          "note": "Tramo intermedio con buen ritmo antes de entrar en la Calle de la Paz.",
+          "lat": 39.4735,
+          "lng": -0.3712
+        },
+        {
+          "name": "Calle de la Paz",
+          "time": "~18:20 h",
+          "note": "Calle preciosa e iluminada, pero más estrecha: conviene llegar con antelación.",
+          "lat": 39.4744,
+          "lng": -0.3736
+        },
+        {
+          "name": "Plaza de la Reina",
+          "time": "~18:45 h",
+          "note": "Paso espectacular junto a la Catedral y el Miguelete. Muy concurrida.",
+          "lat": 39.4744,
+          "lng": -0.3756
+        },
+        {
+          "name": "Calle San Vicente Mártir",
+          "time": "~19:05 h",
+          "note": "Recta final hacia el Ayuntamiento.",
+          "lat": 39.4722,
+          "lng": -0.3766
+        },
+        {
+          "name": "Plaza del Ayuntamiento (Adoración y balcón)",
+          "time": "~19:30 h",
+          "note": "Clímax de la tarde: adoración y discurso de los Reyes Magos desde el balcón municipal.",
+          "lat": 39.4698,
+          "lng": -0.3764
+        },
+        {
+          "name": "Calle Marqués de Sotelo (Final)",
+          "time": "~20:15 h",
+          "note": "Despedida de la comitiva junto a la Estación del Norte.",
+          "lat": 39.4678,
+          "lng": -0.3768
+        }
+      ]
+    },
+    "fullGuideParagraphs": [
+      "La tarde del **martes 5 de enero de 2027** comienza junto al mar a las **16:30 h**, cuando los Reyes Magos desembarcan en **La Marina Nord (Plaza de la Sal)** para saludar a los niños que se acercan al puerto. Desde allí se trasladan en comitiva hacia el centro para dar comienzo al desfile oficial a las **17:30 h**.",
+      "El **recorrido oficial** sale desde la **Avinguda de Navarro Reverter** (junto al Paseo de la Alameda), cruza **Porta de la Mar**, continúa por **General Palanca**, **General Tovar**, **Calle de la Paz**, **Plaza de la Reina** y **Calle de San Vicente Mártir**, y desemboca en la **Plaza del Ayuntamiento** —donde Sus Majestades realizan la adoración y suben al balcón consistorial para dirigirse a toda la ciudad— antes de finalizar en la **Calle Marqués de Sotelo** sobre las **20:15 h**.",
+      "### Dónde verla mejor (evitando el embudo del centro histórico)",
+      "Tanto la Calle de la Paz como la Plaza del Ayuntamiento se llenan muchísimo desde una hora y media antes. Si vas con niños pequeños o carrito, la zona más agradecida es **Avinguda de Navarro Reverter y Porta de la Mar**: las carrozas pasan nada más empezar (entre las 17:30 y las 18:15 h), el espacio es mucho más ancho y puedes volver a casa a buena hora sin quedar atrapado en la multitud. En varios tramos del recorrido suelen colocarse además sillas municipales de alquiler a precio simbólico esa misma tarde, una opción muy cómoda si vais con abuelos.",
+      "### Metrovalencia, EMT y cortes de tráfico",
+      "A partir de las 16:30 h el tráfico en todo Ciutat Vella y el eje de la Alameda queda cerrado. Evita las estaciones de **Xàtiva** y **Colón** en el momento de finalización: las paradas de **Alameda (L3, L5, L7, L9)** y **Àngel Guimerà** permiten entrar y salir mucho más rápido. Y recuerda recoger tu roscón de Reyes por la mañana antes de los cortes."
     ],
     "tips": [
-      "Las sillas municipales a lo largo del recorrido suelen poder reservarse o adquirirse a precio simbólico esa misma tarde: comprueba la disponibilidad in situ si vas con mayores.",
-      "Llega a las 16:45 h si quieres primera fila en Navarro Reverter, o antes de las 16:30 h si apuestas por la Plaza del Ayuntamiento.",
-      "Enlaza el plan recogiendo tu roscón por la mañana en Extramurs o Ruzafa antes de los cortes de tráfico."
+      "Llega hacia las 16:45 h si quieres primera fila en Navarro Reverter o Porta de la Mar, y antes de las 16:15 h si apuestas por la Plaza del Ayuntamiento.",
+      "Si acudes a ver el desembarco en La Marina a las 16:30 h, ten en cuenta que luego necesitarás transporte para llegar al centro; el tranvía o Metro desde Marítim te ahorrarán atascos.",
+      "Lleva algo de abrigo suave para cuando caiga el sol a partir de las 18:00 h."
     ],
-    "faq": [
+    "faqs": [
       {
-        "q": "¿A qué hora empieza la Cabalgata de Reyes de Valencia 2027?",
-        "a": "La llegada a La Marina es a las 16:30 h y el desfile oficial arranca a las 17:30 h desde el Paseo de la Alameda / Navarro Reverter."
+        "question": "¿A qué hora empieza la Cabalgata de Reyes de Valencia 2027?",
+        "answer": "La llegada en barco a La Marina Nord es a las 16:30 h y el desfile oficial sale a las 17:30 h desde la Avinguda de Navarro Reverter."
       },
       {
-        "q": "¿Dónde se ve mejor la Cabalgata de Valencia con niños?",
-        "a": "En la avenida Navarro Reverter y Porta de la Mar: pasan al principio del recorrido, las aceras son más anchas y hay menos aglomeración que en la Plaza del Ayuntamiento."
+        "question": "¿Por qué calles pasa la Cabalgata de Reyes de Valencia?",
+        "answer": "Navarro Reverter, Porta de la Mar, General Palanca, General Tovar, Calle de la Paz, Plaza de la Reina, San Vicente Mártir, Plaza del Ayuntamiento y Marqués de Sotelo."
+      },
+      {
+        "question": "¿Cuál es el mejor sitio para verla con niños en Valencia?",
+        "answer": "Navarro Reverter y Porta de la Mar: pasan al principio (17:30–18:15 h), hay mucho más espacio para carritos y tienes el Metro Alameda a tres minutos."
       }
     ],
-    "cta": "Completa la fiesta de Reyes consultando nuestra guía de los mejores roscones de Reyes en Valencia 2027."
+    "cta": "Completa la fiesta de Reyes consultando nuestra guía de los mejores roscones de Reyes en Valencia 2027 con los ganadores oficiales del Gremio."
   },
   {
     "id": "sev-cabalgata-reyes-2027",
     "city": "Sevilla",
     "category": "Planes con Niños",
+    "layout": "full_guide",
+    "whenLabel": "Martes 5 de enero de 2027 · 16:00 a 22:00 h",
     "slug": "cabalgata-de-reyes-sevilla-2027-horarios-recorrido-mejores-sitios",
-    "title": "Cabalgata de Reyes Sevilla 2027 (Ateneo): horarios, recorrido y mejores puntos para verla",
-    "metaTitle": "Cabalgata de Reyes Sevilla 2027: horario y recorrido del Ateneo | QuePlanHoy",
-    "metaDescription": "Guía de la Cabalgata de Reyes del Ateneo de Sevilla 2027 (martes 5 de enero): salida a las 16:15 h, paso por Ronda Histórica, Campana, Triana y Los Remedios, y mejores calles.",
-    "keyword": "cabalgata de reyes sevilla 2027 horario recorrido ateneo",
-    "publishedAt": "2026-12-30",
-    "readTime": "6 min",
+    "title": "Cabalgata de Reyes Sevilla 2027 (Ateneo): mapa del recorrido completo, horarios y mejores calles",
+    "metaTitle": "Cabalgata de Reyes Sevilla 2027: mapa del recorrido y horarios del Ateneo | QuePlanHoy",
+    "metaDescription": "Mapa interactivo y guía completa de la Cabalgata de Reyes del Ateneo de Sevilla 2027 (5 de enero): salida 16:00 h en Casino de la Exposición, paso por Ronda, Campana, Triana y Los Remedios hasta las 22:00 h.",
+    "keyword": "cabalgata de reyes sevilla 2027 mapa recorrido horario ateneo",
+    "publishedAt": "2027-01-01",
+    "readTime": "8 min",
     "priceRange": "100% Gratis",
     "neighborhoods": [
       "Prado",
-      "Macarena",
+      "Ronda Histórica",
       "Centro",
       "Triana",
       "Los Remedios"
     ],
-    "excerpt": "Horarios y recorrido de la centenaria Cabalgata del Ateneo de Sevilla el 5 de enero de 2027: salida a las 16:15 h, paso por Centro, Triana y Los Remedios, y trucos locales.",
+    "excerpt": "Mapa interactivo con todo el recorrido de casi 6 horas de la Cabalgata del Ateneo de Sevilla el 5 de enero de 2027: horas de paso por Ronda, Campana, Triana y Los Remedios.",
     "image": "images/venues/sev-cabalgata-hero.jpg",
     "imageAlt": "Carroza festiva en la Cabalgata de Reyes Magos de Sevilla",
     "imageCredit": "Ayuntamiento de Sevilla",
-    "intro": "La Cabalgata de Reyes Magos del Ateneo de Sevilla (con más de un siglo de historia) es un auténtico acontecimiento de ciudad: más de 30 carrozas, toneladas de caramelos y un recorrido maratoniano de casi seis horas que abraza el Centro, la Ronda Histórica, Triana y Los Remedios el martes 5 de enero de 2027.",
-    "sections": [
-      {
-        "heading": "1. Horario de salida y recorrido completo del Ateneo",
-        "venue": "Entorno Rectorado / Casino de la Exposición – Ronda – Centro – Triana",
-        "location": "Salida: entorno Palos de la Frontera / Glorieta de San Diego (~16:15 h)",
-        "price": "Acceso 100% gratuito",
-        "lat": 37.3806,
-        "lng": -5.9912,
-        "image": "images/venues/sev-cabalgata-sec1.jpg",
-        "imageAlt": "Desfile multitudinario de la Cabalgata de Reyes del Ateneo en Sevilla",
-        "imageCredit": "Ayuntamiento de Sevilla",
-        "content": "La comitiva arranca en torno a las 16:00–16:15 h desde el entorno del Rectorado / Glorieta de San Diego, toma la Avenida del Cid y la Ronda Histórica hacia la Macarena, baja por Calle Feria, Trajano y Plaza del Duque hasta La Campana (~18:30–19:00 h), continúa por Reyes Católicos, cruza el Puente de Isabel II hacia Triana (San Jacinto) y entra en Los Remedios (Asunción y Virgen de Luján) para recogerse en la Avenida de Roma alrededor de las 21:30–22:00 h."
-      },
-      {
-        "heading": "2. Dónde verla con niños sin pasar agobios",
-        "venue": "Ronda Histórica (Menéndez Pelayo) y Avenida de la Asunción (Los Remedios)",
-        "location": "Av. Menéndez Pelayo (tarde temprana) / Asunción (noche)",
-        "price": "Gratis",
-        "lat": 37.3852,
-        "lng": -5.9841,
-        "image": "images/venues/sev-cabalgata-sec2.jpg",
-        "imageAlt": "Carroza tradicional de la Cabalgata del Ateneo de Sevilla",
-        "imageCredit": "Ayuntamiento de Sevilla",
-        "content": "Si vas con niños pequeños, la Avenida Menéndez Pelayo / Ronda Histórica al inicio (16:30–17:15 h) permite ver todas las carrozas con luz natural y aceras amplias antes de que refresque. Para vivir el clímax nocturno con buen espacio, la peatonal Calle Asunción en Los Remedios y el tramo ancho de Reyes Católicos funcionan mucho mejor que el embudo de La Campana o el Puente de Triana."
-      },
-      {
-        "heading": "3. Metro, TUSSAM y las cabalgatas de barrio del día 6",
-        "venue": "Metro de Sevilla (Prado, Puerta Jerez, Plaza de Cuba) y barrios",
-        "location": "Red de Metro L1 (refuerzo especial el 5 de enero)",
-        "price": "Billete de Metro (evita coche privado desde las 14:30 h)",
-        "lat": 37.3792,
-        "lng": -5.9998,
-        "image": "images/venues/sev-cabalgata-sec3.jpg",
-        "imageAlt": "Ambiente familiar y carrozas de Reyes Magos en los barrios de Sevilla",
-        "imageCredit": "Ayuntamiento de Sevilla",
-        "content": "El Metro de Sevilla (L1) es tu mejor aliado: Prado de San Sebastián te deja pegado a la salida, Puerta de Jerez al tramo final y Plaza de Cuba / Parque de los Príncipes al paso por Los Remedios. Y recuerda que el 6 de enero por la mañana salen las entrañables cabalgatas de barrio (Triana, Nervión, Pino Montano, Sevilla Este...), perfectas si quieres repetir con más calma."
-      }
+    "intro": "La centenaria **Cabalgata de Reyes Magos del Ateneo de Sevilla** no es un desfile cualquiera: son más de 30 carrozas, miles de beduinos y un recorrido monumental de casi seis horas que abraza el **Prado, la Ronda Histórica, la Macarena, el Centro, Triana y Los Remedios**. Con un trazado tan largo, tener el **mapa interactivo del recorrido completo** con las horas aproximadas de paso es clave para elegir bien dónde colocarte y no quedar atrapado en los cortes.",
+    "routeMap": {
+      "title": "🗺️ Mapa interactivo del recorrido · Cabalgata del Ateneo Sevilla 2027",
+      "subtitle": "Recorrido completo de 16:00 a 22:00 h. Toca cada parada para ver la hora aproximada de paso y consejos locales.",
+      "color": "#b91c1c",
+      "stops": [
+        {
+          "name": "Casino de la Exposición / Av. María Luisa (Salida)",
+          "time": "16:00 h",
+          "note": "Salida oficial del cortejo. Luz de día y gran ambiente familiar.",
+          "lat": 37.3792,
+          "lng": -5.9912
+        },
+        {
+          "name": "Glorieta de San Diego / Av. del Cid",
+          "time": "~16:30 h",
+          "note": "Tramo muy amplio junto al Prado de San Sebastián (Metro L1 pegado).",
+          "lat": 37.3806,
+          "lng": -5.9896
+        },
+        {
+          "name": "Recaredo / María Auxiliadora",
+          "time": "~17:05 h",
+          "note": "Ronda Histórica: aceras anchas, buen sitio con niños antes de que anochezca.",
+          "lat": 37.3921,
+          "lng": -5.9845
+        },
+        {
+          "name": "Ronda de Capuchinos / Resolana",
+          "time": "~17:45 h",
+          "note": "Paso por el arco de la Macarena, uno de los momentos más populares.",
+          "lat": 37.4024,
+          "lng": -5.9896
+        },
+        {
+          "name": "Calle Feria / Correduría",
+          "time": "~18:15 h",
+          "note": "Entrada hacia el corazón del Casco Antiguo; calles más estrechas y ambiente intenso.",
+          "lat": 37.3982,
+          "lng": -5.9935
+        },
+        {
+          "name": "La Campana / Velázquez / Rioja",
+          "time": "~18:45 h",
+          "note": "Punto neurálgico del centro. Muchísima gente: llega con gran antelación si eliges aquí.",
+          "lat": 37.3924,
+          "lng": -5.9957
+        },
+        {
+          "name": "Reyes Católicos",
+          "time": "~19:15 h",
+          "note": "Avenida más ancha antes de cruzar el río; excelente alternativa a La Campana.",
+          "lat": 37.3886,
+          "lng": -6.0002
+        },
+        {
+          "name": "Puente de Isabel II / Triana",
+          "time": "~19:40 h",
+          "note": "Estampa icónica cruzando el Guadalquivir hacia San Jacinto.",
+          "lat": 37.3863,
+          "lng": -6.0024
+        },
+        {
+          "name": "Plaza de Cuba / Calle Asunción (Los Remedios)",
+          "time": "~20:15 h",
+          "note": "Tramo nocturno top: Calle Asunción es peatonal, muy ancha y con Metro Plaza de Cuba al lado.",
+          "lat": 37.3808,
+          "lng": -5.9985
+        },
+        {
+          "name": "Puente de los Remedios / Palos de la Frontera (Final)",
+          "time": "~21:45 – 22:00 h",
+          "note": "Regreso por Glorieta de los Marineros Voluntarios y recogida final en Palos de la Frontera.",
+          "lat": 37.3799,
+          "lng": -5.9924
+        }
+      ]
+    },
+    "fullGuideParagraphs": [
+      "La salida está prevista a las **16:00 h** desde el entorno del **Casino de la Exposición (Avenida de María Luisa)**, enlazando con la **Glorieta de San Diego**, **Avenida del Cid** y toda la **Ronda Histórica** (**Recaredo, María Auxiliadora y Ronda de Capuchinos**) hasta la **Resolana**. Desde allí se adentra en el centro por **Calle Feria**, **Correduría** y la Alameda hasta **La Campana** (en torno a las **18:45 h**), continúa por **Velázquez, Rioja y Reyes Católicos**, cruza el **Puente de Isabel II** hacia **Triana** (~19:40 h), gira hacia **Plaza de Cuba** (~20:00–20:15 h) y **Calle Asunción** en Los Remedios, y cruza de vuelta el **Puente de los Remedios** y la **Glorieta de los Marineros Voluntarios** para recogerse en la **Calle Palos de la Frontera** alrededor de las **21:45–22:00 h**.",
+      "### Mejores puntos para verla según la hora y si vas con niños",
+      "Para familias con niños pequeños, el tramo inicial por la **Avenida del Cid, Menéndez Pelayo y Recaredo (16:30–17:20 h)** es inmejorable: ves todas las carrozas con luz natural, las aceras son amplias y vuelves a casa sin pasar frío nocturno. Si prefieres vivir el despliegue iluminado ya de noche, la **Calle Asunción** en Los Remedios (peatonal y anchísima) y el tramo de **Reyes Católicos** ofrecen muchísima más comodidad que el embudo de La Campana o el Puente de Triana.",
+      "Un detalle muy sevillano a tener en cuenta: las carrozas del Ateneo son altas y lanzan **toneladas de caramelos en cascada**. Con niños pequeños conviene colocarlos algo resguardados o con gorra y estar atentos a los lanzamientos más fuertes.",
+      "### Metro de Sevilla, víspera del Heraldo Real y cabalgatas del día 6",
+      "El coche privado es impracticable en todo el anillo central desde las 14:30 h. La **Línea 1 del Metro de Sevilla** (con refuerzo especial) es tu mejor aliada: **Prado de San Sebastián** te deja junto a la salida, **Puerta de Jerez** junto al tramo final y **Plaza de Cuba / Parque de los Príncipes** en pleno paso por Los Remedios. Y apunta dos citas extra gratuitas: el **lunes 4 por la tarde** sale el **Heraldo Real** por el centro, y el **miércoles 6 por la mañana** desfilan las entrañables cabalgatas de barrio (Triana, Nervión, Pino Montano, Sevilla Este...)."
     ],
     "tips": [
-      "El lunes 4 de enero por la tarde no te pierdas el Heraldo Real por el centro de Sevilla: es el gran preludio festivo de la Cabalgata.",
-      "En Sevilla se lanzan muchísimos caramelos desde carrozas altas: lleva gafas o vigila bien a los más pequeños cuando caen en cascada.",
-      "Recoge tu roscón de Reyes la mañana del día 5 antes de las 13:30 h para evitar todos los cortes de tráfico."
+      "Recoge tu roscón de Reyes la mañana del día 5 antes de las 13:30 h para esquivar todos los cortes de tráfico de centro y Triana.",
+      "Si quieres ver el paso por Calle Asunción (Los Remedios) con tranquilidad, baja en Metro Parque de los Príncipes o Plaza de Cuba antes de las 19:30 h.",
+      "Lleva calzado cómodo y algo de merienda: al ser un cortejo de más de 30 carrozas, tarda más de una hora en pasar por completo por cada punto."
     ],
-    "faq": [
+    "faqs": [
       {
-        "q": "¿A qué hora sale y se recoge la Cabalgata del Ateneo de Sevilla?",
-        "a": "Sale en torno a las 16:00–16:15 h y completa su recorrido hacia las 21:30–22:00 h."
+        "question": "¿A qué hora sale y termina la Cabalgata del Ateneo de Sevilla 2027?",
+        "answer": "Sale a las 16:00 h desde el Casino de la Exposición (Av. de María Luisa) y se recoge en Palos de la Frontera alrededor de las 21:45–22:00 h."
       },
       {
-        "q": "¿A qué hora pasa la Cabalgata por Triana y Los Remedios?",
-        "a": "Suele cruzar el Puente de Isabel II hacia Triana entre las 19:30 y las 20:00 h, y entra en Los Remedios a partir de las 20:30 h."
+        "question": "¿A qué hora pasa la Cabalgata por La Campana y por Triana?",
+        "answer": "Suele llegar a La Campana en torno a las 18:45 h, cruza el Puente de Isabel II hacia Triana hacia las 19:40 h y llega a Plaza de Cuba / Los Remedios sobre las 20:00–20:15 h."
+      },
+      {
+        "question": "¿Qué paradas de Metro son mejores para ver la Cabalgata de Sevilla?",
+        "answer": "Prado de San Sebastián (salida), Puerta de Jerez (tramo final) y Plaza de Cuba / Parque de los Príncipes (paso por Los Remedios)."
       }
     ],
-    "cta": "Completa la jornada con nuestra guía de los mejores roscones de Reyes en Sevilla 2027."
+    "cta": "Completa el día de Reyes consultando nuestra guía de los mejores roscones de Reyes en Sevilla 2027 con los ganadores oficiales."
   },
   {
     "id": "tol-cabalgata-reyes-2027",
     "city": "Toledo",
     "category": "Planes con Niños",
+    "layout": "full_guide",
+    "whenLabel": "Martes 5 de enero de 2027 · 18:00 a 20:30 h",
     "slug": "cabalgata-de-reyes-toledo-2027-horarios-recorrido-mejores-sitios",
-    "title": "Cabalgata de Reyes Toledo 2027: horarios, recorrido de Buenavista a Bisagra y mejores sitios",
-    "metaTitle": "Cabalgata de Reyes Toledo 2027: horario, recorrido y aparcamiento | QuePlanHoy",
-    "metaDescription": "Guía práctica de la Cabalgata de Reyes 2027 en Toledo (5 de enero): salida a las 18:00 h desde Buenavista, recorrido por Barber y Reconquista hasta Puerta de Bisagra y consejos.",
-    "keyword": "cabalgata de reyes toledo 2027 horario recorrido",
-    "publishedAt": "2026-12-30",
-    "readTime": "5 min",
+    "title": "Cabalgata de Reyes Toledo 2027: mapa del recorrido completo de Buenavista a Bisagra y horarios",
+    "metaTitle": "Cabalgata de Reyes Toledo 2027: mapa del recorrido, horario y parking | QuePlanHoy",
+    "metaDescription": "Mapa interactivo y guía completa de la Cabalgata de Reyes 2027 en Toledo (5 de enero): salida a las 18:00 h desde Buenavista, recorrido por Portugal, Barber y Reconquista hasta Puerta de Bisagra y dónde aparcar.",
+    "keyword": "cabalgata de reyes toledo 2027 mapa recorrido horario",
+    "publishedAt": "2027-01-01",
+    "readTime": "6 min",
     "priceRange": "100% Gratis",
     "neighborhoods": [
       "Buenavista",
@@ -330,64 +514,85 @@
       "Reconquista",
       "Puerta de Bisagra"
     ],
-    "excerpt": "Horarios y recorrido oficial de la Cabalgata de Reyes en Toledo el 5 de enero de 2027: salida a las 18:00 h en Buenavista, llegada a Puerta de Bisagra, fuegos y dónde aparcar.",
+    "excerpt": "Mapa interactivo paso a paso de la Cabalgata de Reyes en Toledo el 5 de enero de 2027: salida a las 18:00 h en Buenavista, llegada con fuegos a Puerta de Bisagra y dónde aparcar gratis.",
     "image": "images/venues/tol-cabalgata-hero.jpg",
     "imageAlt": "Carroza iluminada durante la Cabalgata de Reyes Magos en la tarde del 5 de enero",
     "imageCredit": "Wikimedia Commons (CC BY-SA)",
-    "intro": "La Cabalgata de Reyes de Toledo combina la amplitud de las avenidas modernas de Buenavista y la Reconquista con un broche monumental difícil de igualar: la recepción de Sus Majestades y los fuegos artificiales junto a la Puerta de Bisagra y el Casco Histórico.",
-    "sections": [
-      {
-        "heading": "1. Horario y recorrido: de Buenavista a la Puerta de Bisagra",
-        "venue": "Eje Av. de Portugal – Av. de Barber – Av. de la Reconquista – Bisagra",
-        "location": "Salida: Centro Cívico de Buenavista (18:00 h) · Final: Puerta de Bisagra",
-        "price": "Acceso 100% gratuito",
-        "lat": 39.8732,
-        "lng": -4.0341,
-        "image": "images/venues/tol-cabalgata-sec1.jpg",
-        "imageAlt": "Desfile de comparsas y personajes de fantasía en la Cabalgata de Reyes",
-        "imageCredit": "Wikimedia Commons (CC BY-SA)",
-        "content": "La comitiva sale a las 18:00 h desde el Centro Cívico de Buenavista (Avenida de Portugal), desciende por la Avenida de Barber y recorre toda la Avenida de la Reconquista hasta la rotonda de Alfonso VI y la Puerta de Bisagra (alrededor de las 20:00–20:30 h), donde Sus Majestades reciben las llaves de la ciudad y suben hacia Zocodover."
-      },
-      {
-        "heading": "2. Los mejores sitios para verla en familia",
-        "venue": "Avenida de la Reconquista y Parque de las Tres Culturas",
-        "location": "Avenida de la Reconquista (entre Barber y rotonda Alfonso VI)",
-        "price": "Gratis",
-        "lat": 39.8654,
-        "lng": -4.0289,
-        "image": "images/venues/tol-cabalgata-sec2.jpg",
-        "imageAlt": "Carrozas luminosas avanzando por la avenida principal durante la Cabalgata de Reyes",
-        "imageCredit": "Wikimedia Commons (CC BY-SA)",
-        "content": "La Avenida de la Reconquista es el punto más cómodo para ir con niños pequeños y carrito: es ancha, llana, tiene excelente visibilidad de todas las carrozas y está rodeada de cafeterías para entrar en calor al terminar. Si prefieres ver el saludo final con las murallas iluminadas de fondo, acércate a la Puerta de Bisagra hacia las 19:30 h."
-      },
-      {
-        "heading": "3. Recepción, fuegos artificiales y dónde aparcar sin atascos",
-        "venue": "Puerta de Bisagra y Aparcamiento de Safont",
-        "location": "Puerta de Bisagra / Aparcamiento gratuito de Safont (Paseo de la Rosa)",
-        "price": "Aparcamiento Safont gratuito",
-        "lat": 39.8625,
-        "lng": -4.0252,
-        "image": "images/venues/tol-cabalgata-sec3.jpg",
-        "imageAlt": "Fuegos artificiales sobre el perfil monumental de Toledo al caer la noche",
-        "imageCredit": "Wikimedia Commons (CC BY-SA)",
-        "content": "Desde las 17:00 h se aplican cortes progresivos de tráfico en Buenavista, Barber, Reconquista y el entorno de Bisagra. Si vienes en coche desde fuera, aparca en la zona de Safont (a 6 minutos a pie de la Puerta de Bisagra) o en el entorno de la Vega / Parque de las Tres Culturas antes de las 17:15 h."
-      }
+    "intro": "La **Cabalgata de Reyes de Toledo** combina lo mejor de dos mundos: avenidas amplias y llanas desde **Buenavista** hasta la **Reconquista** —perfectas para familias con carrito— y un cierre monumental junto a las murallas iluminadas de la **Puerta de Bisagra** con recepción institucional y fuegos artificiales. Aquí tienes el **mapa interactivo del recorrido completo** con todos los puntos de paso y trucos para aparcar sin atascos.",
+    "routeMap": {
+      "title": "🗺️ Mapa interactivo del recorrido · Cabalgata de Toledo 2027",
+      "subtitle": "Recorrido completo desde Buenavista hasta la Puerta de Bisagra y Zocodover (18:00 a 20:30 h). Toca cada punto para ver horarios y consejos.",
+      "color": "#b91c1c",
+      "stops": [
+        {
+          "name": "Centro Cívico Buenavista / Av. de Portugal (Salida)",
+          "time": "18:00 h",
+          "note": "Arranque oficial de la comitiva en Buenavista. Muy cómodo si quieres verla al principio.",
+          "lat": 39.8732,
+          "lng": -4.0341
+        },
+        {
+          "name": "Avenida de Barber",
+          "time": "~18:25 h",
+          "note": "Tramo llano y familiar; pasa pronto y se aparca más fácil en calles cercanas antes de las 17:00 h.",
+          "lat": 39.8692,
+          "lng": -4.0322
+        },
+        {
+          "name": "Avenida de la Reconquista (Parque Tres Culturas)",
+          "time": "~18:55 h",
+          "note": "El tramo más cómodo y ancho para ir con carrito y niños pequeños, rodeado de cafeterías.",
+          "lat": 39.8655,
+          "lng": -4.0294
+        },
+        {
+          "name": "Rotonda de Alfonso VI",
+          "time": "~19:30 h",
+          "note": "Recta final ya con las murallas del Casco Histórico al frente.",
+          "lat": 39.8632,
+          "lng": -4.0268
+        },
+        {
+          "name": "Puerta de Bisagra (Recepción y fuegos)",
+          "time": "~20:00 h",
+          "note": "Broche monumental junto a la muralla: entrega de llaves de la ciudad y fuegos artificiales.",
+          "lat": 39.8625,
+          "lng": -4.0252
+        },
+        {
+          "name": "Plaza de Zocodover (Saludo final)",
+          "time": "~20:30 h",
+          "note": "Subida final hacia el corazón iluminado del Casco Histórico.",
+          "lat": 39.8595,
+          "lng": -4.0214
+        }
+      ]
+    },
+    "fullGuideParagraphs": [
+      "La comitiva arranca puntualmente a las **18:00 h** desde el **Centro Cívico del Distrito de Buenavista** (en la **Avenida de Portugal**). Desde allí desciende por la **Avenida de Barber** y recorre íntegramente la **Avenida de la Reconquista** hasta la **rotonda de Alfonso VI** y la **Puerta de Bisagra**, donde llega en torno a las **20:00 h** para la recepción institucional, la entrega de las llaves de la ciudad y el espectáculo de fuegos artificiales, antes del cierre en el entorno de **Zocodover**.",
+      "### Mejores sitios para verla con niños y dónde aparcar gratis",
+      "Si buscas comodidad máxima con carrito, tu mejor tramo es la **Avenida de la Reconquista** (a la altura del Parque de las Tres Culturas y Santa Teresa): es una avenida ancha, totalmente llana, con visibilidad limpia de todas las carrozas y cafeterías a mano para entrar en calor en cuanto pasa el Rey Baltasar. Si prefieres vivir el momento más fotogénico con las murallas de fondo y los fuegos, acércate a la **Puerta de Bisagra** hacia las 19:20–19:30 h.",
+      "Desde las **17:00 h** se activan cortes progresivos de tráfico en Buenavista, Barber, Reconquista y el acceso a Bisagra. Si vienes en coche desde fuera, deja el vehículo antes de las 17:15 h en el **aparcamiento gratuito de Safont** (Paseo de la Rosa, a 6 minutos caminando de la Puerta de Bisagra) o en el entorno de la Vega. Y recuerda ir muy bien abrigado: en Toledo al caer la noche junto al Tajo las temperaturas el 5 de enero suelen bajar de los 4–5 ºC."
     ],
     "tips": [
-      "Abrígate bien: en Toledo el 5 de enero al caer la noche suele bajar de los 4–5 ºC junto al Tajo.",
-      "Si recoges tu roscón en Santo Tomé o San Telesforo (Zocodover), hazlo por la mañana para evitar los cortes de tráfico de la tarde.",
-      "Para los peques que se cansan rápido, colocarse en el tramo alto de Barber permite ver pasar a los tres Reyes entre las 18:15 y las 18:45 h."
+      "Si compras tu roscón de Reyes en Santo Tomé o San Telesforo (Zocodover), recógelo la mañana del 5 de enero para evitar todos los cortes de la tarde.",
+      "El aparcamiento disuasorio de Safont es gratuito y te evita rodeos a la salida de la Cabalgata.",
+      "Lleva guantes, gorro y una bolsa de tela para los caramelos: el frío seco de Toledo se nota en cuanto baja el sol."
     ],
-    "faq": [
+    "faqs": [
       {
-        "q": "¿A qué hora empieza la Cabalgata de Reyes de Toledo 2027?",
-        "a": "Empieza a las 18:00 h desde el Centro Cívico de Buenavista (Avenida de Portugal) y llega a la Puerta de Bisagra en torno a las 20:00–20:30 h."
+        "question": "¿A qué hora empieza la Cabalgata de Reyes de Toledo 2027?",
+        "answer": "Empieza a las 18:00 h en el Centro Cívico de Buenavista (Av. de Portugal) y llega a la Puerta de Bisagra alrededor de las 20:00 h."
       },
       {
-        "q": "¿Dónde aparcar gratis para ver la Cabalgata de Toledo?",
-        "a": "El aparcamiento disuasorio de Safont es gratuito y queda a pocos minutos andando de la Puerta de Bisagra y del tramo final de la Reconquista."
+        "question": "¿Cuál es el recorrido completo de la Cabalgata de Toledo?",
+        "answer": "Sale de Buenavista y recorre Avenida de Portugal, Avenida de Barber, Avenida de la Reconquista y rotonda de Alfonso VI hasta la Puerta de Bisagra (con recepción y fuegos) y Zocodover."
+      },
+      {
+        "question": "¿Dónde aparcar gratis para ver la Cabalgata de Reyes en Toledo?",
+        "answer": "El aparcamiento gratuito de Safont (Paseo de la Rosa) queda a unos 6 minutos a pie de la Puerta de Bisagra y evita los cortes del eje Reconquista."
       }
     ],
-    "cta": "No olvides encargar tu roscón artesanal con nuestra guía de los mejores roscones de Reyes en Toledo 2027."
+    "cta": "No olvides fichar tu obrador en nuestra guía de los mejores roscones de Reyes en Toledo 2027 (incluyendo opción sin gluten)."
   }
 ]

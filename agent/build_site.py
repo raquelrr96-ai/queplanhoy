@@ -1272,6 +1272,15 @@ def build_article_page(art: dict, all_articles: list):
           for idx, sec in enumerate(art.get("sections", []), start=1)
       ],
   }
+  raw_faqs = art.get("faqs") or art.get("faq") or []
+  normalized_faqs = [
+      {
+          "question": f.get("question") or f.get("q", ""),
+          "answer": f.get("answer") or f.get("a", ""),
+      }
+      for f in raw_faqs
+      if (f.get("question") or f.get("q")) and (f.get("answer") or f.get("a"))
+  ]
   faq_schema = {
       "@context": "https://schema.org",
       "@type": "FAQPage",
@@ -1281,7 +1290,7 @@ def build_article_page(art: dict, all_articles: list):
               "name": strip_markdown(f["question"]),
               "acceptedAnswer": {"@type": "Answer", "text": strip_markdown(f["answer"])},
           }
-          for f in art.get("faqs", [])
+          for f in normalized_faqs
       ],
   }
   breadcrumb_schema = {
@@ -1363,13 +1372,92 @@ def build_article_page(art: dict, all_articles: list):
   )
 
 
-  map_title = (
-      "🗺️ Mapa interactivo del recorrido"
-      if is_single_plan
-      else f"🗺️ Mapa con las ubicaciones en {html.escape(city_name)}"
-  )
-  pins_json = json.dumps(article_pins, ensure_ascii=False)
-  article_map_html = f"""
+  is_full_guide = art.get("layout") == "full_guide"
+  route_map = art.get("routeMap")
+
+  if route_map and route_map.get("stops"):
+    stops = route_map["stops"]
+    route_coords = route_map.get("routeCoords") or [[s["lat"], s["lng"]] for s in stops]
+    route_color = route_map.get("color", "#b91c1c")
+    route_title = route_map.get("title", f"🗺️ Mapa interactivo del recorrido en {city_name}")
+    route_subtitle = route_map.get("subtitle", "Toca cualquier número para ver la hora aproximada de paso y consejos.")
+    stops_json = json.dumps(stops, ensure_ascii=False)
+    coords_json = json.dumps(route_coords, ensure_ascii=False)
+    stop_chips = []
+    for s_idx, st in enumerate(stops, start=1):
+      badge_bg = "#15803d" if s_idx == 1 else ("#1d4ed8" if s_idx == len(stops) else "#c84b31")
+      t_str = f" · {html.escape(st['time'])}" if st.get("time") else ""
+      stop_chips.append(
+          f'<span style="display:inline-flex;align-items:center;gap:0.35rem;background:#fff;border:1px solid var(--border-hairline);border-radius:999px;padding:0.28rem 0.68rem;font-size:0.79rem;color:var(--ink-primary);">'
+          f'<strong style="display:inline-flex;align-items:center;justify-content:center;width:19px;height:19px;border-radius:50%;background:{badge_bg};color:#fff;font-size:0.7rem;">{s_idx}</strong>'
+          f'<span>{html.escape(st["name"])}<span style="color:var(--ink-muted);">{t_str}</span></span></span>'
+      )
+    article_map_html = f"""
+    <section style="margin: 1.75rem 0 2.25rem; background: var(--bg-sand); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); overflow: hidden;" aria-label="Mapa interactivo del recorrido">
+      <div style="padding: 0.95rem 1.2rem; border-bottom: 1px solid var(--border-hairline);">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem;">
+          <span style="font-size: 0.95rem; font-weight: 700; color: var(--ink-primary);">{html.escape(route_title)}</span>
+          <span style="font-size: 0.76rem; font-weight: 600; color: var(--ink-muted);">🟢 Salida · 🔴 Recorrido · 🔵 Llegada</span>
+        </div>
+        <p style="font-size: 0.83rem; color: var(--ink-secondary); margin: 0.3rem 0 0;">{html.escape(route_subtitle)}</p>
+      </div>
+      <div id="article-leaflet-map" style="width: 100%; height: 430px; z-index: 1;"></div>
+      <div style="padding: 0.85rem 1.1rem; border-top: 1px solid var(--border-hairline); display: flex; flex-wrap: wrap; gap: 0.45rem; background: #faf8f5;">
+        {''.join(stop_chips)}
+      </div>
+    </section>
+    <script>
+      document.addEventListener('DOMContentLoaded', function() {{
+        var stops = {stops_json};
+        var routeCoords = {coords_json};
+        if (!stops.length || typeof L === 'undefined') return;
+        var map = L.map('article-leaflet-map', {{ scrollWheelZoom: false }});
+        L.tileLayer('https://{{s}}.tile.openstreetmap.fr/hot/{{z}}/{{x}}/{{y}}.png', {{
+          attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+          maxZoom: 19
+        }}).addTo(map);
+        var line = L.polyline(routeCoords, {{
+          color: {json.dumps(route_color)},
+          weight: 5,
+          opacity: 0.88,
+          lineJoin: 'round'
+        }}).addTo(map);
+        L.polyline(routeCoords, {{
+          color: '#ffffff',
+          weight: 2,
+          opacity: 0.55,
+          dashArray: '6, 8'
+        }}).addTo(map);
+        stops.forEach(function(s, i) {{
+          var num = i + 1;
+          var bg = (num === 1) ? '#15803d' : (num === stops.length ? '#1d4ed8' : '#c84b31');
+          var icon = L.divIcon({{
+            className: 'custom-num-pin',
+            html: '<div style="background:' + bg + ';color:#fff;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;border:2.5px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,0.35);">' + num + '</div>',
+            iconSize: [30, 30],
+            iconAnchor: [15, 15],
+            popupAnchor: [0, -14]
+          }});
+          var mapsUrl = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(s.lat + ',' + s.lng);
+          var popupHtml = '<div style="width:235px;font-family:Plus Jakarta Sans,sans-serif;">' +
+            '<div style="font-weight:800;font-size:13.5px;color:#1c1917;margin-bottom:3px;">' + num + '. ' + s.name + '</div>' +
+            (s.time ? '<div style="font-size:12px;font-weight:700;color:' + bg + ';margin-bottom:5px;">🕕 ' + s.time + '</div>' : '') +
+            (s.note ? '<div style="font-size:12px;color:#44403c;line-height:1.4;margin-bottom:8px;">' + s.note + '</div>' : '') +
+            '<a href="' + mapsUrl + '" target="_blank" rel="noopener" style="display:block;text-align:center;background:#1c1917;color:#fff;text-decoration:none;font-weight:600;font-size:11.5px;padding:6px 10px;border-radius:6px;">📍 Abrir punto en Google Maps ↗</a>' +
+          '</div>';
+          L.marker([s.lat, s.lng], {{ icon: icon }}).addTo(map).bindPopup(popupHtml);
+        }});
+        map.fitBounds(line.getBounds(), {{ padding: [36, 36], maxZoom: 15 }});
+      }});
+    </script>"""
+  else:
+    map_title = (
+        "🗺️ Mapa interactivo del recorrido"
+        if is_single_plan
+        else f"🗺️ Mapa con las ubicaciones en {html.escape(city_name)}"
+    )
+    pins_json = json.dumps(article_pins, ensure_ascii=False)
+    article_map_html = f"""
     <section style="margin: 1.75rem 0 2.25rem; background: var(--bg-sand); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); overflow: hidden;" aria-label="Mapa de ubicaciones del artículo">
       <div style="padding: 0.85rem 1.15rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; border-bottom: 1px solid var(--border-hairline);">
         <span style="font-size: 0.88rem; font-weight: 700; color: var(--ink-primary);">{map_title}</span>
@@ -1415,19 +1503,62 @@ def build_article_page(art: dict, all_articles: list):
     </script>"""
 
   sections_html = []
-  for idx, sec in enumerate(art.get("sections", []), start=1):
-    venue_name = sec.get("venue", sec["heading"])
-    sec_img = sec.get("image", "")
-    sec_alt = sec.get("imageAlt", venue_name)
-    sec_credit = sec.get("imageCredit", "").strip()
-    sec_caption = (
-        f"{html.escape(sec_alt)} · <strong style='color:var(--ink-secondary);'>{html.escape(sec_credit)}</strong>"
-        if sec_credit
-        else html.escape(sec_alt)
-    )
-    sec_img_html = ""
-    if sec_img:
-      sec_img_html = f"""
+  if is_full_guide:
+    toc_html = ""
+    full_paras = art.get("fullGuideParagraphs", [])
+    intro_txt = art.get("intro", "").strip()
+    body_parts = []
+    if intro_txt:
+      body_parts.append(
+          f'<p style="font-size: 1.07rem; color: var(--ink-primary); line-height: 1.82; margin-bottom: 1.15rem;">{format_inline_html(intro_txt)}</p>'
+      )
+    for fp in full_paras:
+      fp_s = fp.strip()
+      if not fp_s:
+        continue
+      if fp_s.startswith("### "):
+        body_parts.append(
+            f'<h3 style="font-family: var(--font-serif); font-size: 1.28rem; color: var(--ink-primary); margin: 1.7rem 0 0.65rem; line-height: 1.28;">{format_inline_html(fp_s[4:])}</h3>'
+        )
+      elif fp_s.startswith("## "):
+        body_parts.append(
+            f'<h2 style="font-family: var(--font-serif); font-size: 1.48rem; color: var(--ink-primary); margin: 2rem 0 0.75rem; line-height: 1.25;">{format_inline_html(fp_s[3:])}</h2>'
+        )
+      elif fp_s.startswith("- "):
+        items = [line[2:].strip() for line in fp_s.splitlines() if line.strip().startswith("- ")]
+        lis = "".join(f'<li style="margin-bottom: 0.45rem;">{format_inline_html(it)}</li>' for it in items)
+        body_parts.append(
+            f'<ul style="font-size: 1.03rem; color: var(--ink-primary); line-height: 1.74; margin: 0.5rem 0 1.2rem 1.3rem;">{lis}</ul>'
+        )
+      else:
+        body_parts.append(
+            f'<p style="font-size: 1.05rem; color: var(--ink-primary); line-height: 1.82; margin-bottom: 1.08rem;">{format_inline_html(fp_s)}</p>'
+        )
+    tips_list = art.get("tips", [])
+    if tips_list:
+      tips_lis = "".join(
+          f'<li style="margin-bottom: 0.45rem;">{format_inline_html(t)}</li>' for t in tips_list
+      )
+      body_parts.append(f"""
+        <div style="margin: 1.85rem 0; padding: 1.25rem 1.45rem; background: var(--bg-sand); border-left: 4px solid var(--terracotta); border-radius: var(--radius-sm);">
+          <div style="font-weight: 800; font-size: 0.96rem; color: var(--ink-primary); margin-bottom: 0.55rem;">💡 Consejos clave para ir sobre seguro</div>
+          <ul style="font-size: 0.97rem; color: var(--ink-secondary); line-height: 1.68; margin: 0 0 0 1.15rem;">{tips_lis}</ul>
+        </div>""")
+    sections_html.append(f'<div class="full-guide-body" style="margin-top: 0.5rem;">{"".join(body_parts)}</div>')
+  else:
+    for idx, sec in enumerate(art.get("sections", []), start=1):
+      venue_name = sec.get("venue", sec["heading"])
+      sec_img = sec.get("image", "")
+      sec_alt = sec.get("imageAlt", venue_name)
+      sec_credit = sec.get("imageCredit", "").strip()
+      sec_caption = (
+          f"{html.escape(sec_alt)} · <strong style='color:var(--ink-secondary);'>{html.escape(sec_credit)}</strong>"
+          if sec_credit
+          else html.escape(sec_alt)
+      )
+      sec_img_html = ""
+      if sec_img:
+        sec_img_html = f"""
         <figure style="margin: 1.15rem 0 1.25rem; border-radius: var(--radius-md); overflow: hidden; border: 1px solid var(--border-subtle); background: var(--bg-sand);">
           <img src="{root_prefix}{html.escape(sec_img)}?v=20261217a" alt="{html.escape(sec_alt)}" loading="lazy" width="800" height="450" style="width: 100%; height: auto; max-height: 420px; object-fit: cover; display: block;" />
           <figcaption style="padding: 0.55rem 0.95rem; font-size: 0.8rem; color: var(--ink-muted);">
@@ -1435,15 +1566,15 @@ def build_article_page(art: dict, all_articles: list):
           </figcaption>
         </figure>"""
 
-    paragraphs = [
-        p.strip() for p in sec.get("content", "").split("\n\n") if p.strip()
-    ]
-    paragraphs_html = "\n        ".join(
-        f'<p style="font-size: 1.05rem; color: var(--ink-primary); line-height: 1.78; margin-bottom: 0.95rem;">{format_inline_html(p)}</p>'
-        for p in paragraphs
-    )
+      paragraphs = [
+          p.strip() for p in sec.get("content", "").split("\n\n") if p.strip()
+      ]
+      paragraphs_html = "\n        ".join(
+          f'<p style="font-size: 1.05rem; color: var(--ink-primary); line-height: 1.78; margin-bottom: 0.95rem;">{format_inline_html(p)}</p>'
+          for p in paragraphs
+      )
 
-    sections_html.append(f"""
+      sections_html.append(f"""
       <section class="reader-section" id="plan-{idx}" style="scroll-margin-top: 90px;">
         <h2>{html.escape(strip_markdown(sec['heading']))}</h2>
         {paragraphs_html}{sec_img_html}
@@ -1488,7 +1619,7 @@ def build_article_page(art: dict, all_articles: list):
       </aside>"""
 
   faqs_html = []
-  for faq in art.get("faqs", []):
+  for faq in normalized_faqs:
     faqs_html.append(f"""
       <div style="background: var(--bg-elevated); border: 1px solid var(--border-hairline); border-radius: var(--radius-sm); padding: 1.15rem 1.35rem; margin-bottom: 0.85rem;">
         <h3 style="font-size: 1rem; font-weight: 700; margin-bottom: 0.35rem;">{format_inline_html(faq['question'])}</h3>
@@ -1515,11 +1646,27 @@ def build_article_page(art: dict, all_articles: list):
   if art.get("weekendDates"):
     cat_header = f"{cat_header} · {art['weekendDates']}"
 
-  read_mins = max(3, min(6, len(art.get("sections", []))))
+  read_mins = (
+      int(str(art.get("readTime", "6")).split()[0])
+      if is_full_guide and art.get("readTime")
+      else max(3, min(6, len(art.get("sections", []))))
+  )
   when_label = (
-      art.get("weekendDates")
-      if art.get("weekendDates")
-      else "Abierto todo el año (ideal hoy o este finde)"
+      art.get("whenLabel")
+      or art.get("weekendDates")
+      or "Abierto todo el año (ideal hoy o este finde)"
+  )
+  _month_names_es = {
+      "01": "enero", "02": "febrero", "03": "marzo", "04": "abril",
+      "05": "mayo", "06": "junio", "07": "julio", "08": "agosto",
+      "09": "septiembre", "10": "octubre", "11": "noviembre", "12": "diciembre",
+  }
+  _pub = str(art.get("publishedAt", "2027-01-01"))
+  _parts = _pub.split("-")
+  updated_label = (
+      f"Actualizado en {_month_names_es.get(_parts[1], 'enero')} de {_parts[0]}"
+      if len(_parts) >= 2
+      else "Actualizado en enero de 2027"
   )
   zones_label = " · ".join(art.get("neighborhoods", [city_name])[:3])
 
@@ -1572,7 +1719,7 @@ def build_article_page(art: dict, all_articles: list):
       </h1>
 
       <div class="article-trust-bar">
-        <span class="trust-badge-text">🟢 Actualizado en noviembre de 2026 · ⏱️ {read_mins} min de lectura</span>
+        <span class="trust-badge-text">🟢 {updated_label} · ⏱️ {read_mins} min de lectura</span>
         <a href="{wa_share_url}" target="_blank" rel="noopener" class="whatsapp-pill-btn">
           📲 Compartir plan por WhatsApp
         </a>
@@ -2405,6 +2552,16 @@ def validate_articles_quality(articles: list):
             f"[{slug} · Hero] Imagen duplicada con {global_md5_owners[hero_md5]}: {hero_img!r}"
         )
       global_md5_owners[hero_md5] = f"{slug} (Hero)"
+
+    if art.get("layout") == "full_guide":
+      full_paras = art.get("fullGuideParagraphs", [])
+      total_chars = len(art.get("intro", "").strip()) + sum(len(p.strip()) for p in full_paras)
+      if total_chars < 1500:
+        errors.append(f"[{slug}] Guía completa demasiado breve ({total_chars} caracteres).")
+      rm = art.get("routeMap") or {}
+      if not rm.get("stops") or len(rm.get("stops", [])) < 4:
+        errors.append(f"[{slug}] Guía completa sin mapa de recorrido válido (routeMap.stops < 4).")
+      continue
 
     sections = art.get("sections", [])
     if not sections:
