@@ -1341,7 +1341,41 @@ def promote_current_weekend_to_top() -> list:
 
 
 def run_wednesday_christmas_originals() -> list:
-  """Publica el miércoles las nuevas guías navideñas programadas aún no publicadas (p.ej. Pistas de Hielo 2026) sin duplicar ni re-subir lotes anteriores."""
+  """Publica el miércoles las nuevas guías programadas aún no publicadas sin duplicar ni re-subir lotes anteriores."""
+  existing_articles = load_json(ARTICLES_FILE)
+  existing_slugs = {a.get("slug") for a in existing_articles}
+  today_d = date.today()
+  today_str = today_d.isoformat()
+  published = []
+
+  # 0. Lote especial del Día de Reyes (6 de enero de 2027): publicar las 5 guías del finde 8 al 10 de enero
+  #    sin pisar las Cabalgatas el martes 5 de enero.
+  reyes_wk_path = os.path.join(BASE_DIR, "data", "scheduled_reyes_weekend_08_10_articles.json")
+  if today_d >= date(2027, 1, 6) and os.path.exists(reyes_wk_path):
+    reyes_wk = load_json(reyes_wk_path)
+    if reyes_wk:
+      target_dates = reyes_wk[0].get("weekendDates", "")
+      already_live = any(
+          a.get("category") == "Este Fin de Semana" and a.get("weekendDates") == target_dates
+          for a in existing_articles
+      )
+      is_current, _ = _is_weekend_batch_current(reyes_wk, today_d)
+      if is_current and not already_live:
+        wk_slugs = {a.get("slug") for a in reyes_wk}
+        wk_ids = {a.get("id") for a in reyes_wk}
+        remaining = [
+            a for a in existing_articles
+            if a.get("slug") not in wk_slugs and a.get("id") not in wk_ids
+        ]
+        for art in reversed(reyes_wk):
+          art["publishedAt"] = today_str
+          remaining.insert(0, art)
+          published.append(art)
+        remaining, _ = _demote_expired_weekends(remaining, today_d)
+        save_json(ARTICLES_FILE, remaining)
+        build_site.build_all()
+        return list(reversed(published))
+
   candidate_files = [
       "scheduled_wednesday_christmas_articles.json",
       "scheduled_wednesday_ice_rinks_articles.json",
@@ -1351,10 +1385,6 @@ def run_wednesday_christmas_originals() -> list:
       "scheduled_wednesday_churrerias_articles.json",
       "scheduled_wednesday_cabalgatas_2027_articles.json",
   ]
-  existing_articles = load_json(ARTICLES_FILE)
-  existing_slugs = {a.get("slug") for a in existing_articles}
-  today_str = date.today().isoformat()
-  published = []
 
   for fname in candidate_files:
     sched_path = os.path.join(BASE_DIR, "data", fname)
